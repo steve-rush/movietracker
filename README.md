@@ -30,7 +30,9 @@ It runs in three places:
   plot, genres, runtime, director, cast, IMDb rating, a link to IMDb, and every time you've seen
   it. Details come from TMDB and IMDb's datasets, looked up by Claude Code (`tools/enrich.js`)
   because the artifact can't reach other sites: ask it to *"look up my new films"*. An optional
-  IMDb link in the Log form picks the exact film. This product uses the TMDB API but is not
+  IMDb link in the Log form picks the exact film. Films Claude couldn't match, or wasn't sure
+  about, are flagged **Needs a match**: open one to pick from suggested films, or paste its IMDb
+  link (also under *Wrong film?* for any matched film). This product uses the TMDB API but is not
   endorsed or certified by TMDB.
 - **Data**: import CSV or `movies.json`, export CSV, publish a snapshot for GitHub Pages, and set
   the Unlimited fee and ticket prices.

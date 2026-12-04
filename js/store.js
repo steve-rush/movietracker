@@ -48,7 +48,12 @@
     const titleKey = root.Movies ? root.Movies.titleKey : (t => t);
     return list.map(m => {
       const d = details[m.id];
-      if (!d || d.forTitle !== titleKey(m.title) || (d.forImdb || '') !== (m.imdb || '')) return m;
+      if (!d || d.forTitle !== titleKey(m.title)) return m;
+      if ((d.forImdb || '') !== (m.imdb || '') && !(m.imdb && m.imdb === d.imdbId)) {
+        // You picked one of the films Claude suggested: show it until Claude looks it up properly.
+        const c = m.imdb && (d.candidates || []).find(x => x.imdbId === m.imdb);
+        return c ? Object.assign({}, m, { info: Object.assign({}, c, { status: 'chosen' }) }) : m;
+      }
       const info = Object.assign({}, d);
       delete info.forTitle; delete info.forImdb;
       return Object.assign({}, m, { info });

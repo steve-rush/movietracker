@@ -5,7 +5,7 @@
   const { el, hbars, columns, heatmap, bindTooltips } = window.Charts;
   const M = window.Movies;
   const THEME_KEY = 'movietracker.theme';
-  const ui = { sort: { key: 'date', desc: true }, statsYear: '', rating: 0 };
+  const ui = { sort: { key: 'date', desc: true }, statsYear: '', rating: 0, needsMatch: false, detailId: '' };
 
   // Read-through view of the store, so the rest of the code can keep saying state.movies.
   const state = {
@@ -147,6 +147,7 @@
     if (tab === 'films') renderFilms();
     if (tab === 'stats') renderStats();
     if (tab === 'data') { if (what === 'settings') fillSettings(); renderStorageInfo(); }
+    if (what === 'movies' && ui.detailId && !$('#detail').hidden) showDetail(ui.detailId, true);
   }
 
   function renderBanner() {
@@ -370,7 +371,10 @@
 
   // In the artifact posters are its own files (it can't load remote images); elsewhere they come from TMDB.
   function posterSrc(m, big) {
-    const i = m.info;
+    return infoPoster(m.info, big);
+  }
+
+  function infoPoster(i, big) {
     if (!i) return '';
     if (Store.mode === 'claude') return i.posterFile || '';
     return i.poster ? TMDB_IMG + (big ? 'w342' : 'w92') + i.poster : '';
@@ -383,17 +387,99 @@
       : el('span', { class: cls + ' no-poster', 'aria-hidden': 'true' });
   }
 
+  // New or changed films, and films whose suggested match you picked, wait for Claude to look them up.
   function waitingForDetails() {
-    return state.movies.filter(m => !m.info).length;
+    return state.movies.filter(m => !m.info || m.info.status === 'chosen').length;
+  }
+
+  // Films Claude couldn't match, or wasn't sure about: you pick the right one.
+  function needsMatch(m) {
+    return !Store.readOnly && !!m.info && (m.info.status === 'none' || m.info.status === 'review');
   }
 
   function renderPending(node) {
     const n = Store.readOnly ? 0 : waitingForDetails();
-    node.hidden = !n;
-    if (!n) return;
+    const unmatched = Store.readOnly ? 0 : state.movies.filter(needsMatch).length;
+    node.hidden = !n && !unmatched;
     clear(node);
-    node.append(plural(n, 'film is', 'films are') +
-      ' waiting for details (poster, cast, IMDb rating). Ask Claude Code to ', el('em', { text: 'look up my new films' }), '.');
+    if (unmatched) {
+      node.append(el('span', { class: 'pending-line' }, [
+        plural(unmatched, 'film needs', 'films need') + ' you to pick the right match. ',
+        el('a', { href: '#films', text: 'Show ' + (unmatched === 1 ? 'it' : 'them'), onclick: () => { ui.needsMatch = true; } })
+      ]));
+    }
+    if (n) {
+      node.append(el('span', { class: 'pending-line' }, [plural(n, 'film is', 'films are') +
+        ' waiting for details (poster, cast, IMDb rating). Ask Claude Code to ', el('em', { text: 'look up my new films' }), '.']));
+    }
+  }
+
+  /*
+   * Point viewings at a film by its IMDb ID. Claude looks the film up again at the next
+   * "look up my new films"; a suggestion you picked shows straight away.
+   */
+  async function pinFilm(list, imdb, chosen) {
+    const ok = await attempt(async () => {
+      for (const v of list) {
+        const next = Object.assign({}, v, { imdb });
+        delete next.info;
+        if (Store.mode !== 'claude' && chosen) next.info = Object.assign({}, chosen, { status: 'chosen' });
+        await Store.saveMovie(next);
+      }
+    });
+    if (ok) {
+      toast(chosen ? 'Matched ' + plural(list.length, 'viewing') + ' to ' + chosen.matchedTitle + (chosen.year ? ' (' + chosen.year + ')' : '') + '.'
+        : 'Saved the IMDb link. Ask Claude Code to look up my new films to fetch its details.');
+    }
+    return ok;
+  }
+
+  function imdbForm(list, label) {
+    const input = el('input', { type: 'text', inputmode: 'url', autocomplete: 'off', placeholder: 'https://www.imdb.com/title/tt…', 'aria-label': 'IMDb link', class: 'imdb-input' });
+    const err = el('p', { class: 'small bad', role: 'alert', hidden: true });
+    return el('form', { class: 'imdb-form', onsubmit: async e => {
+      e.preventDefault();
+      const tt = M.imdbIdFrom(input.value);
+      if (!tt) { err.textContent = 'That doesn\u2019t look like an IMDb film link. It should contain tt followed by numbers.'; err.hidden = false; input.focus(); return; }
+      err.hidden = true;
+      const known = list[0].info && (list[0].info.candidates || []).find(c => c.imdbId === tt);
+      await pinFilm(list, tt, known || null);
+    } }, [
+      el('label', { class: 'small' }, [label, ' ', el('a', { href: 'https://www.imdb.com/find/?s=tt&q=' + encodeURIComponent(list[0].title), target: '_blank', rel: 'noopener', text: 'Search IMDb \u2197' })]),
+      el('div', { class: 'imdb-row' }, [input, el('button', { type: 'submit', class: 'small', text: 'Use this film' })]),
+      err
+    ]);
+  }
+
+  function candidateCard(c, list) {
+    const facts = [c.year, runtimeText(c.runtime), c.director ? 'dir. ' + c.director : ''].filter(Boolean).join(' \u00b7 ');
+    const src = infoPoster(c, false);
+    return el('li', { class: 'candidate' }, [
+      src ? el('img', { class: 'poster-thumb', src, alt: '', decoding: 'async' }) : el('span', { class: 'poster-thumb no-poster', 'aria-hidden': 'true' }),
+      el('div', { class: 'candidate-main' }, [
+        el('strong', { text: c.matchedTitle }),
+        facts ? el('span', { class: 'muted small', text: ' ' + facts }) : null,
+        c.cast && c.cast.length ? el('span', { class: 'candidate-line muted small', text: c.cast.slice(0, 3).join(', ') }) : null,
+        c.overview ? el('span', { class: 'candidate-line candidate-plot small', text: c.overview }) : null,
+        el('a', { class: 'small', href: 'https://www.imdb.com/title/' + c.imdbId + '/', target: '_blank', rel: 'noopener', text: 'IMDb \u2197' })
+      ]),
+      el('button', { type: 'button', class: 'small', text: 'This one', 'aria-label': 'Match to ' + c.matchedTitle + (c.year ? ' (' + c.year + ')' : ''), onclick: () => pinFilm(list, c.imdbId, c) })
+    ]);
+  }
+
+  // The "Which film is this?" box in the detail panel.
+  function matchPicker(m, viewings) {
+    const list = viewings.filter(needsMatch);
+    const cands = (m.info.candidates || []).filter(c => c.imdbId);
+    const sure = m.info.status === 'review';
+    return el('section', { class: 'match-picker', 'aria-labelledby': 'pickTitle' }, [
+      el('h3', { id: 'pickTitle', text: sure ? 'Is this the right film?' : 'Which film is this?' }),
+      el('p', { class: 'muted small', text: (sure ? 'Claude wasn\u2019t sure about this match.' : 'Claude couldn\u2019t find a match for \u201c' + m.title + '\u201d.') +
+        (cands.length ? ' Pick the film you saw' : ' Paste the film\u2019s IMDb link') +
+        (list.length > 1 ? ' and all ' + list.length + ' of these viewings will use it.' : '.') }),
+      cands.length ? el('ul', { class: 'candidates' }, cands.map(c => candidateCard(c, list))) : null,
+      imdbForm(list, cands.length ? 'None of these? Paste its IMDb link.' : 'IMDb link:')
+    ]);
   }
 
   function sameFilm(a, b) {
@@ -407,9 +493,11 @@
     return (h ? h + 'h ' : '') + (mm ? mm + 'm' : '').trim();
   }
 
-  function showDetail(id) {
+  function showDetail(id, again) {
     const m = state.movies.find(x => x.id === id);
-    if (!m) return;
+    if (!m) { if (again) closeDetail(); return; }
+    ui.detailId = id;
+    const scroll = again ? $('#detail .detail').scrollTop : 0;
     const i = m.info && m.info.status !== 'none' ? m.info : null;
     const body = $('#detailBody');
     clear(body);
@@ -430,10 +518,18 @@
         i && i.overview ? el('p', { class: 'detail-plot', text: i.overview }) : null,
         rows.length ? el('dl', { class: 'detail-facts-list' }, rows.map(r =>
           el('div', null, [el('dt', { text: r[0] }), el('dd', { text: r[1] })]))) : null,
-        !i ? el('p', { class: 'muted', text: m.info ? 'No details found for this film.' : 'Details haven\u2019t been looked up yet.' }) : null,
-        i && i.imdbId ? el('p', null, el('a', { href: 'https://www.imdb.com/title/' + i.imdbId + '/', target: '_blank', rel: 'noopener', text: 'Open on IMDb \u2197' })) : null
+        !i && !needsMatch(m) ? el('p', { class: 'muted', text: m.info ? 'No details found for this film.' : 'Details haven\u2019t been looked up yet.' }) : null,
+        i && i.imdbId ? el('p', null, el('a', { href: 'https://www.imdb.com/title/' + i.imdbId + '/', target: '_blank', rel: 'noopener', text: 'Open on IMDb \u2197' })) : null,
+        i && i.status === 'chosen' ? el('p', { class: 'muted small', text: 'You picked this film. Ask Claude Code to look up my new films to confirm it.' }) : null
       ])
     ]));
+    if (needsMatch(m)) body.appendChild(matchPicker(m, viewings));
+    else if (!Store.readOnly && i) {
+      body.appendChild(el('details', { class: 'wrong-film' }, [
+        el('summary', { class: 'small', text: 'Wrong film?' }),
+        imdbForm(viewings, 'Paste the right film\u2019s IMDb link and ' + (viewings.length > 1 ? 'all ' + viewings.length + ' viewings' : 'this viewing') + ' will use it.')
+      ]));
+    }
     body.appendChild(el('h3', { text: viewings.length > 1 ? 'Your ' + viewings.length + ' viewings' : 'Your viewing' }));
     body.appendChild(el('ul', { class: 'viewings' }, viewings.map(v => el('li', null, [
       el('span', null, [
@@ -445,6 +541,11 @@
     ]))));
     if (i) body.appendChild(el('p', { class: 'muted small attribution', text: 'Film details and posters from TMDB; ratings from IMDb. This product uses the TMDB API but is not endorsed or certified by TMDB.' }));
     const modal = $('#detail');
+    if (again) {
+      $('#detail .detail').scrollTop = scroll;
+      if (!modal.contains(document.activeElement)) $('#detailClose').focus(); // the focused button was replaced
+      return;
+    }
     modal.hidden = false;
     detailOpener = document.activeElement;
     $('#detailClose').focus();
@@ -453,6 +554,7 @@
   let detailOpener = null;
   function closeDetail() {
     $('#detail').hidden = true;
+    ui.detailId = '';
     if (detailOpener && detailOpener.focus) detailOpener.focus();
   }
   $('#detailClose').addEventListener('click', closeDetail);
@@ -477,10 +579,12 @@
   }
 
   function drawFilmRows() {
+    const unmatched = state.movies.filter(needsMatch).length;
+    if (!unmatched) ui.needsMatch = false;
     const q = $('#search').value.trim().toLowerCase();
     const y = $('#filterYear').value, f = $('#filterFormat').value;
     let rows = state.movies.filter(m =>
-      (!y || m.date.startsWith(y + '-')) && (!f || m.format === f) &&
+      (!y || m.date.startsWith(y + '-')) && (!f || m.format === f) && (!ui.needsMatch || needsMatch(m)) &&
       (!q || [m.title, m.screen, m.seat, m.format, m.notes].concat(m.info ? [m.info.matchedTitle, m.info.director,
         (m.info.genres || []).join(' '), (m.info.cast || []).join(' ')] : []).join(' ').toLowerCase().includes(q)));
     const { key, desc } = ui.sort;
@@ -494,6 +598,10 @@
     document.querySelectorAll('th.sortable').forEach(th => {
       th.setAttribute('aria-sort', th.dataset.sort === key ? (desc ? 'descending' : 'ascending') : 'none');
     });
+    const nb = $('#needsMatchBtn');
+    nb.hidden = !unmatched;
+    nb.textContent = 'Needs a match (' + unmatched + ')';
+    nb.setAttribute('aria-pressed', String(ui.needsMatch));
     $('#filmCount').textContent = rows.length === state.movies.length
       ? plural(rows.length, 'film') : rows.length + ' of ' + plural(state.movies.length, 'film');
 
@@ -512,6 +620,7 @@
         el('td', { class: 'thumb-col' }, thumb(m, 'poster-thumb')),
         el('td', { class: 'nowrap num', text: niceDate(m.date) }),
         el('td', null, [el('button', { type: 'button', class: 'linklike film-title', text: m.title, onclick: () => showDetail(m.id) }),
+          needsMatch(m) ? el('span', { class: 'match-flag', text: m.info.status === 'none' ? 'No match' : 'Check match' }) : null,
           m.notes ? el('span', { class: 'film-notes muted', text: m.notes }) : null]),
         el('td', null, el('span', { class: 'chip fmt-' + m.format.replace(/\W+/g, '').toLowerCase(), text: m.format })),
         el('td', { class: 'nowrap', text: m.screen || '\u2014' }),
@@ -526,6 +635,7 @@
   }
 
   ['#search', '#filterYear', '#filterFormat'].forEach(s => $(s).addEventListener('input', drawFilmRows));
+  $('#needsMatchBtn').addEventListener('click', () => { ui.needsMatch = !ui.needsMatch; drawFilmRows(); });
   document.querySelectorAll('th.sortable').forEach(th => {
     th.tabIndex = 0;
     const go = () => {

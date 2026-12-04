@@ -32,6 +32,11 @@ sites, so Claude does the look-ups and publishes the results as the artifact's o
   `titleKey` and `imdb` still match, so a renamed film shows as waiting for details.
 - `posters/t<tmdbId>.jpg` (gitignored; already in the artifact, which keeps files it isn't sent).
 - The database holds no details. A film's optional `imdb` field (from the Log form) pins its match.
+- Films with `status` none or review also get `candidates` (up to 5 suggestions with full details
+  and posters). The app flags them ("Needs a match") and offers the suggestions in the film's detail
+  panel; picking one, or pasting an IMDb link, sets the film's `imdb` field. The app shows a picked
+  suggestion straight away (status `chosen`); the next look-up pins it properly. Publish the
+  suggestions' posters along with the others.
 
 Needs the `movietracker` environment (allows api.themoviedb.org, image.tmdb.org,
 datasets.imdbws.com; the TMDB token is a network secret the proxy adds). Node's fetch needs
@@ -41,8 +46,8 @@ datasets.imdbws.com; the TMDB token is a network secret the proxy adds). Node's 
 2. `NODE_USE_ENV_PROXY=1 node tools/enrich.js films.json <scratch-dir> [overrides.json] --details data/details.json`
    looks up only films with no current entry, merges them into `data/details.json` and saves
    posters to `<scratch-dir>/posters/`. Overrides map a film id to a TMDB id, a `tt` id, or null.
-3. Show the user `<scratch-dir>/review.md` (uncertain or missing matches); fix with overrides and
-   rerun before publishing.
+3. Show the user `<scratch-dir>/review.md` (uncertain or missing matches). Fix clear mistakes with
+   overrides and rerun; the user can also settle any that remain in the app ("Needs a match").
 4. Copy new posters into `posters/`, then `publish_files` `data/details.json` and the new
    `posters/t*.jpg` files (at most 256 per call).
 5. Commit `data/details.json`; refresh `data/movies.json` too if publishing to Pages (the
