@@ -31,8 +31,8 @@ It runs in three places:
 
 ## The Claude artifact
 
-The artifact holds the same app, and its database already contains the films from
-`data/cineworld_movies.csv`. Under **Data → Unlimited card value**, enter your monthly fee and check
+The artifact holds the same app, and its database holds your films (imported from the original
+Cineworld spreadsheet). Under **Data → Unlimited card value**, enter your monthly fee and check
 the ticket prices.
 
 Only you (and anyone you share the artifact with as an Editor) can change films. Viewers can
