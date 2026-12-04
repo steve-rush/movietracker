@@ -12,6 +12,7 @@
   const LOCAL_KEY = 'movietracker.v1';
   const MOVIES = 'movies';
   const SETTINGS_DOC = 'config/settings';
+  const RECHECK = 'recheck';   // claude mode: films you asked Claude to look up again (doc id = film id)
   const DEFAULT_SETTINGS = {
     monthlyFee: null,
     memberSince: '',
@@ -29,14 +30,16 @@
     stale: false,          // claude mode: database not confirmed yet
     publishedAt: '',
     movies: [],
+    rechecks: new Set(),   // ids of films waiting for Claude to look them up again
     settings: withDefaults(null),
     onChange(fn) { listeners.push(fn); },
-    init, saveMovie, deleteMovie, saveSettings, addMany, replaceAll, deleteAll, download, snapshot,
+    init, saveMovie, deleteMovie, requestRecheck, askClaude, saveSettings, addMany, replaceAll, deleteAll, download, snapshot,
     DEFAULT_SETTINGS
   };
 
   let db = null;
   let downloads = null;
+  let comments = null;     // claude mode: posts a request to Claude as a comment on the artifact
   let rawMovies = [];      // claude mode: films as stored in the database
   let details = {};        // claude mode: data/details.json, film details looked up by Claude
 
@@ -87,8 +90,9 @@
   async function init() {
     const claude = root.claude && typeof root.claude.use === 'function' ? root.claude : null;
     if (claude) {
-      const [d, dl, user] = await Promise.all([claude.use('db'), claude.use('downloads'), claude.use('user')]);
+      const [d, dl, user, cm] = await Promise.all([claude.use('db'), claude.use('downloads'), claude.use('user'), claude.use('comments')]);
       downloads = dl;
+      comments = cm;
       if (d) {
         db = d;
         Store.mode = 'claude';
@@ -129,6 +133,10 @@
       Store.error = err && err.code;
       emit('error');
     });
+    db.collection(RECHECK).onSnapshot(snap => {
+      Store.rechecks = new Set(snap.docs.map(d => d.id));
+      if (Store.ready) emit('movies');
+    }, () => {});
     db.doc(SETTINGS_DOC).onSnapshot(snap => {
       Store.settings = withDefaults(snap.exists ? clone(snap.data()) : null);
       emit('settings');
@@ -210,6 +218,37 @@
     if (i >= 0) Store.movies[i] = m; else Store.movies.push(m);
     saveLocal();
     emit('movies');
+  }
+
+  /* Note films for Claude to look up again at its next look-up (claude mode only). */
+  async function requestRecheck(movies) {
+    guard();
+    if (Store.mode !== 'claude') throw new Error('Looking films up again works in the Claude artifact.');
+    const at = new Date().toISOString();
+    for (const m of movies) {
+      await withRetry(() => db.collection(RECHECK).doc(m.id).set({ title: m.title, date: m.date, requestedAt: at }));
+    }
+  }
+
+  /*
+   * Send Claude a request as a comment on the artifact, which wakes a Claude Code session that
+   * is watching it. Resolves 'sent', or why not: 'unavailable' (no comments here), 'no_session'
+   * (no Claude session can receive it now), 'consent' (you didn't allow it) or 'failed'.
+   */
+  async function askClaude(text, anchorEl) {
+    if (!comments || typeof comments.sendToClaude !== 'function') return 'unavailable';
+    try {
+      const can = await comments.canSendToClaude();
+      if (can !== 'available') return can === 'no_session' ? 'no_session' : 'unavailable';
+      const anchor = await comments.anchorFor(anchorEl);
+      await comments.sendToClaude({ anchor, text });
+      return 'sent';
+    } catch (e) {
+      const code = e && e.code;
+      if (code === 'consent_required') return 'consent';
+      if (code === 'claude_unavailable') return 'no_session';
+      return 'failed';
+    }
   }
 
   async function deleteMovie(id) {

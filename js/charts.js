@@ -121,9 +121,12 @@
       tr.appendChild(el('th', { scope: 'row', text: r.year }));
       r.months.forEach((c, i) => {
         const step = c === 0 ? 0 : Math.max(1, Math.ceil((c / max) * steps));
+        // Tooltip: the count, then the films seen that month, one per line.
+        const names = (r.titles && r.titles[i]) || [];
+        const shown = names.length > 12 ? names.slice(0, 11).concat(['and ' + (names.length - 11) + ' more']) : names;
         tr.appendChild(el('td', {
           class: 'heat h' + step, tabindex: '0',
-          'data-tip': monthNames[i] + ' ' + r.year + ': ' + c + (c === 1 ? ' film' : ' films')
+          'data-tip': [monthNames[i] + ' ' + r.year + ': ' + c + (c === 1 ? ' film' : ' films')].concat(shown).join('\n')
         }, c ? String(c) : ''));
       });
       tr.appendChild(el('td', { class: 'heat-total', text: String(r.months.reduce((a, b) => a + b, 0)) }));
@@ -140,7 +143,11 @@
   /* Shared hover/focus tooltip for any element with data-tip. */
   function bindTooltips(container, tooltip) {
     function show(target, x, y) {
-      tooltip.textContent = target.getAttribute('data-tip');
+      // The first line is the heading; any further lines (film names) are listed under it.
+      const lines = target.getAttribute('data-tip').split('\n');
+      tooltip.textContent = '';
+      tooltip.appendChild(el('span', { class: 'tip-head', text: lines[0] }));
+      if (lines.length > 1) tooltip.appendChild(el('ul', { class: 'tip-list' }, lines.slice(1).map(t => el('li', { text: t }))));
       tooltip.hidden = false;
       const r = tooltip.getBoundingClientRect();
       let left = x + 14, top = y - r.height - 10;

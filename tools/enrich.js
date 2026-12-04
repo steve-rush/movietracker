@@ -2,11 +2,12 @@
 /*
  * Look up details for films from TMDB, with IMDb ratings from IMDb's datasets.
  *
- *   NODE_USE_ENV_PROXY=1 node tools/enrich.js films.json out-dir [overrides.json] [--details data/details.json]
+ *   NODE_USE_ENV_PROXY=1 node tools/enrich.js films.json out-dir [overrides.json] [--details data/details.json] [--force id,id]
  *
  * With --details, films whose entry there is current are skipped, and new results are merged
  * into that file (the artifact reads it; entries carry forTitle/forImdb so a renamed film is
- * looked up again). Films it can't match, or isn't sure about, keep up to 5 `candidates`
+ * looked up again; --force looks up the given film ids even when current, e.g. the ones in the
+ * artifact's `recheck` collection). Films it can't match, or isn't sure about, keep up to 5 `candidates`
  * (full details, with posters) so the app can offer you a choice; picking one sets the
  * film's `imdb` field, which pins it at the next run.
  *
@@ -32,6 +33,8 @@ const RATINGS = 'https://datasets.imdbws.com/title.ratings.tsv.gz';
 const argv = process.argv.slice(2);
 const di = argv.indexOf('--details');
 const detailsFile = di >= 0 ? argv.splice(di, 2)[1] : '';
+const fi = argv.indexOf('--force');
+const force = new Set(fi >= 0 ? argv.splice(fi, 2)[1].split(',').map(s => s.trim()).filter(Boolean) : []);
 const [filmsFile, outDir, overridesFile] = argv;
 if (!filmsFile || !outDir) {
   console.error('usage: node tools/enrich.js films.json out-dir [overrides.json]');
@@ -185,7 +188,7 @@ async function main() {
     return !needsChoice(k.status) || Array.isArray(k.candidates); // older entries had no suggestions
   };
   if (detailsFile) {
-    films = films.filter(f => !current(f));
+    films = films.filter(f => force.has(f.id) || !current(f));
     console.error(films.length + ' films need details');
   }
   const overrides = overridesFile ? JSON.parse(fs.readFileSync(overridesFile, 'utf8')) : {};
@@ -195,7 +198,14 @@ async function main() {
   const matches = new Array(films.length);
   let done = 0;
   await pool(films, 8, async (film, i) => {
-    matches[i] = await match(film, Object.prototype.hasOwnProperty.call(overrides, film.id) ? overrides[film.id] : undefined);
+    let ov = Object.prototype.hasOwnProperty.call(overrides, film.id) ? overrides[film.id] : undefined;
+    // Forced, but nothing about the film changed: keep its match (or lack of one) and refresh the
+    // details and suggestions, so a match corrected by hand stays corrected.
+    if (ov === undefined && force.has(film.id) && current(film)) {
+      if (known[film.id].status === 'matched') ov = known[film.id].tmdbId;
+      else if (known[film.id].status === 'none') ov = null; // still unmatched: just refresh the suggestions
+    }
+    matches[i] = await match(film, ov);
     if (++done % 50 === 0) console.error('matched ' + done + '/' + films.length);
   });
 
