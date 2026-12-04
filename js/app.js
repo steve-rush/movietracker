@@ -194,11 +194,60 @@
     });
   }
 
+  /* ---------- screen drop-down ---------- */
+  const OTHER = '__other__';
+  const screenSelect = $('#screenSelect');
+  const screenOther = $('#screenOther');
+
+  // "Screen 2" before "Screen 10", then named screens (IMAX, 4DX, Studio B...) alphabetically.
+  function screenOrder(a, b) {
+    const na = a.match(/^Screen (\d+)$/), nb = b.match(/^Screen (\d+)$/);
+    if (na && nb) return Number(na[1]) - Number(nb[1]);
+    if (na) return -1;
+    if (nb) return 1;
+    return a.localeCompare(b);
+  }
+
+  function knownScreens() {
+    return Array.from(new Set(state.movies.map(m => m.screen).filter(Boolean))).sort(screenOrder);
+  }
+
+  // Rebuild the options from the films, keeping the current choice (and any extra value given).
+  function fillScreenSelect(extra) {
+    const current = screenSelect.value;
+    const screens = knownScreens();
+    [current, extra].forEach(v => { if (v && v !== OTHER && !screens.includes(v)) screens.push(v); });
+    screens.sort(screenOrder);
+    clear(screenSelect);
+    screenSelect.appendChild(el('option', { value: '', text: 'Not recorded' }));
+    screens.forEach(v => screenSelect.appendChild(el('option', { value: v, text: v })));
+    screenSelect.appendChild(el('option', { value: OTHER, text: 'Other\u2026' }));
+    screenSelect.value = current || '';
+  }
+
+  function setScreen(value) {
+    fillScreenSelect(value);
+    screenSelect.value = value || '';
+    screenOther.hidden = true;
+    screenOther.required = false;
+    screenOther.value = '';
+  }
+
+  function getScreen() {
+    return screenSelect.value === OTHER ? screenOther.value : screenSelect.value;
+  }
+
+  screenSelect.addEventListener('change', () => {
+    const other = screenSelect.value === OTHER;
+    screenOther.hidden = !other;
+    screenOther.required = other;
+    if (other) screenOther.focus();
+  });
+
   // Picking IMAX / 4DX / ScreenX fills the screen in for you.
   $('#formatSelect').addEventListener('change', e => {
-    const screen = form.elements.screen;
     const map = { 'IMAX': 'IMAX', 'IMAX 3D': 'IMAX', '4DX': '4DX', 'ScreenX': 'ScreenX', 'SuperScreen': 'SuperScreen' };
-    if (map[e.target.value] && !screen.value) screen.value = map[e.target.value];
+    if (map[e.target.value] && !getScreen()) setScreen(map[e.target.value]);
   });
 
   function resetForm() {
@@ -206,6 +255,7 @@
     form.elements.id.value = '';
     form.elements.date.value = today();
     form.elements.format.value = 'Standard';
+    setScreen('');
     setRating(0);
     $('#formTitle').textContent = 'Log a film';
     $('#formHint').textContent = 'Record the ticket as soon as you\u2019ve booked or seen it.';
@@ -224,7 +274,7 @@
       form.elements.date.value = m.date;
       form.elements.time.value = m.time || '';
       form.elements.format.value = M.FORMATS.includes(m.format) ? m.format : 'Standard';
-      form.elements.screen.value = m.screen;
+      setScreen(m.screen);
       form.elements.seat.value = m.seat;
       form.elements.notes.value = m.notes || '';
       setRating(m.rating || 0);
@@ -243,7 +293,7 @@
     const movie = M.makeMovie({
       id: f.id.value || undefined,
       title: f.title.value, date: f.date.value, time: f.time.value, format: f.format.value,
-      screen: f.screen.value, seat: f.seat.value, notes: f.notes.value, rating: ui.rating
+      screen: getScreen(), seat: f.seat.value, notes: f.notes.value, rating: ui.rating
     });
     if (!movie.title || !movie.date) { toast('A film needs a title and a date.'); return; }
     const editing = !!f.id.value;
@@ -294,7 +344,7 @@
       state.movies.forEach(m => { if (m[key]) counts.set(m[key], (counts.get(m[key]) || 0) + 1); });
       return Array.from(counts).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     };
-    fillDatalist('#screenList', byUse('screen'));
+    fillScreenSelect();
     fillDatalist('#seatList', byUse('seat').slice(0, 30));
     fillDatalist('#titleList', Array.from(new Set(M.sortByDate(state.movies, true).map(m => m.title))).slice(0, 200));
 
