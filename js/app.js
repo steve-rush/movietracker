@@ -388,8 +388,36 @@
   }
 
   // New or changed films, and films whose suggested match you picked, wait for Claude to look them up.
+  function waitingList() {
+    return state.movies.filter(m => !m.info || m.info.status === 'chosen' || Store.rechecks.has(m.id));
+  }
   function waitingForDetails() {
-    return state.movies.filter(m => !m.info || m.info.status === 'chosen').length;
+    return waitingList().length;
+  }
+
+  const canLookUp = () => Store.mode === 'claude' && !Store.readOnly;
+
+  /*
+   * "Look up again": note the films in the database (so the next look-up includes them) and ask
+   * Claude to do it now, through a comment on the artifact that wakes Claude Code.
+   */
+  async function lookUp(list, btn) {
+    if (!list.length) return;
+    if (btn) btn.disabled = true;
+    try {
+      if (!await attempt(() => Store.requestRecheck(list))) return;
+      const names = list.slice(0, 30).map(m => m.title + ' (' + m.id + ', seen ' + m.date + ')');
+      if (list.length > 30) names.push('and ' + (list.length - 30) + ' more in the recheck collection');
+      const text = 'Please look up film details for ' + plural(list.length, 'film') +
+        ' (Movie Tracker: the "look up my new films" steps in CLAUDE.md, including the recheck collection): ' + names.join('; ') + '.';
+      const result = await Store.askClaude(text, document.querySelector('.brand'));
+      const what = list.length === 1 ? list[0].title : plural(list.length, 'film');
+      if (result === 'sent') toast('Asked Claude to look up ' + what + '. The details will appear here when it\u2019s done, usually within a few minutes.');
+      else if (result === 'consent') toast('Saved for later: the page wasn\u2019t allowed to message Claude. Ask Claude Code to look up my new films.');
+      else toast('Saved for later: Claude isn\u2019t connected right now. Ask Claude Code to look up my new films.');
+    } finally {
+      if (btn) btn.disabled = false;
+    }
   }
 
   // Films Claude couldn't match, or wasn't sure about: you pick the right one.
@@ -410,7 +438,9 @@
     }
     if (n) {
       node.append(el('span', { class: 'pending-line' }, [plural(n, 'film is', 'films are') +
-        ' waiting for details (poster, cast, IMDb rating). Ask Claude Code to ', el('em', { text: 'look up my new films' }), '.']));
+        ' waiting for details (poster, cast, IMDb rating). '].concat(canLookUp()
+        ? [el('button', { type: 'button', class: 'small', text: 'Look up now', onclick: e => lookUp(waitingList(), e.currentTarget) })]
+        : ['Ask Claude Code to ', el('em', { text: 'look up my new films' }), '.'])));
     }
   }
 
@@ -523,6 +553,16 @@
         i && i.status === 'chosen' ? el('p', { class: 'muted small', text: 'You picked this film. Ask Claude Code to look up my new films to confirm it.' }) : null
       ])
     ]));
+    if (canLookUp()) {
+      const queued = viewings.filter(v => Store.rechecks.has(v.id)).length;
+      body.appendChild(el('p', { class: 'lookup-row' }, [
+        el('button', { type: 'button', class: 'ghost small', text: queued ? 'Ask Claude again' : 'Look up again',
+          onclick: e => lookUp(viewings, e.currentTarget) }),
+        el('span', { class: 'muted small', text: queued
+          ? 'Waiting for Claude to look this film up again.'
+          : 'Changed the title or IMDb link? Look the film up again to refresh its details.' })
+      ]));
+    }
     if (needsMatch(m)) body.appendChild(matchPicker(m, viewings));
     else if (!Store.readOnly && i) {
       body.appendChild(el('details', { class: 'wrong-film' }, [
@@ -706,6 +746,8 @@
       tile('Favourite seat', s.favouriteSeat ? s.favouriteSeat.label : '\u2014',
         s.favouriteSeat ? plural(s.favouriteSeat.count, 'time') : ''),
       tile('Favourite day', s.favouriteWeekday, ''),
+      tile('Unlimited screenings', s.unlimitedScreenings.toLocaleString('en-GB'),
+        s.unlimitedScreenings ? Math.round(s.unlimitedScreenings / s.total * 100) + '% of your visits' : 'members-only previews'),
       tile('Premium formats', Math.round(s.premiumShare * 100) + '%', 'IMAX, 4DX, ScreenX & SuperScreen'),
       !yr || isCurrentYear ? tile('Last visit', s.daysSinceLast === 0 ? 'Today' : plural(s.daysSinceLast, 'day') + ' ago',
         s.last ? s.last.title : '') : null,

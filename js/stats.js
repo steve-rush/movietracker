@@ -149,13 +149,13 @@
 
     s.perYear = s.years.map(y => ({ label: y, count: allMovies.filter(m => m.date.startsWith(y + '-')).length }));
 
-    s.heatmap = s.years.map(y => ({
-      year: y,
-      months: Movies.MONTHS.map((_, i) => {
+    s.heatmap = s.years.map(y => {
+      const inMonth = Movies.MONTHS.map((_, i) => {
         const key = y + '-' + String(i + 1).padStart(2, '0');
-        return allMovies.filter(m => m.date.startsWith(key)).length;
-      })
-    }));
+        return allSorted.filter(m => m.date.startsWith(key));
+      });
+      return { year: y, months: inMonth.map(l => l.length), titles: inMonth.map(monthTitles) };
+    });
 
     s.perMonthOfYear = Movies.MONTHS.map((name, i) => ({
       label: name.slice(0, 3),
@@ -163,6 +163,7 @@
     }));
 
     s.byFormat = ranked(countBy(movies, m => m.format));
+    s.unlimitedScreenings = movies.filter(m => m.format === 'Unlimited Screening').length;
     s.premiumShare = movies.filter(m => m.format !== 'Standard' && m.format !== 'Unlimited Screening').length / movies.length;
     s.byScreen = ranked(countBy(movies, m => m.screen));
     s.byRow = ranked(countBy(movies, m => Movies.seatRow(m.seat)))
@@ -183,7 +184,18 @@
     return s;
   }
 
-  const Stats = { compute, repeats, records, value, weekdayIndex, weekStart, monthsInclusive, WEEKDAYS };
+  /* The films seen in a month, in date order, with repeat viewings counted ("Dune ×2"). */
+  function monthTitles(list) {
+    const seen = new Map();
+    list.forEach(m => {
+      const k = Movies.titleKey(m.title);
+      if (seen.has(k)) seen.get(k).n++;
+      else seen.set(k, { title: m.title, n: 1 });
+    });
+    return Array.from(seen.values()).map(t => t.n > 1 ? t.title + ' \u00d7' + t.n : t.title);
+  }
+
+  const Stats = { compute, monthTitles, repeats, records, value, weekdayIndex, weekStart, monthsInclusive, WEEKDAYS };
   if (typeof module !== 'undefined' && module.exports) module.exports = Stats;
   else root.Stats = Stats;
 })(this);

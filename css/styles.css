@@ -357,3 +357,10 @@ button.linklike.film-title:hover { text-decoration: underline; }
   .candidate { grid-template-columns: 32px minmax(0, 1fr); }
   .candidate > button { grid-column: 2; justify-self: start; }
 }
+
+.tip-head { display: block; }
+.tip-list { margin: 0.25rem 0 0; padding: 0 0 0 1rem; font-weight: 400; }
+.tip-list li { margin: 0.05rem 0; }
+
+.lookup-row { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin: 1rem 0 0; }
+.pending-line .small { margin-left: 0.25rem; }

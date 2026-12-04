@@ -38,13 +38,20 @@ sites, so Claude does the look-ups and publishes the results as the artifact's o
   suggestion straight away (status `chosen`); the next look-up pins it properly. Publish the
   suggestions' posters along with the others.
 
+The app's **Look up again** / **Look up now** buttons (artifact only) write a document per film to
+the `recheck` collection (`{title, date, requestedAt}`, id = film id) and send Claude a comment on the
+artifact, which wakes a watching Claude Code session. On such a comment (or when asked to look up
+films): read the thread with `read_comments`, do the steps below with `--force <ids from recheck>`,
+then delete those `recheck` documents with `db_write`, and reply in the thread with what was found.
+If no session is watching, the request waits in `recheck` for the next look-up.
+
 Needs the `movietracker` environment (allows api.themoviedb.org, image.tmdb.org,
 datasets.imdbws.com; the TMDB token is a network secret the proxy adds). Node's fetch needs
 `NODE_USE_ENV_PROXY=1`. Steps:
 
-1. Read `movies` with `db_list` and write the films to a scratch `films.json`.
+1. Read `movies` and `recheck` with `db_list` and write the films to a scratch `films.json`.
 2. `NODE_USE_ENV_PROXY=1 node tools/enrich.js films.json <scratch-dir> [overrides.json] --details data/details.json`
-   looks up only films with no current entry, merges them into `data/details.json` and saves
+   (add `--force <id,id>` for the films in `recheck`) looks up only films with no current entry, merges them into `data/details.json` and saves
    posters to `<scratch-dir>/posters/`. Overrides map a film id to a TMDB id, a `tt` id, or null.
 3. Show the user `<scratch-dir>/review.md` (uncertain or missing matches). Fix clear mistakes with
    overrides and rerun; the user can also settle any that remain in the app ("Needs a match").

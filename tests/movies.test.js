@@ -102,3 +102,14 @@ test('movies.json snapshot imports, keeping settings', () => {
   assert.equal(r.settings.monthlyFee, 20);
   assert.equal(M.importJSON(text, r.movies).duplicates, 1);
 });
+
+test('month tooltips list the films, and Unlimited screenings are counted', () => {
+  const mk = (title, date, format) => M.makeMovie({ title, date, format: format || 'Standard' });
+  const list = [mk('Dune', '2024-03-01'), mk('Wicked', '2024-03-20', 'Unlimited Screening'), mk('dune', '2024-03-10', 'IMAX'), mk('Barbie', '2024-04-02')];
+  const s = Stats.compute(list, { today: '2024-05-01' });
+  const row = s.heatmap.find(r => r.year === '2024');
+  assert.equal(row.months[2], 3);
+  assert.deepEqual(row.titles[2], ['Dune ×2', 'Wicked']);
+  assert.deepEqual(row.titles[0], []);
+  assert.equal(s.unlimitedScreenings, 1);
+});
