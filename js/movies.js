@@ -152,8 +152,24 @@
    * Month/Year columns are ignored: they are derived from Date.
    */
   function importCSV(text, existing) {
+    return importRows(CSV.parseObjects(text), existing);
+  }
+
+  /* Import a movies.json snapshot (this app's GitHub Pages format) or a bare array of records. */
+  function importJSON(text, existing) {
+    const data = JSON.parse(text);
+    const list = Array.isArray(data) ? data : (data && data.movies) || [];
+    const rows = list.map(m => ({
+      Movie: m.title, Date: m.date, Type: m.format, Screen: m.screen, Seat: m.seat,
+      Time: m.time, Rating: m.rating, Notes: m.notes
+    }));
+    const result = importRows(rows, existing);
+    result.settings = !Array.isArray(data) && data ? data.settings : undefined;
+    return result;
+  }
+
+  function importRows(rows, existing) {
     existing = existing || [];
-    const rows = CSV.parseObjects(text);
     const movies = [];
     const skipped = [];
     const warnings = [];
@@ -165,7 +181,7 @@
       const title = pick(row, ['movie', 'title', 'film']);
       const dateRaw = pick(row, ['date']);
       if (!cleanText(title)) {
-        if (cleanText(dateRaw)) skipped.push({ line, reason: 'No movie title' });
+        if (cleanText(String(dateRaw))) skipped.push({ line, reason: 'No movie title' });
         return; // blank padding rows are skipped silently
       }
       const m = makeMovie({
@@ -222,7 +238,7 @@
 
   const Movies = {
     FORMATS, MONTHS, cleanText, cleanTitle, titleKey, normaliseFormat, normaliseScreen,
-    normaliseSeat, seatRow, parseDate, toISO, formatDateUK, makeMovie, importCSV, exportCSV,
+    normaliseSeat, seatRow, parseDate, toISO, formatDateUK, makeMovie, importCSV, importJSON, exportCSV,
     sortByDate, daysBetween, sameViewing, newId
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Movies;

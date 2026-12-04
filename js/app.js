@@ -4,42 +4,23 @@
 
   const { el, hbars, columns, heatmap, bindTooltips } = window.Charts;
   const M = window.Movies;
-  const STORE_KEY = 'movietracker.v1';
   const THEME_KEY = 'movietracker.theme';
-
-  const DEFAULT_SETTINGS = {
-    monthlyFee: null,
-    memberSince: '',
-    prices: { 'Standard': 13.99, 'IMAX': 18.49, 'IMAX 3D': 19.49, '4DX': 18.99, 'ScreenX': 16.99,
-      'SuperScreen': 15.99, 'Unlimited Screening': 13.99, 'Event': 15.00 },
-    extras: { 'Standard': 0, 'IMAX': 0, 'IMAX 3D': 0, '4DX': 0, 'ScreenX': 0,
-      'SuperScreen': 0, 'Unlimited Screening': 0, 'Event': 0 }
-  };
-
-  /* ---------- storage ---------- */
-  const state = load();
   const ui = { sort: { key: 'date', desc: true }, statsYear: '', rating: 0 };
 
-  function load() {
-    try {
-      const raw = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
-      return {
-        movies: Array.isArray(raw.movies) ? raw.movies : [],
-        settings: Object.assign({}, DEFAULT_SETTINGS, raw.settings || {}, {
-          prices: Object.assign({}, DEFAULT_SETTINGS.prices, (raw.settings || {}).prices),
-          extras: Object.assign({}, DEFAULT_SETTINGS.extras, (raw.settings || {}).extras)
-        })
-      };
-    } catch (e) {
-      return { movies: [], settings: JSON.parse(JSON.stringify(DEFAULT_SETTINGS)) };
-    }
-  }
+  // Read-through view of the store, so the rest of the code can keep saying state.movies.
+  const state = {
+    get movies() { return Store.movies; },
+    get settings() { return Store.settings; }
+  };
 
-  function save() {
+  async function attempt(fn, okMsg) {
     try {
-      localStorage.setItem(STORE_KEY, JSON.stringify(state));
+      await fn();
+      if (okMsg) toast(okMsg);
+      return true;
     } catch (e) {
-      toast('Could not save: browser storage is full or blocked.');
+      toast(e.message || 'Something went wrong.');
+      return false;
     }
   }
 
@@ -49,7 +30,7 @@
     const d = new Date();
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   };
-  const money = (n) => '£' + Number(n).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const money = (n) => '\u00a3' + Number(n).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const plural = (n, word, pl) => n + ' ' + (n === 1 ? word : (pl || word + 's'));
 
   function niceDate(iso, opts) {
@@ -64,7 +45,7 @@
   }
 
   function stars(n) {
-    return n ? '★'.repeat(n) + '☆'.repeat(5 - n) : '';
+    return n ? '\u2605'.repeat(n) + '\u2606'.repeat(5 - n) : '';
   }
 
   let toastTimer;
@@ -78,17 +59,56 @@
 
   function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
 
+  /* In-page replacement for confirm(), which Claude artifacts block. */
+  function ask(message, okLabel, danger) {
+    return new Promise(resolve => {
+      const modal = $('#modal'), ok = $('#modalOk'), cancel = $('#modalCancel');
+      $('#modalText').textContent = message;
+      $('#modalProgress').hidden = true;
+      $('#modalActions').hidden = false;
+      ok.textContent = okLabel || 'OK';
+      ok.className = danger ? 'danger primary' : 'primary';
+      modal.hidden = false;
+      ok.focus();
+      const done = (v) => {
+        modal.hidden = true;
+        ok.onclick = cancel.onclick = modal.onkeydown = null;
+        resolve(v);
+      };
+      ok.onclick = () => done(true);
+      cancel.onclick = () => done(false);
+      modal.onkeydown = (e) => { if (e.key === 'Escape') done(false); };
+    });
+  }
+
+  /* Progress dialog for long saves. */
+  function progressDialog(message) {
+    const modal = $('#modal');
+    $('#modalText').textContent = message;
+    $('#modalProgress').hidden = false;
+    $('#modalActions').hidden = true;
+    $('#modalBar').style.width = '0';
+    modal.hidden = false;
+    return {
+      update(n, total, label) {
+        $('#modalText').textContent = (label || message) + ' … ' + n + ' of ' + total;
+        $('#modalBar').style.width = Math.round((n / total) * 100) + '%';
+      },
+      close() { modal.hidden = true; }
+    };
+  }
+
   /* ---------- theme ---------- */
   function applyTheme(theme) {
     if (theme) document.documentElement.setAttribute('data-theme', theme);
     else document.documentElement.removeAttribute('data-theme');
   }
-  applyTheme(localStorage.getItem(THEME_KEY));
+  try { applyTheme(localStorage.getItem(THEME_KEY)); } catch (e) { /* storage blocked */ }
   $('#themeToggle').addEventListener('click', () => {
     const current = document.documentElement.getAttribute('data-theme') ||
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     const next = current === 'dark' ? 'light' : 'dark';
-    localStorage.setItem(THEME_KEY, next);
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) { /* storage blocked */ }
     applyTheme(next);
   });
 
@@ -96,7 +116,11 @@
   const TABS = ['log', 'films', 'stats', 'data'];
   function route() {
     let tab = location.hash.slice(1);
-    if (!TABS.includes(tab)) tab = state.movies.length ? 'log' : 'data';
+    if (!TABS.includes(tab) || (Store.readOnly && (tab === 'log' || tab === 'data'))) {
+      tab = Store.readOnly ? 'stats' : state.movies.length ? 'log' : 'data';
+    }
+    $('#loading').hidden = Store.ready;
+    if (!Store.ready) { TABS.forEach(t => { $('#view-' + t).hidden = true; }); return; }
     TABS.forEach(t => {
       $('#view-' + t).hidden = t !== tab;
       const link = document.querySelector('[data-tab="' + t + '"]');
@@ -110,6 +134,40 @@
   }
   window.addEventListener('hashchange', route);
 
+  function currentTab() {
+    return TABS.find(t => !$('#view-' + t).hidden);
+  }
+
+  /* Data changed (here, on another device, or by Claude): redraw the open view in place. */
+  function refresh(what) {
+    renderBanner();
+    if (!$('#loading').hidden || !currentTab()) { route(); return; }
+    const tab = currentTab();
+    if (tab === 'log') renderLog();
+    if (tab === 'films') renderFilms();
+    if (tab === 'stats') renderStats();
+    if (tab === 'data') { if (what === 'settings') fillSettings(); renderStorageInfo(); }
+  }
+
+  function renderBanner() {
+    const b = $('#modeBanner');
+    document.body.classList.toggle('read-only', Store.readOnly);
+    $('#themeToggle').hidden = Store.mode === 'claude'; // Claude's own theme setting applies there
+    let text = '', warn = false;
+    if (Store.mode === 'claude') {
+      if (Store.error) { text = 'Your saved films can’t be reached (' + Store.error + '). Reload to try again.'; warn = true; }
+      else if (Store.stale && Store.ready) { text = 'Still connecting to your saved films — what you see may be out of date.'; warn = true; }
+      else if (Store.readOnly) text = 'Viewing only: you can’t change these films.';
+    } else if (Store.mode === 'published') {
+      text = 'Read-only snapshot' + (Store.publishedAt ? ', updated ' + niceDate(Store.publishedAt.slice(0, 10)) : '') + '.';
+    } else if (Store.mode === 'local') {
+      text = 'Saved in this browser only. Open the Claude artifact to keep films in your Claude account.';
+    }
+    b.textContent = text;
+    b.classList.toggle('warn', warn);
+    b.hidden = !text;
+  }
+
   /* ---------- log form ---------- */
   const form = $('#movieForm');
 
@@ -118,7 +176,7 @@
   const starBox = $('#stars');
   for (let i = 1; i <= 5; i++) {
     starBox.appendChild(el('button', {
-      type: 'button', class: 'star', 'data-value': i, role: 'radio', 'aria-label': plural(i, 'star'), text: '★'
+      type: 'button', class: 'star', 'data-value': i, role: 'radio', 'aria-label': plural(i, 'star'), text: '\u2605'
     }));
   }
   starBox.addEventListener('click', e => {
@@ -150,7 +208,7 @@
     form.elements.format.value = 'Standard';
     setRating(0);
     $('#formTitle').textContent = 'Log a film';
-    $('#formHint').textContent = 'Record the ticket as soon as you’ve booked or seen it.';
+    $('#formHint').textContent = 'Record the ticket as soon as you\u2019ve booked or seen it.';
     $('#saveBtn').textContent = 'Save film';
     $('#cancelEdit').hidden = true;
     $('#deleteBtn').hidden = true;
@@ -189,18 +247,22 @@
     });
     if (!movie.title || !movie.date) { toast('A film needs a title and a date.'); return; }
     const editing = !!f.id.value;
-    if (!editing && state.movies.some(x => M.sameViewing(x, movie)) &&
-      !confirm(movie.title + ' is already logged on ' + niceDate(movie.date) + '. Log it again?')) {
-      return;
-    }
-    if (editing) state.movies = state.movies.map(x => x.id === movie.id ? movie : x);
-    else state.movies.push(movie);
-    save();
-    const seen = state.movies.filter(x => M.titleKey(x.title) === M.titleKey(movie.title)).length;
-    toast((editing ? 'Updated ' : 'Logged ') + movie.title +
-      (!editing ? ' — film #' + state.movies.length + (seen > 1 ? ', your ' + ordinal(seen) + ' viewing' : '') : ''));
-    resetForm();
-    renderLog();
+    (async () => {
+      if (!editing && state.movies.some(x => M.sameViewing(x, movie)) &&
+        !await ask(movie.title + ' is already logged on ' + niceDate(movie.date) + '. Log it again?', 'Log again')) {
+        return;
+      }
+      const saveBtn = $('#saveBtn');
+      saveBtn.disabled = true;
+      const ok = await attempt(() => Store.saveMovie(movie));
+      saveBtn.disabled = false;
+      if (!ok) return;
+      const seen = state.movies.filter(x => M.titleKey(x.title) === M.titleKey(movie.title)).length;
+      toast((editing ? 'Updated ' : 'Logged ') + movie.title +
+        (!editing ? ' — film #' + state.movies.length + (seen > 1 ? ', your ' + ordinal(seen) + ' viewing' : '') : ''));
+      resetForm();
+      renderLog();
+    })();
   });
 
   function ordinal(n) {
@@ -209,13 +271,11 @@
   }
 
   $('#cancelEdit').addEventListener('click', () => { resetForm(); location.hash = '#films'; });
-  $('#deleteBtn').addEventListener('click', () => {
+  $('#deleteBtn').addEventListener('click', async () => {
     const id = form.elements.id.value;
     const m = state.movies.find(x => x.id === id);
-    if (m && confirm('Delete ' + m.title + ' (' + niceDate(m.date) + ')?')) {
-      state.movies = state.movies.filter(x => x.id !== id);
-      save();
-      toast('Deleted ' + m.title);
+    if (!m || !await ask('Delete ' + m.title + ' (' + niceDate(m.date) + ')?', 'Delete', true)) return;
+    if (await attempt(() => Store.deleteMovie(id), 'Deleted ' + m.title)) {
       resetForm();
       location.hash = '#films';
     }
@@ -244,7 +304,7 @@
     $('#recentCard').hidden = !recent.length;
     recent.forEach(m => list.appendChild(el('li', null, [
       el('button', { type: 'button', class: 'linklike', text: m.title, onclick: () => editMovie(m.id) }),
-      el('span', { class: 'muted', text: ' ' + niceDate(m.date) + ' · ' + [m.format, m.screen, m.seat].filter(Boolean).join(' · ') })
+      el('span', { class: 'muted', text: ' ' + niceDate(m.date) + ' \u00b7 ' + [m.format, m.screen, m.seat].filter(Boolean).join(' \u00b7 ') })
     ])));
   }
 
@@ -289,7 +349,8 @@
     clear(tbody);
     if (!state.movies.length) {
       tbody.appendChild(el('tr', null, el('td', { colspan: '7', class: 'empty' }, [
-        'No films yet. ', el('a', { href: '#data', text: 'Import your CSV' }), ' or ', el('a', { href: '#log', text: 'log a film' }), '.'
+        'No films yet.', Store.readOnly ? null : ' ', Store.readOnly ? null : el('a', { href: '#data', text: 'Import your CSV' }),
+        Store.readOnly ? null : ' or ', Store.readOnly ? null : el('a', { href: '#log', text: 'log a film' }), Store.readOnly ? null : '.'
       ])));
       return;
     }
@@ -300,10 +361,10 @@
         el('td', null, [el('span', { class: 'film-title', text: m.title }),
           m.notes ? el('span', { class: 'film-notes muted', text: m.notes }) : null]),
         el('td', null, el('span', { class: 'chip fmt-' + m.format.replace(/\W+/g, '').toLowerCase(), text: m.format })),
-        el('td', { class: 'nowrap', text: m.screen || '—' }),
-        el('td', { class: 'nowrap num', text: m.seat || '—' }),
+        el('td', { class: 'nowrap', text: m.screen || '\u2014' }),
+        el('td', { class: 'nowrap num', text: m.seat || '\u2014' }),
         el('td', { class: 'nowrap stars-cell', 'aria-label': m.rating ? plural(m.rating, 'star') : 'Not rated', text: stars(m.rating) }),
-        el('td', { class: 'nowrap' }, el('button', {
+        el('td', { class: 'nowrap edit-only' }, el('button', {
           type: 'button', class: 'ghost small', text: 'Edit', 'aria-label': 'Edit ' + m.title, onclick: () => editMovie(m.id)
         }))
       ]));
@@ -348,7 +409,8 @@
     clear(picker);
 
     if (!state.movies.length) {
-      body.appendChild(el('div', { class: 'card empty' }, ['No films yet. ', el('a', { href: '#data', text: 'Import your CSV' }), ' to see your stats.']));
+      body.appendChild(el('div', { class: 'card empty' }, Store.readOnly ? 'No films yet.'
+        : ['No films yet. ', el('a', { href: '#data', text: 'Import your CSV' }), ' to see your stats.']));
       return;
     }
 
@@ -378,13 +440,13 @@
       tile('Different films', s.distinct.toLocaleString('en-GB'),
         s.total - s.distinct ? plural(s.total - s.distinct, 'repeat viewing') : 'no repeats'),
       tile('Per month', s.perMonth.toFixed(1), 'average over ' + plural(s.months, 'month')),
-      tile('Favourite seat', s.favouriteSeat ? s.favouriteSeat.label : '—',
+      tile('Favourite seat', s.favouriteSeat ? s.favouriteSeat.label : '\u2014',
         s.favouriteSeat ? plural(s.favouriteSeat.count, 'time') : ''),
       tile('Favourite day', s.favouriteWeekday, ''),
       tile('Premium formats', Math.round(s.premiumShare * 100) + '%', 'IMAX, 4DX, ScreenX & SuperScreen'),
       !yr || isCurrentYear ? tile('Last visit', s.daysSinceLast === 0 ? 'Today' : plural(s.daysSinceLast, 'day') + ' ago',
         s.last ? s.last.title : '') : null,
-      s.avgRating ? tile('Average rating', s.avgRating.toFixed(1) + ' ★', plural(s.rated, 'rated film')) : null
+      s.avgRating ? tile('Average rating', s.avgRating.toFixed(1) + ' \u2605', plural(s.rated, 'rated film')) : null
     ]);
     body.appendChild(tiles);
 
@@ -397,7 +459,7 @@
       const good = v.saved >= 0;
       grid.appendChild(panel('Unlimited card value', el('div', { class: 'value' }, [
         el('div', { class: 'value-hero' }, [
-          el('span', { class: 'value-num ' + (good ? 'pos' : 'neg'), text: (good ? '' : '−') + money(Math.abs(v.saved)) }),
+          el('span', { class: 'value-num ' + (good ? 'pos' : 'neg'), text: (good ? '' : '\u2212') + money(Math.abs(v.saved)) }),
           el('span', { class: 'muted', text: good ? ' saved versus buying tickets' : ' more than buying tickets' })
         ]),
         el('dl', { class: 'value-list' }, [
@@ -407,11 +469,11 @@
           ['Cost per film', money(v.costPerFilm)],
           ['Break-even', plural(v.breakEvenFilms, 'standard film') + ' a month']
         ].filter(Boolean).map(([k, val]) => el('div', null, [el('dt', { text: k }), el('dd', { text: val })])))
-      ]), { wide: true, sub: 'Based on the prices in Data › Unlimited card value. Ticket prices are estimates; adjust them to match your cinema.' }));
-    } else {
+      ]), { wide: true, sub: 'Based on the prices in Data \u203a Unlimited card value. Ticket prices are estimates; adjust them to match your cinema.' }));
+    } else if (!Store.readOnly) {
       grid.appendChild(el('section', { class: 'card panel span-2 callout' }, [
         el('h2', { text: 'How much has Unlimited saved you?' }),
-        el('p', null, ['Add your monthly fee in ', el('a', { href: '#data', text: 'Data › Unlimited card value' }), ' to see it here.'])
+        el('p', null, ['Add your monthly fee in ', el('a', { href: '#data', text: 'Data \u203a Unlimited card value' }), ' to see it here.'])
       ]));
     }
 
@@ -442,9 +504,9 @@
     rec('Busiest week', plural(r.busiestWeek.count, 'film'), 'week of ' + niceDate(r.busiestWeek.weekOf));
     if (r.busiestDay.count > 1) rec('Most in one day', plural(r.busiestDay.count, 'film'), niceDate(r.busiestDay.date));
     if (r.longestStreak && r.longestStreak.days > 1) rec('Longest daily streak', plural(r.longestStreak.days, 'day'),
-      niceDate(r.longestStreak.from) + ' – ' + niceDate(r.longestStreak.to));
+      niceDate(r.longestStreak.from) + ' \u2013 ' + niceDate(r.longestStreak.to));
     if (r.longestGap) rec('Longest gap', plural(r.longestGap.days, 'day'),
-      r.longestGap.from.title + ' → ' + r.longestGap.to.title);
+      r.longestGap.from.title + ' \u2192 ' + r.longestGap.to.title);
     rec('First film', s.first.title, niceDate(s.first.date));
     rec('Latest film', s.last.title, niceDate(s.last.date));
     grid.appendChild(panel('Records', recs));
@@ -453,8 +515,8 @@
     const reps = s.repeats.slice(0, 12);
     grid.appendChild(panel('Seen more than once', reps.length ? el('ul', { class: 'repeats' }, reps.map(x => el('li', null, [
       el('span', { class: 'film-title', text: x.title }),
-      el('span', { class: 'count', text: '×' + x.count }),
-      el('span', { class: 'muted small block', text: x.viewings.map(v => v.format + ' ' + niceDate(v.date, { year: '2-digit' })).join(' · ') })
+      el('span', { class: 'count', text: '\u00d7' + x.count }),
+      el('span', { class: 'muted small block', text: x.viewings.map(v => v.format + ' ' + niceDate(v.date, { year: '2-digit' })).join(' \u00b7 ') })
     ]))) : el('p', { class: 'muted', text: 'Every film seen once.' }),
     { sub: s.repeats.length > 12 ? 'Top 12 of ' + s.repeats.length : null }));
 
@@ -469,18 +531,29 @@
   /* ---------- data: import / export / settings ---------- */
   $('#importFile').addEventListener('change', async e => {
     const file = e.target.files[0];
+    e.target.value = '';
     if (!file) return;
     const text = CSV.decode(await file.arrayBuffer());
     const replace = document.querySelector('input[name="importMode"]:checked').value === 'replace';
-    if (replace && state.movies.length && !confirm('Replace all ' + plural(state.movies.length, 'film') + ' with the contents of ' + file.name + '?')) {
-      e.target.value = '';
+    if (replace && state.movies.length &&
+      !await ask('Replace all ' + plural(state.movies.length, 'film') + ' with the contents of ' + file.name + '?', 'Replace', true)) {
       return;
     }
-    const result = M.importCSV(text, replace ? [] : state.movies);
-    state.movies = replace ? result.movies : state.movies.concat(result.movies);
-    save();
-    showImportReport(file.name, result);
-    e.target.value = '';
+    let result;
+    try {
+      result = /^\s*[[{]/.test(text) ? M.importJSON(text, replace ? [] : state.movies) : M.importCSV(text, replace ? [] : state.movies);
+    } catch (err) {
+      toast('Could not read ' + file.name + ': ' + err.message);
+      return;
+    }
+    const prog = progressDialog('Saving films');
+    const ok = await attempt(async () => {
+      if (replace) await Store.replaceAll(result.movies, prog.update);
+      else await Store.addMany(result.movies, prog.update);
+      if (result.settings && !(state.settings.monthlyFee > 0)) await Store.saveSettings(result.settings);
+    });
+    prog.close();
+    if (ok) showImportReport(file.name, result);
   });
 
   function showImportReport(name, r) {
@@ -495,25 +568,44 @@
     ])));
     box.appendChild(el('div', { class: 'report' }, [el('ul', null, items),
       el('p', null, [el('a', { href: '#stats', text: 'See your stats →' })])]));
-    renderData();
+    renderStorageInfo();
   }
 
   $('#exportBtn').addEventListener('click', () => {
     if (!state.movies.length) { toast('Nothing to export yet.'); return; }
-    const blob = new Blob(['﻿' + M.exportCSV(state.movies)], { type: 'text/csv;charset=utf-8' });
-    const a = el('a', { href: URL.createObjectURL(blob), download: 'movies-' + today() + '.csv' });
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+    attempt(() => Store.download('movies-' + today() + '.csv', '﻿' + M.exportCSV(state.movies), 'text/csv;charset=utf-8'));
   });
 
-  $('#clearBtn').addEventListener('click', () => {
+  $('#clearBtn').addEventListener('click', async () => {
     if (!state.movies.length) return;
-    if (confirm('Delete all ' + plural(state.movies.length, 'film') + '? Export a backup first if you want to keep them.')) {
-      state.movies = [];
-      save();
-      toast('All films deleted.');
-      renderData();
+    if (!await ask('Delete all ' + plural(state.movies.length, 'film') + '? Download a CSV first if you want to keep them.', 'Delete all', true)) return;
+    const prog = progressDialog('Deleting films');
+    await attempt(() => Store.deleteAll(prog.update), 'All films deleted.');
+    prog.close();
+  });
+
+  /* ---------- publish snapshot for GitHub Pages ---------- */
+  function snapshotText() {
+    const snap = Store.snapshot();
+    if (!$('#publishSettings').checked) delete snap.settings;
+    return JSON.stringify(snap, null, 1);
+  }
+
+  $('#publishDownload').addEventListener('click', async () => {
+    if (!state.movies.length) { toast('Nothing to publish yet.'); return; }
+    let saved = false;
+    if (await attempt(async () => { saved = await Store.download('movies.json', snapshotText(), 'application/json'); }) && saved) {
+      $('#publishInfo').textContent = 'Saved. Commit it to the repository as data/movies.json.';
+    }
+  });
+
+  $('#publishCopy').addEventListener('click', async () => {
+    if (!state.movies.length) { toast('Nothing to publish yet.'); return; }
+    try {
+      await navigator.clipboard.writeText(snapshotText());
+      $('#publishInfo').textContent = 'Copied ' + plural(state.movies.length, 'film') + '. Paste into data/movies.json.';
+    } catch (e) {
+      toast('Copy was blocked by the browser.');
     }
   });
 
@@ -526,31 +618,45 @@
     ]));
   });
 
-  function renderData() {
+  function fillSettings() {
     const st = state.settings;
     settingsForm.elements.monthlyFee.value = st.monthlyFee || '';
     settingsForm.elements.memberSince.value = st.memberSince || '';
-    settingsForm.elements.memberSince.placeholder = state.movies.length ? M.sortByDate(state.movies)[0].date : '';
     settingsForm.querySelectorAll('[data-price]').forEach(i => { i.value = st.prices[i.dataset.price] ?? ''; });
     settingsForm.querySelectorAll('[data-extra]').forEach(i => { i.value = st.extras[i.dataset.extra] ?? ''; });
-    const bytes = new Blob([localStorage.getItem(STORE_KEY) || '']).size;
-    $('#storageInfo').textContent = plural(state.movies.length, 'film') + ' stored in this browser (' + Math.ceil(bytes / 1024) + ' KB).';
   }
 
-  settingsForm.addEventListener('submit', e => {
+  function renderStorageInfo() {
+    const n = plural(state.movies.length, 'film');
+    $('#storageWhere').textContent = Store.mode === 'claude'
+      ? 'Your films are saved in this Claude artifact, so they’re there on any device where you open it. Download a CSV for your own backup.'
+      : 'Your films are saved in this browser only. Download a CSV regularly as a backup, or to move them to another device.';
+    $('#storageInfo').textContent = n + (Store.mode === 'claude' ? ' saved in the artifact.' : ' stored in this browser.');
+  }
+
+  function renderData() {
+    fillSettings();
+    renderStorageInfo();
+  }
+
+  settingsForm.addEventListener('submit', async e => {
     e.preventDefault();
     const fee = parseFloat(settingsForm.elements.monthlyFee.value);
-    state.settings.monthlyFee = fee > 0 ? fee : null;
-    state.settings.memberSince = settingsForm.elements.memberSince.value || '';
-    settingsForm.querySelectorAll('[data-price]').forEach(i => { state.settings.prices[i.dataset.price] = parseFloat(i.value) || 0; });
-    settingsForm.querySelectorAll('[data-extra]').forEach(i => { state.settings.extras[i.dataset.extra] = parseFloat(i.value) || 0; });
-    save();
-    $('#settingsSaved').textContent = 'Saved.';
-    setTimeout(() => { $('#settingsSaved').textContent = ''; }, 2500);
+    const next = JSON.parse(JSON.stringify(state.settings));
+    next.monthlyFee = fee > 0 ? fee : null;
+    next.memberSince = settingsForm.elements.memberSince.value || '';
+    settingsForm.querySelectorAll('[data-price]').forEach(i => { next.prices[i.dataset.price] = parseFloat(i.value) || 0; });
+    settingsForm.querySelectorAll('[data-extra]').forEach(i => { next.extras[i.dataset.extra] = parseFloat(i.value) || 0; });
+    if (await attempt(() => Store.saveSettings(next))) {
+      $('#settingsSaved').textContent = 'Saved.';
+      setTimeout(() => { $('#settingsSaved').textContent = ''; }, 2500);
+    }
   });
 
   /* ---------- boot ---------- */
   bindTooltips(document.body, $('#tooltip'));
   resetForm();
+  Store.onChange(refresh);
   route();
+  Store.init().catch(err => { toast('Could not load films: ' + err.message); });
 })();

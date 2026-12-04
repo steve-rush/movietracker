@@ -1,0 +1,266 @@
+/*
+ * Where films are kept. Three modes, picked at start-up:
+ *   claude    – running as a Claude artifact: films live in the artifact's database,
+ *               so they follow you between devices and Claude can read them.
+ *   published – served from a website (e.g. GitHub Pages) with data/movies.json beside the
+ *               page: a read-only snapshot.
+ *   local     – anywhere else (e.g. index.html opened from disk): this browser's localStorage.
+ */
+(function (root) {
+  'use strict';
+
+  const LOCAL_KEY = 'movietracker.v1';
+  const MOVIES = 'movies';
+  const SETTINGS_DOC = 'config/settings';
+  const DEFAULT_SETTINGS = {
+    monthlyFee: null,
+    memberSince: '',
+    prices: { 'Standard': 13.99, 'IMAX': 18.49, 'IMAX 3D': 19.49, '4DX': 18.99, 'ScreenX': 16.99,
+      'SuperScreen': 15.99, 'Unlimited Screening': 13.99, 'Event': 15.00 },
+    extras: { 'Standard': 0, 'IMAX': 0, 'IMAX 3D': 0, '4DX': 0, 'ScreenX': 0,
+      'SuperScreen': 0, 'Unlimited Screening': 0, 'Event': 0 }
+  };
+
+  const listeners = [];
+  const Store = {
+    mode: 'loading',
+    readOnly: false,
+    ready: false,
+    stale: false,          // claude mode: database not confirmed yet
+    publishedAt: '',
+    movies: [],
+    settings: withDefaults(null),
+    onChange(fn) { listeners.push(fn); },
+    init, saveMovie, deleteMovie, saveSettings, addMany, replaceAll, deleteAll, download, snapshot,
+    DEFAULT_SETTINGS
+  };
+
+  let db = null;
+  let downloads = null;
+
+  function emit(what) { listeners.forEach(fn => fn(what)); }
+
+  function withDefaults(s) {
+    s = s || {};
+    return Object.assign({}, DEFAULT_SETTINGS, s, {
+      prices: Object.assign({}, DEFAULT_SETTINGS.prices, s.prices),
+      extras: Object.assign({}, DEFAULT_SETTINGS.extras, s.extras)
+    });
+  }
+
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+
+  /* ---------- start-up ---------- */
+  async function init() {
+    const claude = root.claude && typeof root.claude.use === 'function' ? root.claude : null;
+    if (claude) {
+      const [d, dl, user] = await Promise.all([claude.use('db'), claude.use('downloads'), claude.use('user')]);
+      downloads = dl;
+      if (d) {
+        db = d;
+        Store.mode = 'claude';
+        if (user) {
+          const canWrite = await user.can('data.write');
+          Store.readOnly = canWrite === false;
+        }
+        subscribe();
+        return;
+      }
+    }
+    if (/^https?:$/.test(location.protocol) && await loadPublished()) return;
+    loadLocal();
+  }
+
+  function subscribe() {
+    let confirmed = false;
+    Store.stale = true;
+    const timer = setTimeout(() => { if (!confirmed) { Store.ready = true; emit('stale'); } }, 10000);
+    const settle = (meta) => {
+      if (!meta.fromCache && !confirmed) {
+        confirmed = true;
+        clearTimeout(timer);
+        Store.stale = false;
+      }
+    };
+    db.collection(MOVIES).onSnapshot(snap => {
+      settle(snap.metadata);
+      Store.movies = snap.docs.map(d => Object.assign({}, d.data(), { id: d.id }));
+      Store.ready = true;
+      emit('movies');
+    }, err => {
+      clearTimeout(timer);
+      Store.ready = true;
+      Store.stale = false;
+      Store.error = err && err.code;
+      emit('error');
+    });
+    db.doc(SETTINGS_DOC).onSnapshot(snap => {
+      Store.settings = withDefaults(snap.exists ? clone(snap.data()) : null);
+      emit('settings');
+    }, () => {});
+  }
+
+  async function loadPublished() {
+    try {
+      const res = await fetch('data/movies.json', { cache: 'no-cache' });
+      if (!res.ok) return false;
+      const data = await res.json();
+      if (!data || !Array.isArray(data.movies)) return false;
+      Store.mode = 'published';
+      Store.readOnly = true;
+      Store.movies = data.movies;
+      Store.settings = withDefaults(data.settings);
+      Store.publishedAt = data.exportedAt || '';
+      Store.ready = true;
+      emit('movies');
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function loadLocal() {
+    Store.mode = 'local';
+    try {
+      const raw = JSON.parse(localStorage.getItem(LOCAL_KEY) || '{}');
+      Store.movies = Array.isArray(raw.movies) ? raw.movies : [];
+      Store.settings = withDefaults(raw.settings);
+    } catch (e) { /* storage unavailable: start empty */ }
+    Store.ready = true;
+    emit('movies');
+  }
+
+  function saveLocal() {
+    try {
+      localStorage.setItem(LOCAL_KEY, JSON.stringify({ movies: Store.movies, settings: Store.settings }));
+    } catch (e) {
+      throw new Error('Could not save: browser storage is full or blocked.');
+    }
+  }
+
+  /* ---------- writes ---------- */
+  function guard() {
+    if (Store.readOnly) throw new Error('This copy is read-only.');
+  }
+
+  // One database call, retried briefly when the platform asks us to slow down.
+  async function withRetry(fn) {
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await fn();
+      } catch (e) {
+        const code = e && e.code;
+        if ((code === 'resource_exhausted' || code === 'unavailable') && attempt < 5) {
+          await new Promise(r => setTimeout(r, 500 * Math.pow(2, attempt) + Math.random() * 300));
+          continue;
+        }
+        throw new Error(describe(e));
+      }
+    }
+  }
+
+  function describe(e) {
+    const code = e && e.code;
+    if (code === 'quota_exceeded') return 'The artifact’s storage is full: ' + (e.message || '');
+    if (code === 'invalid_argument') return 'You don’t have permission to change these films.';
+    if (code === 'revoked') return 'Access to this artifact’s data has ended. Reload to try again.';
+    return (e && e.message) || 'Saving failed. Please try again.';
+  }
+
+  async function saveMovie(m) {
+    guard();
+    m = clone(m);
+    if (Store.mode === 'claude') return withRetry(() => db.collection(MOVIES).doc(m.id).set(m));
+    const i = Store.movies.findIndex(x => x.id === m.id);
+    if (i >= 0) Store.movies[i] = m; else Store.movies.push(m);
+    saveLocal();
+    emit('movies');
+  }
+
+  async function deleteMovie(id) {
+    guard();
+    if (Store.mode === 'claude') return withRetry(() => db.collection(MOVIES).doc(id).delete());
+    Store.movies = Store.movies.filter(x => x.id !== id);
+    saveLocal();
+    emit('movies');
+  }
+
+  async function saveSettings(s) {
+    guard();
+    s = clone(s);
+    if (Store.mode === 'claude') return withRetry(() => db.doc(SETTINGS_DOC).set(s));
+    Store.settings = withDefaults(s);
+    saveLocal();
+    emit('settings');
+  }
+
+  async function addMany(movies, progress) {
+    guard();
+    if (Store.mode !== 'claude') {
+      Store.movies = Store.movies.concat(clone(movies));
+      saveLocal();
+      emit('movies');
+      return;
+    }
+    for (let i = 0; i < movies.length; i++) {
+      const m = clone(movies[i]);
+      await withRetry(() => db.collection(MOVIES).doc(m.id).set(m));
+      if (progress) progress(i + 1, movies.length);
+    }
+  }
+
+  async function deleteAll(progress) {
+    guard();
+    if (Store.mode !== 'claude') {
+      Store.movies = [];
+      saveLocal();
+      emit('movies');
+      return;
+    }
+    const ids = Store.movies.map(m => m.id);
+    for (let i = 0; i < ids.length; i++) {
+      await withRetry(() => db.collection(MOVIES).doc(ids[i]).delete());
+      if (progress) progress(i + 1, ids.length);
+    }
+  }
+
+  async function replaceAll(movies, progress) {
+    await deleteAll(progress && ((n, t) => progress(n, t, 'Removing old films')));
+    await addMany(movies, progress && ((n, t) => progress(n, t, 'Saving films')));
+  }
+
+  /* The published snapshot format: what data/movies.json holds on GitHub Pages. */
+  function snapshot() {
+    const movies = Store.movies.slice().sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+    return {
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      settings: Store.settings,
+      movies
+    };
+  }
+
+  /* Offer a file to the viewer. Returns true if saved. */
+  async function download(filename, text, mime) {
+    if (downloads) {
+      try {
+        await downloads.save({ filename, data: text });
+        return true;
+      } catch (e) {
+        if (e && e.code === 'declined') return false;
+        throw new Error('Download unavailable here (' + ((e && e.code) || 'error') + '). Use Copy instead.');
+      }
+    }
+    if (Store.mode === 'claude') throw new Error('Downloads aren’t available here. Use Copy instead.');
+    const blob = new Blob([text], { type: mime });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+    return true;
+  }
+
+  root.Store = Store;
+})(this);

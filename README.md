@@ -3,7 +3,13 @@
 Track the films you see at the cinema (built around a Cineworld Unlimited card), the ticket
 details for each one, and statistics about your viewing.
 
-No install, no build, no server: open `index.html` in a browser.
+It runs in three places:
+
+| Where | Films are stored | Editing |
+|---|---|---|
+| **Claude artifact** (main copy) | the artifact's own database, in your Claude account, so they follow you to any device | yes |
+| **GitHub Pages** | `data/movies.json`, a snapshot published from the artifact | read-only |
+| `index.html` opened from disk | this browser's localStorage | yes |
 
 ## Features
 
@@ -20,14 +26,29 @@ No install, no build, no server: open `index.html` in a browser.
   - format, screen, seat and row breakdowns, and day of the week
   - records: busiest month, week and day, longest daily streak, longest gap
   - films seen more than once, and your top-rated films
-- **Data**: import CSV, export CSV, and set the Unlimited fee and ticket prices.
+- **Data**: import CSV or `movies.json`, export CSV, publish a snapshot for GitHub Pages, and set
+  the Unlimited fee and ticket prices.
 
-## Getting started with the existing spreadsheet
+## The Claude artifact
 
-1. Open `index.html`.
-2. Go to **Data → Choose CSV file…** and pick `data/cineworld_movies.csv` (or a fresh export
-   from your spreadsheet).
-3. Under **Unlimited card value**, enter your monthly fee and check the ticket prices.
+The artifact holds the same app, and its database already contains the films from
+`data/cineworld_movies.csv`. Under **Data → Unlimited card value**, enter your monthly fee and check
+the ticket prices.
+
+Only you (and anyone you share the artifact with as an Editor) can change films. Viewers can
+read them.
+
+## Publishing to GitHub Pages
+
+1. In the artifact, use **Data → Publish to GitHub Pages** to download or copy `movies.json`, or
+   ask Claude Code to *"publish my movie data to GitHub Pages"*. Claude Code reads the artifact's
+   database and commits the snapshot for you.
+2. Commit the file as `data/movies.json` on `main`.
+3. The workflow in `.github/workflows/pages.yml` publishes `index.html`, `css/`, `js/` and
+   `data/movies.json`, and nothing else from the repository.
+
+The first time, turn on Pages: **Settings → Pages → Source: GitHub Actions**. GitHub Pages
+for a private repository needs a paid GitHub plan, and the published site is public.
 
 The importer accepts the original columns (`Movie, Date, Type, Screen, Seat, Month, Year`;
 Month and Year are worked out from Date) and this app's own export, which adds
@@ -40,11 +61,6 @@ Month and Year are worked out from Date) and this app's own export, which adds
 - skips blank rows and the same film logged twice on the same day
 - flags dates that are well before earlier rows, which usually means a mistyped year
 
-## Where data lives
-
-Films are saved in your browser's local storage, on that device and browser only. Use
-**Data → Download CSV** to back up or to move to another device, then import the file there.
-
 ## Development
 
 Plain HTML, CSS and JavaScript with no dependencies.
@@ -56,7 +72,9 @@ js/csv.js         CSV parse/write and file decoding
 js/movies.js      record cleaning, import/export
 js/stats.js       statistics (pure functions)
 js/charts.js      bar, column and heatmap builders
-js/app.js         UI, storage and routing
+js/store.js       storage: Claude artifact database, published snapshot or localStorage
+js/app.js         UI and routing
+.github/workflows/pages.yml   GitHub Pages deployment
 tests/            Node tests (npm test)
 ```
 

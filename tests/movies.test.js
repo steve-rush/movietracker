@@ -86,3 +86,14 @@ test('stats on a small set', () => {
   assert.equal(s.value.saved, -17);
   assert.equal(Stats.compute(movies, { today: '2024-03-31', year: '2023' }).total, 0);
 });
+
+test('movies.json snapshot imports, keeping settings', () => {
+  const movies = [M.makeMovie({ title: 'Dune 2', date: '01/03/2024', format: 'IMAX', screen: 'IMAX', seat: 'K22', rating: 5 })];
+  const text = JSON.stringify({ version: 1, exportedAt: '2024-03-02T00:00:00Z', settings: { monthlyFee: 20 }, movies });
+  const r = M.importJSON(text, []);
+  assert.equal(r.movies.length, 1);
+  assert.equal(r.movies[0].format, 'IMAX');
+  assert.equal(r.movies[0].rating, 5);
+  assert.equal(r.settings.monthlyFee, 20);
+  assert.equal(M.importJSON(text, r.movies).duplicates, 1);
+});
