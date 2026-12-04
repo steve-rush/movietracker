@@ -19,10 +19,40 @@ The live copy of the films is in a Claude artifact's database, not in this repos
 3. Commit, push, and open a pull request to `main`. Merging it triggers
    `.github/workflows/pages.yml`.
 
+## Film details ("look up my new films")
+
+Posters, plot, genres, runtime, director, cast and the IMDb link come from TMDB; IMDb ratings from
+IMDb's datasets (datasets.imdbws.com). Never scrape imdb.com. The artifact can't reach other
+sites, so Claude does the look-ups and publishes the results as the artifact's own files:
+
+- `data/details.json` (committed): `{ version, updatedAt, films: { <film id>: info } }`, where info
+  has `status` (matched/none), `tmdbId`, `imdbId`, `matchedTitle`, `year`, `runtime`, `genres`,
+  `director`, `cast`, `overview`, `poster` (TMDB path), `posterFile`, `imdbRating`, `imdbVotes`,
+  plus `forTitle`/`forImdb`. `js/store.js` joins an entry to a film only while the film's
+  `titleKey` and `imdb` still match, so a renamed film shows as waiting for details.
+- `posters/t<tmdbId>.jpg` (gitignored; already in the artifact, which keeps files it isn't sent).
+- The database holds no details. A film's optional `imdb` field (from the Log form) pins its match.
+
+Needs the `movietracker` environment (allows api.themoviedb.org, image.tmdb.org,
+datasets.imdbws.com; the TMDB token is a network secret the proxy adds). Node's fetch needs
+`NODE_USE_ENV_PROXY=1`. Steps:
+
+1. Read `movies` with `db_list` and write the films to a scratch `films.json`.
+2. `NODE_USE_ENV_PROXY=1 node tools/enrich.js films.json <scratch-dir> [overrides.json] --details data/details.json`
+   looks up only films with no current entry, merges them into `data/details.json` and saves
+   posters to `<scratch-dir>/posters/`. Overrides map a film id to a TMDB id, a `tt` id, or null.
+3. Show the user `<scratch-dir>/review.md` (uncertain or missing matches); fix with overrides and
+   rerun before publishing.
+4. Copy new posters into `posters/`, then `publish_files` `data/details.json` and the new
+   `posters/t*.jpg` files (at most 256 per call).
+5. Commit `data/details.json`; refresh `data/movies.json` too if publishing to Pages (the
+   snapshot carries each film's `info` inline).
+
 ## Updating the artifact
 
 After changing `index.html`, `css/` or `js/`, republish those files to the artifact with
-`publish_files` (index.html, css/styles.css and every file in js/). Its declared capabilities
+`publish_files` (index.html, css/styles.css and every file in js/; data/details.json and posters/
+are published by the film-details procedure). Its declared capabilities
 (`db` with the rule above, `downloads`) carry over.
 
 Run `npm test` before committing.

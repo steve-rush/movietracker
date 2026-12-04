@@ -277,6 +277,7 @@
       setScreen(m.screen);
       form.elements.seat.value = m.seat;
       form.elements.notes.value = m.notes || '';
+      form.elements.imdb.value = m.imdb ? 'https://www.imdb.com/title/' + m.imdb + '/' : '';
       setRating(m.rating || 0);
       $('#formTitle').textContent = 'Edit film';
       $('#formHint').textContent = 'Logged for ' + niceDate(m.date, { weekday: 'long' }) + '.';
@@ -293,8 +294,13 @@
     const movie = M.makeMovie({
       id: f.id.value || undefined,
       title: f.title.value, date: f.date.value, time: f.time.value, format: f.format.value,
-      screen: getScreen(), seat: f.seat.value, notes: f.notes.value, rating: ui.rating
+      screen: getScreen(), seat: f.seat.value, notes: f.notes.value, rating: ui.rating, imdb: f.imdb.value
     });
+    // Keep looked-up details unless the film itself changed (then Claude looks it up again).
+    const before = f.id.value && state.movies.find(x => x.id === f.id.value);
+    if (before && before.info && M.titleKey(before.title) === M.titleKey(movie.title) && (before.imdb || '') === movie.imdb) {
+      movie.info = before.info;
+    }
     if (!movie.title || !movie.date) { toast('A film needs a title and a date.'); return; }
     const editing = !!f.id.value;
     (async () => {
@@ -348,6 +354,7 @@
     fillDatalist('#seatList', byUse('seat').slice(0, 30));
     fillDatalist('#titleList', Array.from(new Set(M.sortByDate(state.movies, true).map(m => m.title))).slice(0, 200));
 
+    renderPending($('#pendingLog'));
     const list = $('#recentList');
     clear(list);
     const recent = M.sortByDate(state.movies, true).slice(0, 6);
@@ -357,6 +364,100 @@
       el('span', { class: 'muted', text: ' ' + niceDate(m.date) + ' \u00b7 ' + [m.format, m.screen, m.seat].filter(Boolean).join(' \u00b7 ') })
     ])));
   }
+
+  /* ---------- film details (looked up by Claude from TMDB and IMDb) ---------- */
+  const TMDB_IMG = 'https://image.tmdb.org/t/p/';
+
+  // In the artifact posters are its own files (it can't load remote images); elsewhere they come from TMDB.
+  function posterSrc(m, big) {
+    const i = m.info;
+    if (!i) return '';
+    if (Store.mode === 'claude') return i.posterFile || '';
+    return i.poster ? TMDB_IMG + (big ? 'w342' : 'w92') + i.poster : '';
+  }
+
+  function thumb(m, cls) {
+    const src = posterSrc(m, cls === 'poster-big');
+    return src
+      ? el('img', { class: cls, src, alt: '', loading: cls === 'poster-big' ? null : 'lazy', decoding: 'async' })
+      : el('span', { class: cls + ' no-poster', 'aria-hidden': 'true' });
+  }
+
+  function waitingForDetails() {
+    return state.movies.filter(m => !m.info).length;
+  }
+
+  function renderPending(node) {
+    const n = Store.readOnly ? 0 : waitingForDetails();
+    node.hidden = !n;
+    if (!n) return;
+    clear(node);
+    node.append(plural(n, 'film is', 'films are') +
+      ' waiting for details (poster, cast, IMDb rating). Ask Claude Code to ', el('em', { text: 'look up my new films' }), '.');
+  }
+
+  function sameFilm(a, b) {
+    if (a.info && b.info && a.info.tmdbId && b.info.tmdbId) return a.info.tmdbId === b.info.tmdbId;
+    return M.titleKey(a.title) === M.titleKey(b.title);
+  }
+
+  function runtimeText(min) {
+    if (!min) return '';
+    const h = Math.floor(min / 60), mm = min % 60;
+    return (h ? h + 'h ' : '') + (mm ? mm + 'm' : '').trim();
+  }
+
+  function showDetail(id) {
+    const m = state.movies.find(x => x.id === id);
+    if (!m) return;
+    const i = m.info && m.info.status !== 'none' ? m.info : null;
+    const body = $('#detailBody');
+    clear(body);
+    const viewings = M.sortByDate(state.movies.filter(x => sameFilm(x, m)));
+    const facts = i ? [i.year, runtimeText(i.runtime), (i.genres || []).join(', ')].filter(Boolean).join(' \u00b7 ') : '';
+    const rows = [];
+    if (i && i.director) rows.push(['Director', i.director]);
+    if (i && i.cast && i.cast.length) rows.push(['Cast', i.cast.join(', ')]);
+    body.appendChild(el('div', { class: 'detail-grid' }, [
+      thumb(m, 'poster-big'),
+      el('div', { class: 'detail-main' }, [
+        el('h2', { id: 'detailTitle', text: i && i.matchedTitle ? i.matchedTitle : m.title }),
+        facts ? el('p', { class: 'muted detail-facts', text: facts }) : null,
+        i && i.imdbRating ? el('p', { class: 'detail-rating' }, [
+          el('strong', { text: i.imdbRating.toFixed(1) }), el('span', { class: 'muted', text: ' / 10 on IMDb' +
+            (i.imdbVotes ? ' \u00b7 ' + i.imdbVotes.toLocaleString('en-GB') + ' votes' : '') })
+        ]) : null,
+        i && i.overview ? el('p', { class: 'detail-plot', text: i.overview }) : null,
+        rows.length ? el('dl', { class: 'detail-facts-list' }, rows.map(r =>
+          el('div', null, [el('dt', { text: r[0] }), el('dd', { text: r[1] })]))) : null,
+        !i ? el('p', { class: 'muted', text: m.info ? 'No details found for this film.' : 'Details haven\u2019t been looked up yet.' }) : null,
+        i && i.imdbId ? el('p', null, el('a', { href: 'https://www.imdb.com/title/' + i.imdbId + '/', target: '_blank', rel: 'noopener', text: 'Open on IMDb \u2197' })) : null
+      ])
+    ]));
+    body.appendChild(el('h3', { text: viewings.length > 1 ? 'Your ' + viewings.length + ' viewings' : 'Your viewing' }));
+    body.appendChild(el('ul', { class: 'viewings' }, viewings.map(v => el('li', null, [
+      el('span', null, [
+        el('strong', { class: 'nowrap', text: niceDate(v.date) }),
+        el('span', { class: 'muted', text: ' \u00b7 ' + [v.format, v.screen, v.seat ? 'seat ' + v.seat : ''].filter(Boolean).join(' \u00b7 ') }),
+        v.rating ? el('span', { class: 'stars-cell', text: ' ' + stars(v.rating) }) : null
+      ]),
+      Store.readOnly ? null : el('button', { type: 'button', class: 'ghost small', text: 'Edit', 'aria-label': 'Edit viewing on ' + niceDate(v.date), onclick: () => { closeDetail(); editMovie(v.id); } })
+    ]))));
+    if (i) body.appendChild(el('p', { class: 'muted small attribution', text: 'Film details and posters from TMDB; ratings from IMDb. This product uses the TMDB API but is not endorsed or certified by TMDB.' }));
+    const modal = $('#detail');
+    modal.hidden = false;
+    detailOpener = document.activeElement;
+    $('#detailClose').focus();
+  }
+
+  let detailOpener = null;
+  function closeDetail() {
+    $('#detail').hidden = true;
+    if (detailOpener && detailOpener.focus) detailOpener.focus();
+  }
+  $('#detailClose').addEventListener('click', closeDetail);
+  $('#detail').addEventListener('click', e => { if (e.target.id === 'detail') closeDetail(); });
+  $('#detail').addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
 
   /* ---------- films list ---------- */
   function populateFilters() {
@@ -380,7 +481,8 @@
     const y = $('#filterYear').value, f = $('#filterFormat').value;
     let rows = state.movies.filter(m =>
       (!y || m.date.startsWith(y + '-')) && (!f || m.format === f) &&
-      (!q || [m.title, m.screen, m.seat, m.format, m.notes].join(' ').toLowerCase().includes(q)));
+      (!q || [m.title, m.screen, m.seat, m.format, m.notes].concat(m.info ? [m.info.matchedTitle, m.info.director,
+        (m.info.genres || []).join(' '), (m.info.cast || []).join(' ')] : []).join(' ').toLowerCase().includes(q)));
     const { key, desc } = ui.sort;
     rows.sort((a, b) => {
       let av = a[key] || '', bv = b[key] || '';
@@ -398,7 +500,7 @@
     const tbody = $('#filmRows');
     clear(tbody);
     if (!state.movies.length) {
-      tbody.appendChild(el('tr', null, el('td', { colspan: '7', class: 'empty' }, [
+      tbody.appendChild(el('tr', null, el('td', { colspan: '8', class: 'empty' }, [
         'No films yet.', Store.readOnly ? null : ' ', Store.readOnly ? null : el('a', { href: '#data', text: 'Import your CSV' }),
         Store.readOnly ? null : ' or ', Store.readOnly ? null : el('a', { href: '#log', text: 'log a film' }), Store.readOnly ? null : '.'
       ])));
@@ -406,9 +508,10 @@
     }
     const frag = document.createDocumentFragment();
     rows.forEach(m => {
-      frag.appendChild(el('tr', null, [
+      frag.appendChild(el('tr', { class: 'film-row', onclick: e => { if (!e.target.closest('button, a')) showDetail(m.id); } }, [
+        el('td', { class: 'thumb-col' }, thumb(m, 'poster-thumb')),
         el('td', { class: 'nowrap num', text: niceDate(m.date) }),
-        el('td', null, [el('span', { class: 'film-title', text: m.title }),
+        el('td', null, [el('button', { type: 'button', class: 'linklike film-title', text: m.title, onclick: () => showDetail(m.id) }),
           m.notes ? el('span', { class: 'film-notes muted', text: m.notes }) : null]),
         el('td', null, el('span', { class: 'chip fmt-' + m.format.replace(/\W+/g, '').toLowerCase(), text: m.format })),
         el('td', { class: 'nowrap', text: m.screen || '\u2014' }),
@@ -682,6 +785,7 @@
       ? 'Your films are saved in this Claude artifact, so they’re there on any device where you open it. Download a CSV for your own backup.'
       : 'Your films are saved in this browser only. Download a CSV regularly as a backup, or to move them to another device.';
     $('#storageInfo').textContent = n + (Store.mode === 'claude' ? ' saved in the artifact.' : ' stored in this browser.');
+    renderPending($('#pendingData'));
   }
 
   function renderData() {
