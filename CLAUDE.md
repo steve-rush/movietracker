@@ -31,6 +31,9 @@ sites, so Claude does the look-ups and publishes the results as the artifact's o
   plus `forTitle`/`forImdb`. `js/store.js` joins an entry to a film only while the film's
   `titleKey` and `imdb` still match, so a renamed film shows as waiting for details.
 - `posters/t<tmdbId>.jpg` (gitignored; already in the artifact, which keeps files it isn't sent).
+- Titles show with the capitalisation of the matched film's `matchedTitle` (`Movies.properTitle`,
+  applied in `js/store.js`); words the user added ("25th anniversary") are kept. The database keeps
+  the title as typed until the film is next saved from the app.
 - The database holds no details. A film's optional `imdb` field (from the Log form) pins its match.
 - Films with `status` none or review also get `candidates` (up to 5 suggestions with full details
   and posters). The app flags them ("Needs a match") and offers the suggestions in the film's detail

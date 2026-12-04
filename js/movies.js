@@ -118,6 +118,39 @@
     return m ? m[0] : '';
   }
 
+  /*
+   * The title as typed, with its capitalisation corrected from the film's official title (from
+   * TMDB): each word found in the official title takes its casing there; other words you added
+   * ("25th anniversary") stay, title-cased if you typed them all in lower or upper case.
+   */
+  const SMALL_WORDS = new Set(['a', 'an', 'and', 'as', 'at', 'but', 'by', 'for', 'in', 'of', 'on', 'or', 'the', 'to', 'vs', 'v']);
+  const WORD = /[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu;
+  function properTitle(typed, official) {
+    typed = cleanText(typed || '');
+    if (!typed || !official) return typed;
+    const key = w => w.toLowerCase().replace(/’/g, "'");
+    // Official casing per word; a word's casing later in the title wins over its first-word form.
+    const casing = new Map();
+    (official.match(WORD) || []).forEach((w, i) => { if (!casing.has(key(w)) || i > 0) casing.set(key(w), w.replace(/’/g, "'")); });
+    const letters = typed.replace(/[^\p{L}]/gu, '');
+    const shouting = letters.length > 3 && letters === letters.toUpperCase();
+    let i = 0;
+    return typed.replace(WORD, w => {
+      const first = i++ === 0;
+      let fixed = casing.get(key(w));
+      if (fixed !== undefined) fixed = w.replace(/./gu, (ch, k) => fixed.charAt(k) || ch); // keep your apostrophe style
+      else {
+        const lower = w === w.toLowerCase(), upper = w === w.toUpperCase();
+        if (!lower && !(upper && shouting)) return w;   // cased on purpose (GI, McCay, IMAX)
+        if (/\d/.test(w) && !/^\d+(st|nd|rd|th)$/i.test(w)) fixed = w.toUpperCase();   // 4k -> 4K
+        else if (/^\d/.test(w)) fixed = w.toLowerCase();                                  // 25th
+        else if (!first && SMALL_WORDS.has(key(w))) fixed = w.toLowerCase();
+        else fixed = w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+      }
+      return first ? fixed.charAt(0).toUpperCase() + fixed.slice(1) : fixed;
+    });
+  }
+
   function newId() {
     if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
     return 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
@@ -249,7 +282,7 @@
   const Movies = {
     FORMATS, MONTHS, cleanText, cleanTitle, titleKey, normaliseFormat, normaliseScreen,
     normaliseSeat, seatRow, parseDate, toISO, formatDateUK, makeMovie, importCSV, importJSON, exportCSV,
-    sortByDate, daysBetween, sameViewing, newId, imdbIdFrom
+    sortByDate, daysBetween, sameViewing, newId, imdbIdFrom, properTitle
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Movies;
   else root.Movies = Movies;
