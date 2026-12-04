@@ -47,11 +47,15 @@
    * Join looked-up details (poster, cast, IMDb rating...) to films. An entry only applies while the
    * film's title and IMDb link are what they were when it was looked up.
    */
-  /* A film's title with the capitalisation of its official title, once Claude has matched it. */
+  /*
+   * The title to show once Claude has matched a film: its official title with typos fixed
+   * (`info.title`, worked out by tools/enrich.js), or for a suggestion you picked, your title with
+   * the official capitalisation.
+   */
   function properlyCased(m) {
     const i = m.info;
     if (!root.Movies || !i || !i.matchedTitle || (i.status !== 'matched' && i.status !== 'chosen')) return m;
-    const title = root.Movies.properTitle(m.title, i.matchedTitle);
+    const title = i.status === 'matched' && i.title ? i.title : root.Movies.properTitle(m.title, i.matchedTitle);
     return title === m.title ? m : Object.assign({}, m, { title });
   }
 
@@ -59,7 +63,8 @@
     const titleKey = root.Movies ? root.Movies.titleKey : (t => t);
     return list.map(m => {
       const d = details[m.id];
-      if (!d || d.forTitle !== titleKey(m.title)) return m;
+      // Joined while the title is what was looked up, or the display title the app showed and saved.
+      if (!d || (d.forTitle !== titleKey(m.title) && !(d.title && titleKey(d.title) === titleKey(m.title)))) return m;
       if ((d.forImdb || '') !== (m.imdb || '') && !(m.imdb && m.imdb === d.imdbId)) {
         // You picked one of the films Claude suggested: show it until Claude looks it up properly.
         const c = m.imdb && (d.candidates || []).find(x => x.imdbId === m.imdb);

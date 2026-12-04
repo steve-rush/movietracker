@@ -34,7 +34,9 @@ const argv = process.argv.slice(2);
 const di = argv.indexOf('--details');
 const detailsFile = di >= 0 ? argv.splice(di, 2)[1] : '';
 const fi = argv.indexOf('--force');
-const force = new Set(fi >= 0 ? argv.splice(fi, 2)[1].split(',').map(s => s.trim()).filter(Boolean) : []);
+const forceArg = fi >= 0 ? argv.splice(fi, 2)[1] : '';
+const forceAll = forceArg === 'all';
+const force = new Set(forceArg.split(',').map(s => s.trim()).filter(Boolean));
 const [filmsFile, outDir, overridesFile] = argv;
 if (!filmsFile || !outDir) {
   console.error('usage: node tools/enrich.js films.json out-dir [overrides.json]');
@@ -83,7 +85,7 @@ async function search(query, year) {
 const detailCache = new Map();
 function details(tmdbId) {
   if (!detailCache.has(tmdbId)) {
-    detailCache.set(tmdbId, get(API + '/movie/' + tmdbId + '?append_to_response=credits,external_ids'));
+    detailCache.set(tmdbId, get(API + '/movie/' + tmdbId + '?append_to_response=credits,external_ids,alternative_titles'));
   }
   return detailCache.get(tmdbId);
 }
@@ -182,12 +184,14 @@ async function main() {
   const known = detailsFile && fs.existsSync(detailsFile) ? JSON.parse(fs.readFileSync(detailsFile, 'utf8')).films || {} : {};
   const current = f => {
     const k = known[f.id];
-    if (!k || k.forTitle !== M.key0(f.title)) return false;
+    // The app shows (and saves) the film's display title, so that counts as unchanged too.
+    if (!k || (k.forTitle !== M.key0(f.title) && !(k.title && M.key0(k.title) === M.key0(f.title)))) return false;
     const tt = imdbId(f.imdb);
     if ((k.forImdb || '') !== tt && !(tt && tt === k.imdbId)) return false; // a link to the film it already has is fine
     return !needsChoice(k.status) || Array.isArray(k.candidates); // older entries had no suggestions
   };
   if (detailsFile) {
+    if (forceAll) films.forEach(f => force.add(f.id));
     films = films.filter(f => force.has(f.id) || !current(f));
     console.error(films.length + ' films need details');
   }
@@ -233,7 +237,9 @@ async function main() {
         (candidates && candidates.length ? '; suggestions: ' + candidates.map(c => c.matchedTitle + ' (' + c.year + ')').join(', ') : ''));
       return;
     }
-    enriched[film.id] = Object.assign({ status: m.status }, facts(info.get(m.tmdbId), ratings),
+    const d = info.get(m.tmdbId);
+    enriched[film.id] = Object.assign({ status: m.status }, facts(d, ratings),
+      m.status === 'matched' ? { title: M.displayTitle(film.title, [d.title].concat(M.ukTitles(d))) } : {},
       candidates ? { candidates } : {}, { checkedAt });
     if (m.status === 'review') {
       review.push('- **' + film.title + '** (' + film.date + ', ' + film.id + '): ' +

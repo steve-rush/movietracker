@@ -6,6 +6,9 @@
 
 const Movies = require('../js/movies.js');
 
+// Anniversary screenings, restorations and re-releases of older films, at the end of a title.
+const REISSUE = /\s*[-:(]?\s*(?:(\d+)(st|nd|rd|th)\s+anniversary|4k restoration|re-?release)\)?\s*$/i;
+
 /* Turn a logged title into a search query, plus hints about it. */
 function prepare(title, viewDate) {
   let q = Movies.cleanTitle(title);
@@ -13,8 +16,7 @@ function prepare(title, viewDate) {
   let reissue = false;
 
   // Anniversary screenings, restorations and re-releases of older films.
-  const re = /\s*[-:(]?\s*(?:(\d+)(?:st|nd|rd|th)\s+anniversary|4k restoration|re-?release)\)?\s*$/i;
-  const r = q.match(re);
+  const r = q.match(REISSUE);
   if (r) {
     reissue = true;
     q = q.slice(0, r.index).trim();
@@ -116,7 +118,46 @@ function addDays(iso, n) {
   return d.toISOString().slice(0, 10);
 }
 
+/*
+ * The title to show for a matched film: its official title, fixing typos, with any re-release
+ * tag you added kept in a standard form ("Fight Club (25th Anniversary)") and a "(2019)" you added
+ * to tell films apart. Of the official titles (TMDB's, then UK release titles) the one closest
+ * to what you typed wins, so a UK title ("Le Mans '66") beats the US one when that is what you saw.
+ */
+function displayTitle(typed, officials) {
+  officials = (officials || []).filter(Boolean);
+  if (!officials.length) return typed;
+  let t = Movies.cleanTitle(typed);
+  let tag = '';
+  const r = t.match(REISSUE);
+  if (r) {
+    t = t.slice(0, r.index).trim();
+    tag = r[1] ? r[1] + r[2].toLowerCase() + ' Anniversary' : /4k/i.test(r[0]) ? '4K Restoration' : 'Re-release';
+  }
+  let year = '';
+  const y = t.match(/\s*\((\d{4})\)\s*$/);
+  if (y) { year = y[1]; t = t.slice(0, y.index).trim(); }
+  t = t.replace(/!+$/, '').replace(/^lotr\b/i, 'The Lord of the Rings');
+  // Closest first; on a tie, the one worded exactly as you typed it ("The Good Boy").
+  const exact = o => o.toLowerCase().replace(/[^a-z0-9]+/g, '') === t.toLowerCase().replace(/[^a-z0-9]+/g, '');
+  let best = officials[0], bestSim = similarity(t, best);
+  officials.slice(1).forEach(o => {
+    const s = similarity(t, o);
+    if (s > bestSim || (s === bestSim && exact(o) && !exact(best))) { best = o; bestSim = s; }
+  });
+  if (tag && !/anniversary|restoration|re-?release/i.test(best)) return best + ' (' + tag + ')';
+  if (!tag && year && !best.includes(year)) return best + ' (' + year + ')';
+  return best;
+}
+
+/* UK release titles worth showing (not working titles or sort keys). */
+function ukTitles(d) {
+  return ((d.alternative_titles && d.alternative_titles.titles) || [])
+    .filter(t => t.iso_3166_1 === 'GB' && (!t.type || /theatrical/i.test(t.type)))
+    .map(t => t.title.replace(/ - /, ": ")); // "Transformers - The Movie" reads better with a colon
+}
+
 /* The app's own title key (js/movies.js), used to tie details to a film's current title. */
 const key0 = t => Movies.titleKey(t);
 
-module.exports = { prepare, similarity, distance, rank, confident, key, key0 };
+module.exports = { prepare, similarity, distance, rank, confident, key, key0, displayTitle, ukTitles };
