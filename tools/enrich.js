@@ -199,12 +199,9 @@ async function main() {
   let done = 0;
   await pool(films, 8, async (film, i) => {
     let ov = Object.prototype.hasOwnProperty.call(overrides, film.id) ? overrides[film.id] : undefined;
-    // Forced, but nothing about the film changed: keep its match (or lack of one) and refresh the
-    // details and suggestions, so a match corrected by hand stays corrected.
-    if (ov === undefined && force.has(film.id) && current(film)) {
-      if (known[film.id].status === 'matched') ov = known[film.id].tmdbId;
-      else if (known[film.id].status === 'none') ov = null; // still unmatched: just refresh the suggestions
-    }
+    // Forced, but nothing about the film changed: keep the film it was matched to and refresh its
+    // details, so a match corrected by hand stays corrected. Unmatched films are searched afresh.
+    if (ov === undefined && force.has(film.id) && current(film) && known[film.id].status === 'matched') ov = known[film.id].tmdbId;
     matches[i] = await match(film, ov);
     if (++done % 50 === 0) console.error('matched ' + done + '/' + films.length);
   });

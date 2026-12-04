@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T18:22:54.138Z",
+ "updatedAt": "2026-12-04T18:37:50.249Z",
  "films": {
   "m0001": {
    "forTitle": "jasonbourne",
@@ -14567,83 +14567,31 @@
   "m0509": {
    "forTitle": "primetime",
    "forImdb": "",
-   "status": "none",
-   "candidates": [
-    {
-     "tmdbId": 1364859,
-     "imdbId": "tt31076980",
-     "matchedTitle": "PRIME TIME MOM",
-     "year": 2024,
-     "runtime": 40,
-     "genres": [
-      "Drama"
-     ],
-     "director": "Alon Newman",
-     "cast": [
-      "Orna Banai",
-      "Shahar Hason",
-      "Eviatar Ozeri",
-      "Lital Shemesh",
-      "Nataly Bar"
-     ],
-     "overview": "\"PRIME TIME MOM\", courageously attempts to answer the question:  What would happen if a member of parliament's son were kidnapped to Gaza during the events of October 7th?  The film follows Gur (played by Evyatar Ozari), the son of Knesset Member Dafni Gut (played by Orna Banai) and a senior news editor, who is forced to choose between his career and his disintegrating family. He must conceal the fact that his brother has been kidnapped to Gaza, while his mother uses unethical means to rescue him. Meanwhile, the 24 News' CEO, Ofer (played by Shahar Hasson), begins to suspect that she is hiding something from the public. The film, which was written by Matanel Gotlib, real-life son of a Knesset Member Tally Gotlib, and a real-life news director, offers a unique perspective on family and politics as never before seen, as well as on the world of media.",
-     "poster": "/cn5DXUFTqlhhV2rhPW1V79ZA4A3.jpg",
-     "posterFile": "posters/t1364859.jpg",
-     "imdbRating": null,
-     "imdbVotes": null
-    },
-    {
-     "tmdbId": 745078,
-     "imdbId": "tt11460976",
-     "matchedTitle": "Prime Time",
-     "year": 2021,
-     "runtime": 93,
-     "genres": [
-      "Drama",
-      "Thriller"
-     ],
-     "director": "Jakub Piątek",
-     "cast": [
-      "Bartosz Bielenia",
-      "Magdalena Popławska",
-      "Andrzej Kłak",
-      "Małgorzata Hajewska-Krzysztofik",
-      "Dobromir Dymecki"
-     ],
-     "overview": "On the last day of 1999, 20-year-old Sebastian locks himself in a TV studio. He has two hostages, a gun, and an important message for the world. The story of the attack explores a rebel’s extreme measures and last resort.",
-     "poster": "/dIzmgtt51M4ZtHxOuxSLggc7FnV.jpg",
-     "posterFile": "posters/t745078.jpg",
-     "imdbRating": 5.2,
-     "imdbVotes": 2125
-    },
-    {
-     "tmdbId": 118281,
-     "imdbId": "tt2180578",
-     "matchedTitle": "Annika Bengtzon: Crime Reporter - Prime Time",
-     "year": 2012,
-     "runtime": 93,
-     "genres": [
-      "Crime",
-      "Drama",
-      "Thriller",
-      "Mystery"
-     ],
-     "director": "Agneta Fagerström-Olsson",
-     "cast": [
-      "Malin Crépin",
-      "Björn Kjellman",
-      "Leif Andrée",
-      "Kajsa Ernst",
-      "Erik Johansson"
-     ],
-     "overview": "It is Midsummer's Eve and ten people are on a deserted castle for a TV recording. The next morning the program leader is shot dead. Kvällspressens Annika Bengtzon a mandate to monitor the murder, but she soon learns that her best friend Anne Snapphane is one of the ten suspects. When the police released all one after another - all except Anne - it becomes personal for Bengtzon who will do anything to exonerate her friend.",
-     "poster": "/fBROyhQG5MphGPhClFaN7s7br43.jpg",
-     "posterFile": "posters/t118281.jpg",
-     "imdbRating": 5.7,
-     "imdbVotes": 1512
-    }
+   "status": "matched",
+   "tmdbId": 1375441,
+   "imdbId": "tt34206385",
+   "matchedTitle": "Primetime",
+   "year": 2026,
+   "runtime": 110,
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Crime"
    ],
-   "checkedAt": "2026-12-04T18:22:54.138Z"
+   "director": "Lance Oppenheim",
+   "cast": [
+    "Robert Pattinson",
+    "Merritt Wever",
+    "Skyler Gisondo",
+    "Matthew Maher",
+    "Phoebe Bridgers"
+   ],
+   "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+   "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "posterFile": "posters/t1375441.jpg",
+   "imdbRating": 6.8,
+   "imdbVotes": 55236,
+   "checkedAt": "2026-12-04T18:37:50.249Z"
   },
   "m0510": {
    "forTitle": "iplayrocky",
