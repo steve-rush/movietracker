@@ -1,0 +1,9 @@
+{
+  "name": "movietracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Track the films you see at the cinema and see statistics about them.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

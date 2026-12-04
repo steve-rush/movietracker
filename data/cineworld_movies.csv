@@ -1,0 +1,544 @@
+Movie,Date,Type,Screen,Seat,Month,Year
+Jason Bourne,20/08/2016,Standard,Screen 10,G11,August,2016
+War dogs,27/08/2016,Standard,Screen 11,H9,August,2016
+Mechanic Resurection,28/08/2016,Standard,Screen 5,J10,August,2016
+Sausage Party,03/09/2016,Standard,Screen 6,E13,September,2016
+Hell or High Water,10/09/2016,Standard,Screen 11,H11,September,2016
+The Infiltrator,17/09/2016,Standard,Screen 10,G5,September,2016
+The Magnificent Seven (IMAX),24/09/2016,IMAX,IMAX,H15,September,2016
+Deepwater Horizon,01/10/2016,Standard,Screen 6,D13,October,2016
+The Accountant,05/10/2016,Standard,Screen 6,F13,October,2016
+Miss Peregrine's Home For ,16/10/2016,Standard,Screen 10,G14,October,2016
+Inferno,22/10/2016,Standard,Screen 3,G11,October,2016
+Jack Reacher: Never go back (IMAX),23/10/2016,IMAX,IMAX,H15,October,2016
+Dr Strange (IMAX),26/10/2016,IMAX,IMAX,J11,October,2016
+Keeping Up with the Joneses,30/10/2016,Standard,Studio B,C6,October,2016
+Arrival,12/11/2016,Standard,Screen 6,D13,November,2016
+Fantastic Beasts And where to find them (IMAX),18/11/2016,IMAX,IMAX,H25,November,2016
+Sully: Miracle on the hudson,04/12/2016,Standard,unknown,unknown,December,2016
+Star Wars: Rogue One (IMAX),16/12/2016,IMAX3D,IMAX,H22,December,2016
+Assassin's Creed,01/01/2017,Standard,Screen 6,E13,January,2017
+Wonder Woman (IMAX),06/01/2017,IMAX,IMAX,H13,January,2017
+Underworld Blood Wars,19/01/2017,Standard,Studio C,C10,January,2017
+Passengers,22/01/2017,Standard,Studio F,D9,January,2017
+The Founder,18/02/2017,Standard,Screen 4,H11,February,2017
+John Wick: Chapter 2,24/02/2017,Standard,Screen 6,E13,February,2017
+Logan (IMAX),03/03/2017,IMAX,IMAX,J13,March,2017
+Kong: Skull Island,20/03/2017,Standard,Screen 3,H12,March,2017
+Ghost in the Shell (IMAX),02/04/2017,IMAX,IMAX,H15,April,2017
+Guardians of the Galazy Vol 2 (IMAX),28/04/2017,IMAX,IMAX,H11,April,2017
+Miss Sloane,15/05/2017,Standard,Screen 2,G6,May,2017
+PIRATES OF THE CARIBBEAN: SALAZAR'S REVENGE,25/05/2017,IMAX3D,IMAX,H13,May,2017
+The Mummy,10/06/2017,Standard,Screen 12,H18,June,2017
+(IMAX 3-D) Transformers : THE LAST KNIGHT,24/06/2017,IMAX3D,IMAX,H11,June,2017
+Baby Driver,28/06/2017,Standard,Screen 4,J7,June,2017
+The House,30/06/2017,Standard,unknown,unknown,June,2017
+Spiderman: Homecoming (IMAX),07/07/2017,IMAX,IMAX,H25,July,2017
+War for the  planet of the apes,15/07/2017,Standard,Screen 4,G9,July,2017
+Dunkirk (IMAX),05/08/2017,IMAX,IMAX,H10,August,2017
+Atomic Blonde,10/08/2017,Standard,Screen 7,J2,August,2017
+the Hitman's Bodyguard,17/08/2017,Standard,Screen 3,F8,August,2017
+American Made,26/08/2017,Standard,Screen 6,E13,August,2017
+Lucky Logan,27/08/2017,Standard,Screen 3,G8,August,2017
+Marvel's Inhumans (IMAX),01/09/2017,IMAX,IMAX,H15,September,2017
+American Assassin,16/09/2017,Standard,Screen 3,F8,September,2017
+Kingsman The Golden Circle (IMAX),20/09/2017,IMAX,IMAX,H13,September,2017
+Blade Runner 2049,07/10/2017,Standard,Screen 8,J16,October,2017
+GeoStorm,21/10/2017,Standard,Screen 12,J18,October,2017
+Thor: Ragnarok,25/10/2017,Standard,Screen 12,G18,October,2017
+Murder on the Orient Express,12/11/2017,Standard,Screen 12,F17,November,2017
+Justice League,18/11/2017,Standard,Screen 12,H21,November,2017
+Suburbicon,24/11/2017,Standard,Screen 9,G11,November,2017
+Jumanji (Screening),08/12/2017,Standard,Screen 12,H22,December,2017
+Molly's Game,09/12/2017,Standard,Screen 11,F10,December,2017
+The Last Jedi (IMAX),14/12/2017,IMAX,IMAX,H18,December,2017
+The Last Jedi (2d),26/12/2017,Standard,Screen 12,H18,December,2017
+All The Money In The World,06/01/2018,Standard,Screen 3,G14,January,2018
+The Darkest Hour,13/01/2018,Standard,Screen 8,E11,January,2018
+Three Billboards Outside Ebbing ,20/01/2018,Standard,Screen 5,G12,January,2018
+The Post,21/01/2018,Standard,Screen 12,H18,January,2018
+The Commuter,25/01/2018,Standard,Screen 15,J19,January,2018
+Downsizing,28/01/2018,Standard,Screen 13,F7,January,2018
+Den of Thieves,03/02/2018,Standard,Screen 6,D16,February,2018
+Black Panther,13/02/2018,IMAX3D,IMAX,G11,February,2018
+"I, Tonya",25/02/2018,Standard,Screen 4,G10,February,2018
+Red Sparrow,03/03/2018,IMAX,IMAX,J16,March,2018
+Game Night,05/03/2018,Standard,Screen 1,H11,March,2018
+Tomb Raider,17/03/2018,IMAX3D,IMAX,H16,March,2018
+Ready Player One,30/03/2018,IMAX3D,IMAX,K20,March,2018
+Blockers,05/04/2018,Standard,unknown,unknown,April,2018
+Rampage,12/04/2018,Standard,Screen 8,J11,April,2018
+Avengers Infinity War (IMAX),27/04/2018,IMAX3D,IMAX,K11,April,2018
+Avengers Infinity War,27/04/2018,IMAX3D,IMAX,K11,April,2018
+Deadpool 2 (IMAX),16/05/2018,IMAX,IMAX,J21,May,2018
+Solo: A Star Wars Story,26/05/2018,IMAX3D,IMAX,H19,May,2018
+Deadpool 2,27/05/2018,Standard,Screen 6,D15,May,2018
+Jurassic World : Fallen Kingdom,08/06/2018,IMAX,IMAX,G10,June,2018
+Oceans's Eight,23/06/2018,Standard,Screen 12,H18,June,2018
+Tag,29/06/2018,Standard,Screen 8,G11,June,2018
+The Incredibles 2,13/07/2018,Standard,Screen 2,F11,July,2018
+Skyscraper (IMAX),14/07/2018,IMAX,IMAX,H15,July,2018
+Hotel Artemis,20/07/2018,Standard,Screen 15,B7,July,2018
+Mission Impossible: Fallout (IMAX),25/07/2018,IMAX,IMAX,unknown,July,2018
+Ant Man and the Wasp (IMAX),02/08/2018,IMAX3D,IMAX,G14,August,2018
+The Equalizer 2,18/08/2018,Standard,Screen 8,G11,August,2018
+The Festival,19/08/2018,Standard,Screen 9,G11,August,2018
+The Spy who dumped me,22/08/2018,Standard,Screen 2,F11,August,2018
+BlacKkKlansman,27/08/2018,Standard,Screen 16,C10,August,2018
+The Happy Time Murders,31/08/2018,Standard,Screen 8,K14,August,2018
+American Animals,17/09/2018,Standard,Screen 11,F10,September,2018
+King of Thieves,19/09/2018,Standard,Screen 10,G13,September,2018
+Mile 22,20/09/2018,Standard,Screen 12,H23,September,2018
+A Start is Born : Unlimited Screening,27/09/2018,Screening,Screen 8,D6,September,2018
+A Simple Favour,29/09/2018,Standard,Screen 6,D16,September,2018
+Venom (IMAX),03/10/2018,IMAX,IMAX,H10,October,2018
+Johnny English Strikes Again,07/10/2018,Standard,Screen 11,F10,October,2018
+First Man (IMAX),13/10/2018,IMAX,IMAX,J12,October,2018
+Bad times at the El Royale,16/10/2018,Standard,Screen 4,F10,October,2018
+bohemian rhapsody (Imax),27/10/2018,IMAX,IMAX,H18,October,2018
+Widows,10/11/2018,Standard,Screen 9,G11,November,2018
+Fantasic Beasts: Crimes of Grindelwald (IMAX),19/11/2018,IMAX,IMAX,H15,November,2018
+Robin Hood,22/11/2018,Standard,Screen 2,G11,November,2018
+Mortal Engines,09/12/2018,Standard,Screen 6,D16,December,2018
+Aquaman (IMAX),13/12/2018,IMAX,IMAX,H19,December,2018
+BumbleBee,15/12/2018,Standard,Screen 5,G12,December,2018
+Spider-Man : INTO THE SPIDER-VERSE,20/12/2018,Standard,Screen 13,D6,December,2018
+Holmes & Watson,26/12/2018,Standard,Screen 16,C8,December,2018
+Stan & Ollie,14/01/2019,Standard,Screen 4,G18,January,2019
+The Mule,25/01/2019,Standard,Screen 10,F9,January,2019
+Vice,26/01/2019,Standard,Screen 11,G14,January,2019
+Glass,02/02/2019,Standard,unknown,unknown,February,2019
+Can you ever forgive me?,03/02/2019,Standard,Screen 11,F10,February,2019
+Alita: Battle Angel,06/02/2019,IMAX3D,IMAX,H20,February,2019
+Green Book,11/02/2019,Standard,Screen 4,G10,February,2019
+Instant Family,16/02/2019,Standard,Screen 9,G11,February,2019
+On The Basis Of Sex,20/02/2019,Standard,Screen 3,E10,February,2019
+Cold Pursuit,22/02/2019,Standard,Screen 8,H11,February,2019
+Fighting With My Family,02/03/2019,Standard,Screen 12,H18,March,2019
+(IMAX 3-D) Captain Marvel,08/03/2019,IMAX3D,IMAX,H20,March,2019
+(2D) Captain Marvel,11/03/2019,Standard,Screen 12,H18,March,2019
+What Men Want,19/03/2019,Standard,Screen 11,G10,March,2019
+(2D) The LEGO Movie 2,26/03/2019,Standard,Screen 14,C6,March,2019
+(IMAX 3-D) Shazam!,30/03/2019,IMAX3D,IMAX,J11,March,2019
+Eaten By Lions,03/04/2019,Standard,Screen 15,C7,April,2019
+The Sisters Brothers,07/04/2019,Standard,Screen 13,C7,April,2019
+(IMAX 3-D) Avengers : ENDGAME,10/04/2019,IMAX3D,IMAX,G15,April,2019
+Long Shot : Unlimited Screening,27/04/2019,Screening,Screen 11,E10,April,2019
+(2D) Avengers : ENDGAME,01/05/2019,Standard,Screen 12,H19,May,2019
+(2D) Pokemon Detective Pikachu,11/05/2019,Standard,Screen 8,H11,May,2019
+The Hustle,12/05/2019,Standard,Screen 15,C11,May,2019
+Rocketman : Unlimited Screening,16/05/2019,Screening,Screen 12,H22,May,2019
+John Wick : CHAPTER 3 - PARABELLUM,16/05/2019,Standard,Screen 12,H18,May,2019
+(SS) Godzilla: King Of The Monsters,28/05/2019,SuperScreen,Screen 1,H16,May,2019
+Aladdin,02/06/2019,Standard,unknown,unknown,June,2019
+Late Night,11/06/2019,Standard,Screen 16,C8,June,2019
+(IMAX 3-D) X-Men : DARK PHOENIX,13/06/2019,IMAX3D,IMAX,G16,June,2019
+(IMAX) Men In Black International,14/06/2019,IMAX,IMAX,H18,June,2019
+(IMAX 3-D) Spider-Man : FAR FROM HOME,25/06/2019,IMAX3D,IMAX,J20,June,2019
+Yesterday,28/06/2019,Standard,Screen 12,J21,June,2019
+Anna,04/07/2019,Standard,Screen 6,F19,July,2019
+Stuber,17/07/2019,Standard,Screen 13,D6,July,2019
+Once Upon A Time In... Hollywood,16/08/2019,Standard,Screen 5,H7,August,2019
+Good Boys,24/08/2019,Standard,Screen 15,C7,August,2019
+Angel Has Fallen,27/08/2019,ScreenX,ScreenX,G11,August,2019
+Fast & Furious : Hobbs & Shaw!,07/09/2019,Standard,Screen 4,F15,September,2019
+Hustlers!,14/09/2019,Standard,Screen 11,F10,September,2019
+Ad Astra!,18/09/2019,IMAX,IMAX,H15,September,2019
+Joker,29/09/2019,IMAX,IMAX,J16,September,2019
+Rambo: Last Blood,30/09/2019,Standard,Screen 4,F9,September,2019
+Gemini Man,10/10/2019,Standard,Screen 6,F19,October,2019
+Zombieland : Double Tap,14/10/2019,Standard,Screen 6,F16,October,2019
+Terminator : DARK FATE!,22/10/2019,IMAX,IMAX,J15,October,2019
+Le Mans '66!,23/11/2019,IMAX,IMAX,H15,November,2019
+Knives Out : Unlimited Screening,25/11/2019,Screening,Screen 4,H9,November,2019
+Charlie's Angels (2019) : Unlimited Screening,26/11/2019,Screening,Screen 12,L21,November,2019
+Jumanji: The Next Level!,08/12/2019,IMAX,IMAX,J15,December,2019
+Star Wars: The Rise Of Jedi,19/12/2019,IMAX3D,IMAX,K18,December,2019
+Star Wars: The Rise Of Jedi,29/12/2019,4DX,4DX,F9,December,2019
+The Gentlemen!,03/01/2020,Standard,Screen 5,J12,January,2020
+1917!,11/01/2020,SuperScreen,SuperScreen,J19,January,2020
+JoJo Rabbit!,12/01/2020,Standard,Screen 7,E10,January,2020
+Bad Boys for Life!,16/01/2020,Standard,Screen 6,E14,January,2020
+Greed : Unlimited Screening!,17/01/2020,Screening,Screen 12,K22,January,2020
+Bombshell!,18/01/2020,Standard,Screen 10,D8,January,2020
+The Rhythm Section!,29/01/2020,Standard,Screen 6,G17,January,2020
+Dolittle,01/02/2020,Standard,Screen 6,F16,February,2020
+Birds Of Prey!,08/02/2020,IMAX,IMAX,H16,February,2020
+Sonic the Hedgehog,16/02/2020,Standard,Screen 8,G11,February,2020
+Dark Waters : Unlimited Screening,17/02/2020,Standard,Screen 12,H21,February,2020
+Bloodshot!,14/03/2020,Standard,Screen 2,E11,March,2020
+Tenant,29/08/2020,IMAX,IMAX,H18,August,2020
+Bill & Ted face the music,17/09/2020,Standard,Screen 12,L21,September,2020
+Godzilla Vs Kong,19/05/2021,Standard,Screen 3,F10,May,2021
+Nomadland,22/05/2021,Standard,Screen 3,F9,May,2021
+Mortal Kombat,23/05/2021,IMAX,IMAX,J12,May,2021
+Nobody,07/06/2021,Screening,Screen 12,G20,June,2021
+In the heights,11/06/2021,Screening,Screen 12,J15,June,2021
+The hitmans wife's bodyguard,12/06/2021,Screening,Screen 12,J18,June,2021
+Monster Hunter,19/06/2021,Standard,Screen 6,E16,June,2021
+Fast and Furious 9,26/06/2021,IMAX,IMAX,J13,June,2021
+Black Widow,07/07/2021,IMAX,IMAX,J15,July,2021
+Black Widow,24/07/2021,Standard,Screen 6,F16,July,2021
+The Suicide Squad,30/07/2021,IMAX,IMAX,H16,July,2021
+Jungle Cruise,31/07/2021,IMAX,IMAX,H16,July,2021
+Stillwater,07/08/2021,Standard,Screen 3,F10,August,2021
+Free guy,13/08/2021,Standard,Screen 12,J18,August,2021
+Snake eyes: GI Joe origins,14/08/2021,Screening,Screen 12,M21,August,2021
+The courier,15/08/2021,Standard,Screen 16,C8,August,2021
+Remenisence,20/08/2021,Standard,Screen 16,C8,August,2021
+People Just Do Nothing : Big In Japan,27/08/2021,Standard,Screen 8,G11,August,2021
+Shang-Chi legend of the ten rings,03/09/2021,IMAX,IMAX,H15,September,2021
+Copshop,10/09/2021,Standard,Screen 2,G11,September,2021
+The many saints of newark,24/09/2021,Standard,Screen 8,H11,September,2021
+Shang-Chi legend of the ten rings,29/09/2021,4DX,4DX,F12,September,2021
+No time to die,30/09/2021,IMAX,IMAX,J15,September,2021
+Venom let there be carnage,15/10/2021,Standard,Screen 5,H12,October,2021
+The last dual,16/10/2021,Standard,unknown,unknown,October,2021
+Dune,18/10/2021,Screening,Screen 12,K20,October,2021
+last night in soho,03/11/2021,Standard,Screen 4,F9,November,2021
+Eternals ,08/11/2021,IMAX,IMAX,H15,November,2021
+The card counter,09/11/2021,Standard,Screen 15,D5,November,2021
+Cry macho,12/11/2021,Standard,Screen 10,G9,November,2021
+Ghost busters afterlife,19/11/2021,IMAX,IMAX,H15,November,2021
+King Richard,20/11/2021,Standard,Screen 8,H11,November,2021
+House of Gucci,26/11/2021,Standard,Screen 8,J11,November,2021
+Spiderman: No way Home,15/12/2021,IMAX3D,IMAX,H9,December,2021
+The Matrix: Resurrections,22/12/2021,IMAX,IMAX,K15,December,2021
+Spiderman: No way Home,26/12/2021,ScreenX,ScreenX,F10,December,2021
+The King's Man,27/12/2021,Standard,Screen 8,H11,December,2021
+The 355,07/01/2022,Standard,Screen 6,G16,January,2022
+Nightmare Alley,22/01/2022,Standard,Screen 2,G11,January,2022
+Moonfall,02/02/2022,Screening,Screen 12,K13,February,2022
+Uncharted,11/02/2022,IMAX,IMAX,H13,February,2022
+Death on the nile,13/02/2022,Standard ,Screen 5,H12,February,2022
+The Duke,16/02/2022,Screening,Screen 12,J19,February,2022
+Dog,25/02/2022,Standard,Screen 8,H11,February,2022
+The batman,04/03/2022,IMAX,IMAX,H13,March,2022
+The Phantom of the open,18/03/2022,Screening,Screen 2,G11,March,2022
+Ambulance,25/03/2022,IMAX,IMAX,H15,March,2022
+The lost city,29/03/2022,Screening ,Screen 12,J18,March,2022
+Sonic the Hedgehog 2,01/04/2022,Standard,Screen 6,F16,April,2022
+Operation mincemeat ,05/04/2022,Screening,Screen 12,G19,April,2022
+Fantastic beasts the secrets of dumbledore,08/04/2022,IMAX,IMAX,H13,April,2022
+The outfit,14/04/2022,Standard ,Screen 13,D9,April,2022
+The Unbearable Weight Of Massive Talent ,18/04/2022,Screening,Screen 12,H19,April,2022
+The northman,26/04/2022,Standard,Screen 2,G11,April,2022
+Doctor strange 2 ,07/05/2022,IMAX,IMAX,J11,May,2022
+Everything everywhere all at once,13/05/2022,Standard ,Screen 6,F19,May,2022
+Father Stu,16/05/2022,Standard ,Screen 14,E7,May,2022
+Top gun maverick,28/05/2022,IMAX,IMAX,H15,May,2022
+Top gun maverick,31/05/2022,4DX,4DX,E9,May,2022
+Jurassic World Dominion,10/06/2022,IMAX3D,IMAX,J11,June,2022
+Lightyear ,17/06/2022,Standard,Screen 10,L17,June,2022
+Elvis,24/06/2022,IMAX,IMAX,K10,June,2022
+Thor love and thunder ,07/07/2022,IMAX,IMAX,H15,July,2022
+Thor love and thunder ,09/07/2022,Standard ,Screen 5,G12,July,2022
+Bullet train,03/08/2022,IMAX,IMAX,J14,August,2022
+Star trek the motion picture,20/08/2022,Standard,Screen 3,F10,August,2022
+Three Thousand Years of Longing,02/09/2022,Standard,Screen 6,F18,September,2022
+Star trek 2 the wrath of khan,08/09/2022,Standard ,Screen 12,H17,September,2022
+See how they run,12/09/2022,Standard,Screen 6,F18,September,2022
+Ticket to paradise,22/09/2022,Standard,Screen 12,H20,September,2022
+The lost king ,27/09/2022,Screening,Screen 8,H14,September,2022
+Amsterdam ,07/10/2022,Standard,Screen 2,G11,October,2022
+Black Adam ,22/10/2022,IMAX,IMAX,H15,October,2022
+The Banshees Of Inisherin,26/10/2022,Standard ,Screen 4,H10,October,2022
+Living,04/11/2022,Standard,Screen 11,G10,November,2022
+Black panther wakanda forever,11/11/2022,IMAX,IMAX,H13,November,2022
+"Confess, fletch",18/11/2022,Standard,Screen 4,H10,November,2022
+Glass Onion : knives out mystery,24/11/2022,Standard ,Screen 4,H10,November,2022
+She said,25/11/2022,Standard,Screen 16,C7,November,2022
+Matilda the musical ,26/11/2022,Standard ,Screen 8,H11,November,2022
+Violent night,02/12/2022,IMAX,IMAX,H15,December,2022
+Avatar way of water,17/12/2022,IMAX3D,IMAX,K15,December,2022
+A man called Otto,07/01/2023,Standard,Screen 11,H13,January,2023
+Whitney Houston :I want to dance with somebody,14/01/2023,Standard,Screen 5,J14,January,2023
+Plane,17/01/2023,Screening,Screen 12,K20,January,2023
+Tar,19/01/2023,Standard,Screen 15,D9,January,2023
+Babylon,20/01/2023,Standard ,Screen 12,H17,January,2023
+The whale,26/01/2023,Screening ,Screen 8,K13,January,2023
+The fablemans,27/01/2023,Standard ,Screen 8,J11,January,2023
+Ant-Man and the Wasp: Quantumania,17/02/2023,IMAX3D,IMAX,K11,February,2023
+Ant-Man and the Wasp: Quantumania,21/02/2023,4DX,4DX,F12,February,2023
+What's love got to do with it,27/02/2023,Standard,Screen 4,K10,February,2023
+Champions,10/03/2023,Standard ,Screen 4,G10,March,2023
+Dungeons & Dragons: Honor Among Thieves,11/03/2023,Screening ,Screen 12,G19,March,2023
+Rye lane,15/03/2023,Screening,Screen 12,H18,March,2023
+Shazam fury of the gods,17/03/2023,IMAX,IMAX,H15,March,2023
+Allelujah,22/03/2023,Standard,Screen 3,F10,March,2023
+John Wick chapter 4,23/03/2023,IMAX,IMAX,H15,March,2023
+The super mario bros movie,05/04/2023,Standard,Screen 5,H12,April,2023
+Air,06/04/2023,Standard,Screen 11,G10,April,2023
+Renfield,14/04/2023,Standard,Screen 8,H11,April,2023
+Assassin club,20/04/2023,Standard,Screen 16,D8,April,2023
+How to blow up a pipe line ,21/04/2023,Standard,Screen 15,D8,April,2023
+Big George foreman,27/04/2023,Screening ,Screen 12,H17,April,2023
+Guardians of the galaxy 3,03/05/2023,IMAX3D,IMAX,H11,May,2023
+Hypnotic,15/05/2023,Screening,Screen 12,G17,May,2023
+Fast x,19/05/2023,IMAX,IMAX,H15,May,2023
+Guardians of the galaxy 3,21/05/2023,Standard,Screen 4,G10,May,2023
+The machine,25/05/2023,Screening,Screen 8,G14,May,2023
+Spiderman across the spiderverse,01/06/2023,IMAX,IMAX,K24,June,2023
+War pony,06/06/2023,Screening,Screen 12,J17,June,2023
+Transformers rise of the beasts,08/06/2023,IMAX3D,IMAX,H15,June,2023
+The flash,14/06/2023,IMAX,IMAX,G15,June,2023
+No hard feelings,19/06/2023,Screening,Screen 12,H20,June,2023
+Asteroid city,23/06/2023,Standard,Screen 5,J12,June,2023
+Indiana Jones and the dial of destiny,28/06/2023,IMAX,IMAX,K13,June,2023
+Mission impossible dead reckoning part 1,10/07/2023,IMAX,IMAX,H14,July,2023
+Oppenheimer,21/07/2023,IMAX,IMAX,H11,July,2023
+Barbie,24/07/2023,Standard,Screen 3,G11,July,2023
+Teenage mutant ninja turtles ,31/07/2023,Standard ,Screen 10,G9,July,2023
+Joy ride,04/08/2023,Standard ,Screen 4,G10,August,2023
+Gran turismo,07/08/2023,Screening,Screen 12,H14,August,2023
+Mission impossible dead reckoning part 1,11/08/2023,Standard,Screen 3,E8,August,2023
+Blue beetle,19/08/2023,IMAX,IMAX,H15,August,2023
+Strays,21/08/2023,Standard,Screen 5,J12,August,2023
+Scrapper,27/08/2023,Standard ,Screen 15,C7,August,2023
+Training day 4k restoration ,29/08/2023,Standard,Screen 3,G9,August,2023
+The equaliser 3,30/08/2023,IMAX,IMAX,H15,August,2023
+A haunting in venice,15/09/2023,IMAX,IMAX,H15,September,2023
+Dumb money,18/09/2023,Screening,Screen 12,H18,September,2023
+Lotr fellowship of the ring,22/09/2023,Standard,Screen 4,G10,September,2023
+Lotr the two towers,23/09/2023,Standard,Screen 4,G10,September,2023
+Lotr return of the king,24/09/2023,Standard,Screen 4,H13,September,2023
+The creator,28/09/2023,IMAX,IMAX,H15,September,2023
+Blackberry,02/10/2023,Screening,Screen 12,H20,October,2023
+Sumotherhood,11/10/2023,Screening,Screen 12,J18,October,2023
+Killers of the flower moon,21/10/2023,IMAX,IMAX,H12,October,2023
+Cat person,23/10/2023,Screening,Screen 12,H17,October,2023
+Dream Scenario,04/11/2023,Screening,Screen 12,J16,November,2023
+Saltburn,08/11/2023,Screening ,Screen 12,J17,November,2023
+The marvels,10/11/2023,IMAX,IMAX,H15,November,2023
+The marvels,20/11/2023,Standard,Screen 3,G11,November,2023
+Napoleon,25/11/2023,Standard ,Screen 8,J11,November,2023
+The hunger games:ballad of songbirds and snakes,04/12/2023,Standard ,Screen 10,G9,December,2023
+Wonka,08/12/2023,Standard,Screen 10,G7,December,2023
+Ferrari,19/12/2023,Screening,Screen 12,J15,December,2023
+Aquaman And The Lost Kingdom,22/12/2023,IMAX,IMAX,H15,December,2023
+Next goal wins,26/12/2023,Standard,Screen 10,F9,December,2023
+Anyone but you,27/12/2023,Standard,Screen 3,G10,December,2023
+One life,02/01/2024,Standard,Screen 4,G9,January,2024
+The beekeeper,11/01/2024,Screening,Screen 12,J16,January,2024
+Poor things,12/01/2024,Standard,Screen 8,H10,January,2024
+The boys in the boat,13/01/2024,Standard,Screen 4,H10,January,2024
+Mean girls,17/01/2024,Standard ,Screen 12,K21,January,2024
+The holdovers,19/01/2024,Standard,Screen 5,J12,January,2024
+American fiction,22/01/2024,Screening,Screen 12,L22,January,2024
+The iron claw,30/01/2024,Screening,Screen 12,J16,January,2024
+Argylle,01/02/2024,IMAX,IMAX,H13,February,2024
+Madam web,14/02/2024,IMAX,IMAX,H15,February,2024
+Bob marley: one love,16/02/2024,Standard ,Screen 5,J12,February,2024
+Wicked little letters,23/02/2024,Standard,Screen 12,J17,February,2024
+Dune (2021) rerelease,29/02/2024,IMAX,IMAX,J15,February,2024
+Dune 2,01/03/2024,IMAX,IMAX,K22,March,2024
+The Persian version,04/03/2024,Screening ,Screen 4,G12,March,2024
+Fight club 25th anniversary ,15/03/2024,Standard,Screen 12,H17,March,2024
+Drive away dolls,16/03/2024,Standard,Screen 2,G11,March,2024
+Ghost busters frozen empire ,22/03/2024,Standard,Screen 12,J18,March,2024
+A mother's instinct ,25/03/2024,Screening,Screen 5,H14,March,2024
+Godzilla  x Kong new empire,29/03/2024,IMAX,IMAX,H15,March,2024
+Seize them!,06/04/2024,Standard,Screen 6,F16,April,2024
+Ordinary angels ,08/04/2024,Screening,Screen 5,J8,April,2024
+Civil war ,09/04/2024,IMAX,IMAX,H15,April,2024
+Back to black,12/04/2024,Standard ,Screen 5,J11,April,2024
+Monkey man,15/04/2024,Standard,Screen 11,G9,April,2024
+Challengers,21/04/2024,Screening ,Screen 12,H18,April,2024
+The book of clarence,25/04/2024,Standard,Screen 15,D7,April,2024
+Boy kills world,26/04/2024,Standard,Screen 4,H10,April,2024
+The American Society of Magical Negroes,27/04/2024,Standard,Screen 10,G9,April,2024
+Fall guy,02/05/2024,IMAX,IMAX,H15,May,2024
+Kingdom of the planet of the apes,10/05/2024,IMAX,IMAX,H12,May,2024
+Transformers 40th anniversary ,15/05/2024,Standard,Screen 3,G11,May,2024
+Hit man,24/05/2024,Standard,Screen 6,G16,May,2024
+Trainspotting,28/05/2024,Standard,Screen 12,H16,May,2024
+Furiosa a mad max saga,29/05/2024,IMAX,IMAX,H15,May,2024
+Bad boys ride or die,07/06/2024,IMAX,IMAX,H15,June,2024
+Star trek 3 the search for spock,14/06/2024,Standard,Screen 2,H14,June,2024
+The bikeriders,21/06/2024,Standard ,Screen 10,G9,June,2024
+Kinds of kindness,30/06/2024,Standard,Screen 10,G8,June,2024
+Fly me to the moon,04/07/2024,Screening,Screen 12,J18,July,2024
+Twisters,17/07/2024,IMAX,IMAX,H15,July,2024
+Thelma,19/07/2024,Standard,Screen 10,G9,July,2024
+Deadpool and wolverine,25/07/2024,IMAX3D,IMAX,H15,July,2024
+Deadpool and wolverine,30/07/2024,Standard,Screen 8,H17,July,2024
+Borderlands,08/08/2024,IMAX,IMAX,H15,August,2024
+The crow (2024),23/08/2024,Standard ,Screen 11,G14,August,2024
+The terminator 40th anniversary ,30/08/2024,Standard,Screen 8,J14,August,2024
+The critic,05/09/2024,Screening,Screen 5,J9,September,2024
+Beetlejuice bettlejuice,07/09/2024,IMAX,IMAX,H15,September,2024
+Lee,18/09/2024,Standard,Screen 2,H11,September,2024
+Megalopolis,27/09/2024,IMAX,IMAX,H15,September,2024
+The outrun,30/09/2024,Standard,Screen 4,G10,September,2024
+Joker foilie a deux,04/10/2024,Standard,Screen 5,H12,October,2024
+Transformers one,07/10/2024,Screening,Screen 12,H17,October,2024
+The apprentice ,17/10/2024,Screening,Screen 8,H13,October,2024
+Venom: the last dance,25/10/2024,IMAX,IMAX,H15,October,2024
+Juror #2,01/11/2024,Standard,Screen 13,E8,November,2024
+Red One,07/11/2024,IMAX,IMAX,H15,November,2024
+Piece by piece ,08/11/2024,Standard,Screen 3,G10,November,2024
+Conclave,11/11/2024,Screening,Screen 8,L5,November,2024
+Blitz,12/11/2024,Standard,Screen 14,D5,November,2024
+Gladiator 2,15/11/2024,IMAX,IMAX,H17,November,2024
+We live in time,02/12/2024,Screening,Screen 8,H12,December,2024
+Nightbitch,06/12/2024,Standard,Screen 10,G9,December,2024
+Rumours,11/12/2024,Standard,Screen 13,E8,December,2024
+Wicked ,12/12/2024,Standard,Screen 8,J9,December,2024
+Kraven the hunter ,14/12/2024,Standard,Screen 4,G11,December,2024
+Sonic the hedgehog 3,21/12/2024,Standard,Screen 10,F10,December,2024
+Better man,27/12/2024,Standard,Screen 3,F12,December,2024
+A real pain ,08/01/2025,Standard,Screen 9,G11,January,2025
+A complete unknown ,17/01/2025,Standard,Screen 2,G11,January,2025
+Flight risk ,29/01/2025,Standard,Screen 5,J12,January,2025
+"Crouching tiger, hidden dragon (25th anniversary)",31/01/2025,Standard ,Screen 8,J14,January,2025
+Saturday night (2025),01/02/2025,Standard ,Screen 2,H11,February,2025
+September 5th,03/02/2025,Screening,Screen 8,H13,February,2025
+Love hurts,08/02/2025,Standard ,Screen 6,G16,February,2025
+The last showgirl,10/02/2025,Screening,Screen 12,J19,February,2025
+Captain America a brave new world,14/02/2025,IMAX3D,IMAX,H14,February,2025
+Last breath,05/03/2025,Screening,Screen 8,J11,March,2025
+Mickey 17,08/03/2025,Standard,Screen 12,H17,March,2025
+Marching powder,09/03/2025,Standard ,Screen 14,C4,March,2025
+Black bag,14/03/2025,Standard ,Screen 5,J13,March,2025
+Novocaine,15/03/2025,Screening,Screen 12,K24,March,2025
+The alto knights ,22/03/2025,Standard,Screen 6,G16,March,2025
+A working man,01/04/2025,Standard,Screen 5,J12,April,2025
+The penguin lessons,07/04/2025,Screening,Screen 8,K11,April,2025
+The amateur,11/04/2025,IMAX,IMAX,H15,April,2025
+Drop,13/04/2025,Standard,Screen 9,G12,April,2025
+Warfare,16/04/2025,IMAX,IMAX,J11,April,2025
+The accountant 2,25/04/2025,Standard,Screen 8,J12,April,2025
+The Thunderbolts*,01/05/2025,IMAX3D,IMAX,J15,May,2025
+The surfer,06/05/2025,Screening,Screen 8,H13,May,2025
+Mission impossible the final reckoning,15/05/2025,IMAX,IMAX,H15,May,2025
+The phoencian scheme,23/05/2025,Standard,Screen 3,H8,May,2025
+Karate kid legends,28/05/2025,Standard,Screen 5,H11,May,2025
+The ballad of Wallis island ,31/05/2025,Standard,Screen 16,C4,May,2025
+Ballerina,06/06/2025,Standard,Screen 12,J17,June,2025
+How to train your dragon,22/06/2025,IMAX,IMAX,J15,June,2025
+F1 the movie,28/06/2025,IMAX,IMAX,H15,June,2025
+Jurassic world rebirth ,02/07/2025,Standard,Screen 8,H11,July,2025
+Superman (2025),11/07/2025,IMAX,IMAX,J16,July,2025
+Superman (2025),19/07/2025,Standard,Screen 12,M21,July,2025
+Materialists,23/07/2025,Screening ,Screen 8,H11,July,2025
+The fantastic four: first steps,24/07/2025,IMAX,IMAX,J13,July,2025
+The naked gun,01/08/2025,Standard,Screen 5,J12,August,2025
+The life of chuck,11/08/2025,Screening,Screen 8,H11,August,2025
+Nobody 2,21/08/2025,Standard,Screen 14,D5,August,2025
+Eddington ,27/08/2025,Standard,Screen 2,G8,August,2025
+Caught Stealing,29/08/2025,Standard,Screen 11,G10,August,2025
+The roses ,30/08/2025,Standard,Screen 3,H7,August,2025
+Honey don't ,01/09/2025,Screening ,Screen 8,H11,September,2025
+Spinal Tap 2 the end continues,14/09/2025,Standard ,Screen 3,G10,September,2025
+A big bold beautiful journey,19/09/2025,Standard,Screen 5,J12,September,2025
+I swear,22/09/2025,Screening,Screen 12,J27,September,2025
+One battle after another ,26/09/2025,IMAX,IMAX,H15,September,2025
+Urchin,29/09/2025,Screening,Screen 12,L25,September,2025
+Dead of Winter,30/09/2025,Standard,Screen 16,C4,September,2025
+The Smashing Machine (2025),03/10/2025,Standard,Screen 4,H9,October,2025
+Tron: Ares,12/10/2025,IMAX3D,IMAX,K15,October,2025
+Roofman,17/10/2025,Standard,Screen 4,H10,October,2025
+Good fortune ,18/10/2025,Standard,Screen 16,D10,October,2025
+Springsteen: deliver me from nowhere,25/10/2025,Standard ,Screen 4,H9,October,2025
+Bugonia,31/10/2025,Standard ,Screen 11,H9,October,2025
+Running Man,12/11/2025,IMAX,IMAX,H15,November,2025
+"Now you see me,now you dont",16/11/2025,Standard ,Screen 8,J11,November,2025
+Wicked for Good,24/11/2025,Standard,Screen 5,K11,November,2025
+Eternity ,01/12/2025,Screening,Screen 5,G12,December,2025
+Christy,03/12/2025,Standard,Screen 14,D5,December,2025
+Kill Bill: the whole bloody affair,05/12/2025,Standard,Screen 12,K15,December,2025
+Fackham Hall,13/12/2025,Standard,Screen 2,G11,December,2025
+Ella Mccay,14/12/2025,Standard,Screen 10,G9,December,2025
+Giant,15/12/2025,Screening,Screen 5,J12,December,2025
+Avatar fire and ash,19/12/2025,IMAX3D,IMAX,K14,December,2025
+The Housemaid,22/12/2025,Standard,Screen 2,J11,December,2025
+Marry Supreme,26/12/2025,Standard ,Screen 11,G10,December,2025
+Sentimental Value ,31/12/2025,Standard ,Screen 15,D4,December,2025
+Song sung blue,04/01/2026,Standard ,Screen 3,F10,January,2026
+Rental Family,12/01/2026,Screening,Screen 8,J14,January,2026
+Mercy,24/01/2026,Standard,Screen 13,C4,January,2026
+H is for hawk ,25/01/2026,Standard ,Screen 16,D10,January,2026
+Is this thing on?,26/01/2026,Screening,Screen 12,J26,January,2026
+Saipan,28/01/2025,Standard,Screen 13,E8,January,2025
+Shelter,30/01/2025,Standard,Screen 4,G10,January,2025
+Send Help,02/02/2026,Screening,Screen 12,K27,February,2026
+Wastemen,11/02/2026,Screening,Screen 8,H11,February,2026
+Crime 101,13/02/2026,Standard ,IMAX,H15,February,2026
+"Good luck, have fun, don't die",20/02/2026,Standard ,Screen 10,G10,February,2026
+How to make a killing,02/03/2026,Screening,Screen 12,J17,March,2026
+Mothers pride ,08/03/2026,Standard,Screen 5,H12,March,2026
+Project hail mary,14/03/2026,IMAX,IMAX,K17,March,2026
+The good boy,16/03/2026,Screening,Screen 12,K24,March,2026
+Splitsville ,29/03/2026,Standard,Screen 13,D6,March,2026
+Super Mario Galaxy,01/04/2026,Standard,Screen 8,J11,April,2026
+California schemin',13/04/2026,Standard,Screen 13,D6,April,2026
+Fuze,29/04/2026,Standard,Screen 9,G13,April,2026
+The sheep detectives,02/05/2026,Standard ,Screen 10,F9,May,2026
+Michael,03/05/2026,Standard,Screen 3,E4,May,2026
+The devil wears prada 2,04/05/2026,Standard,Screen 6,G7,May,2026
+Mortal Kombat 2,09/05/2026,IMAX,IMAX,K16,May,2026
+Normal,18/05/2026,Standard ,Screen 13,E8,May,2026
+The Christophers,20/05/2026,Standard,Screen 2,G11,May,2026
+The Mandalorian and Grogu,22/05/2026,IMAX,IMAX,J16,May,2026
+Tuner,29/05/2026,Standard,Screen 3,F10,May,2026
+Power Ballard,31/05/2026,Standard,Screen 15,D4,May,2026
+Masters of the universe ,03/06/2026,Standard,Screen 8,J11,June,2026
+Savage House,06/06/2026,Standard ,Screen 16,C4,June,2026
+Disclosure day,10/06/2026,Standard ,Screen 8,J11,June,2026
+Supergirl,26/06/2026,Imax,IMAX,H15,June,2026
+The Invite ,03/07/2026,Standard ,Screen 11,H10,July,2026
+The odyssey,18/07/2026,Imax,Imax,J15,July,2026
+Spiderman: Brand new day,29/07/2026,Standard,Screen 5,J16,July,2026
+The end of oak street,16/08/2026,Standard,Screen 2,G8,August,2026
+Mutiny ,21/08/2026,Standard ,Screen 2,H11,August,2026
+Coyote vs acme ,23/08/2026,Standard,Screen 5,L12,August,2026
+One night only,24/08/2026,Screening ,Screen 12,K24,August,2026
+The dog stars,29/08/2026,Standard,Screen 10,H5,August,2026
+The death of Robin hood,02/09/2026,Standard,Screen 4,J10,September,2026
+Star trek iv: the voyage home,04/09/2026,Standard ,Screen 5,K15,September,2026
+Gail Daughtry And The Celebrity Sex Pass ,07/09/2026,Standard ,Screen 14,D5,September,2026
+Pressure,09/09/2026,Standard,Screen 5,K11,September,2026
+Runner,11/09/2026,Standard ,Screen 16,D9,September,2026
+Transformers the movie 40th anniversary ,18/09/2026,Standard,Screen 2,G8,September,2026
+Bad apples,23/09/2026,Standard ,Screen 15,D4,September,2026
+Heart of the beast,28/09/2026,Standard,Screen 5,J11,September,2026
+Digger,05/10/2026,IMAX,IMAX,H15,October,2026
+The social reckoning,12/10/2026,Standard ,Screen 6,G16,October,2026
+Street fighter 2026,18/10/2026,IMAX,IMAX,J13,October,2026
+The Sixty-Year Mission: Star Trek,21/10/2026,Event,Screen 2,H10,October,2026
+Klara and the sun ,28/10/2026,Standard ,Screen 16,C4,October,2026
+Wild horse nine,02/11/2026,Screening,Screen 12,K25,November,2026
+Prime time ,04/11/2026,Standard,Screen 2,H11,November,2026
+I play rocky,07/11/2026,Standard,Screen 5,K12,November,2026
+How to rob a bank,14/11/2026,Standard,Screen 3,G9,November,2026
+A talent for murder,16/11/2026,Screening,Screen 8,L5,November,2026
+Your mother your mother your mother,22/11/2026,Standard,Screen 11,H11,November,2026
+Focker in-law,25/11/2026,Standard,Screen 8,L13,November,2026
+Paper tiger,28/11/2026,Screening,Screen 8,J6,November,2026
+You can see everything,03/12/2026,Standard,Screen 15,D5,December,2026
+Violent night 2,04/12/2026,Standard,Screen 11,H9,December,2026
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900
+,,,,,January,1900

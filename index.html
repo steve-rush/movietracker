@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movie Tracker</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🎬</span>
+      <span>Movie Tracker</span>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#log" data-tab="log">Log a film</a>
+      <a href="#films" data-tab="films">Films</a>
+      <a href="#stats" data-tab="stats">Stats</a>
+      <a href="#data" data-tab="data">Data</a>
+    </nav>
+    <button type="button" class="ghost theme-toggle" id="themeToggle" aria-label="Toggle light or dark theme">Light / Dark</button>
+  </header>
+
+  <main>
+    <!-- LOG -->
+    <section id="view-log" class="view" hidden>
+      <div class="card narrow">
+        <h1 id="formTitle">Log a film</h1>
+        <p class="muted" id="formHint">Record the ticket as soon as you've booked or seen it.</p>
+        <form id="movieForm" autocomplete="off">
+          <input type="hidden" name="id">
+          <label class="full">Film
+            <input name="title" required placeholder="e.g. Violent Night 2" list="titleList">
+          </label>
+          <label>Date
+            <input name="date" type="date" required>
+          </label>
+          <label><span>Showtime <span class="muted">(optional)</span></span>
+            <input name="time" type="time">
+          </label>
+          <label>Format
+            <select name="format" id="formatSelect"></select>
+          </label>
+          <label>Screen
+            <input name="screen" placeholder="e.g. Screen 12 or IMAX" list="screenList">
+          </label>
+          <label>Seat
+            <input name="seat" placeholder="e.g. H15" list="seatList" pattern="[A-Za-z]{1,2}\s*\d{1,3}" title="Row letter(s) then seat number, e.g. H15">
+          </label>
+          <fieldset class="rating">
+            <legend>Rating <span class="muted">(optional)</span></legend>
+            <div class="stars" id="stars" role="radiogroup" aria-label="Rating"></div>
+          </fieldset>
+          <label class="full"><span>Notes <span class="muted">(optional)</span></span>
+            <textarea name="notes" rows="2" placeholder="Who you went with, how the screening was…"></textarea>
+          </label>
+          <div class="form-actions full">
+            <button type="submit" class="primary" id="saveBtn">Save film</button>
+            <button type="button" class="ghost" id="cancelEdit" hidden>Cancel</button>
+            <button type="button" class="danger ghost" id="deleteBtn" hidden>Delete</button>
+          </div>
+        </form>
+        <datalist id="titleList"></datalist>
+        <datalist id="screenList"></datalist>
+        <datalist id="seatList"></datalist>
+      </div>
+      <div class="card narrow" id="recentCard">
+        <h2>Recently logged</h2>
+        <ol class="recent" id="recentList"></ol>
+      </div>
+    </section>
+
+    <!-- FILMS -->
+    <section id="view-films" class="view" hidden>
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search films, screens, seats, notes…" aria-label="Search">
+        <select id="filterYear" aria-label="Year"><option value="">All years</option></select>
+        <select id="filterFormat" aria-label="Format"><option value="">All formats</option></select>
+        <span class="muted" id="filmCount"></span>
+      </div>
+      <div class="table-wrap card">
+        <table class="films">
+          <thead>
+            <tr>
+              <th data-sort="date" class="sortable">Date</th>
+              <th data-sort="title" class="sortable">Film</th>
+              <th data-sort="format" class="sortable">Format</th>
+              <th data-sort="screen" class="sortable">Screen</th>
+              <th data-sort="seat" class="sortable">Seat</th>
+              <th data-sort="rating" class="sortable">Rating</th>
+              <th><span class="sr-only">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody id="filmRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="view-stats" class="view" hidden>
+      <div class="toolbar">
+        <h1 class="inline">Statistics</h1>
+        <div class="segmented" id="yearPicker" role="radiogroup" aria-label="Period"></div>
+      </div>
+      <div id="statsBody"></div>
+    </section>
+
+    <!-- DATA -->
+    <section id="view-data" class="view" hidden>
+      <div class="grid-2">
+        <div class="card">
+          <h2>Import from CSV</h2>
+          <p class="muted">Works with your original spreadsheet (<code>Movie, Date, Type, Screen, Seat, Month, Year</code>) and with this app's own export. Titles are tidied, ticket types normalised and duplicates skipped.</p>
+          <label class="file-pick">
+            <input type="file" id="importFile" accept=".csv,text/csv">
+            <span class="primary button-like">Choose CSV file…</span>
+          </label>
+          <div class="radio-row">
+            <label><input type="radio" name="importMode" value="merge" checked> Add to my films</label>
+            <label><input type="radio" name="importMode" value="replace"> Replace all my films</label>
+          </div>
+          <div id="importReport"></div>
+        </div>
+
+        <div class="card">
+          <h2>Export &amp; backup</h2>
+          <p class="muted">Films are saved in this browser only. Export regularly to keep a backup, or to move to another device.</p>
+          <div class="form-actions">
+            <button type="button" class="primary" id="exportBtn">Download CSV</button>
+            <button type="button" class="danger ghost" id="clearBtn">Delete all films</button>
+          </div>
+          <p class="muted small" id="storageInfo"></p>
+        </div>
+
+        <div class="card span-2">
+          <h2>Unlimited card value</h2>
+          <p class="muted">Used by the Stats page to work out what your Cineworld Unlimited card has saved you. Enter your monthly fee, what a full-price ticket would cost, and any upgrade fee you pay as a member.</p>
+          <form id="settingsForm" class="settings">
+            <label>Monthly fee (£)
+              <input name="monthlyFee" type="number" min="0" step="0.01" placeholder="e.g. 21.99">
+            </label>
+            <label>Member since
+              <input name="memberSince" type="date">
+            </label>
+            <table class="price-table">
+              <thead><tr><th>Format</th><th>Full ticket price (£)</th><th>You pay as a member (£)</th></tr></thead>
+              <tbody id="priceRows"></tbody>
+            </table>
+            <div class="form-actions">
+              <button type="submit" class="primary">Save settings</button>
+              <span class="muted small" id="settingsSaved" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/csv.js"></script>
+  <script src="js/movies.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
