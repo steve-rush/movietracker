@@ -15,8 +15,8 @@ It runs in three places:
 
 - **Log a film**: title, date, showtime, format (Standard, IMAX, IMAX 3D, 4DX, ScreenX,
   SuperScreen, Unlimited Screening, Event), screen, seat, a 1–5 star rating and notes.
-  Screens and seats you use often are suggested as you type, and picking IMAX/4DX/ScreenX
-  fills in the screen.
+  Screen is a drop-down of the screens in your films, with "Other…" to add a new one. Seats you
+  use often are suggested as you type, and picking IMAX/4DX/ScreenX fills in the screen.
 - **Films**: searchable, sortable list with year and format filters. Edit or delete any entry.
 - **Stats** (all time or by year):
   - films seen, different films, average per month, favourite seat and day, share of
