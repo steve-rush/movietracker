@@ -6,7 +6,9 @@
  *
  * With --details, films whose entry there is current are skipped, and new results are merged
  * into that file (the artifact reads it; entries carry forTitle/forImdb so a renamed film is
- * looked up again).
+ * looked up again). Films it can't match, or isn't sure about, keep up to 5 `candidates`
+ * (full details, with posters) so the app can offer you a choice; picking one sets the
+ * film's `imdb` field, which pins it at the next run.
  *
  * films.json   [{ id, title, date, imdb? }, ...]  (or a movies.json snapshot)
  * overrides    { "<film id>": <tmdb id> | "tt1234567" | null }  null = no match
@@ -89,23 +91,31 @@ async function findByImdb(tt) {
 }
 
 /* Work out the TMDB film for one viewing. */
+const MAX_CANDIDATES = 5;
+
+async function searchRanked(film, hints) {
+  let results = await search(hints.query, hints.year);
+  if (!results.length && hints.year) results = await search(hints.query);
+  if (!results.length && hints.query.includes(':')) results = await search(hints.query.split(':')[0], hints.year);
+  if (!results.length && /^the\s/i.test(hints.query)) results = await search(hints.query.replace(/^the\s+/i, ''), hints.year);
+  return M.rank(results, film, hints);
+}
+
 async function match(film, override) {
   const hints = M.prepare(film.title, film.date);
-  if (override === null) return { status: 'none', hints, candidates: [] };
+  // "None of these": still offer the closest results, in case one is right after all.
+  if (override === null) return { status: 'none', hints, candidates: (await searchRanked(film, hints)).slice(0, MAX_CANDIDATES) };
   if (typeof override === 'number') return { status: 'matched', tmdbId: override, hints, pinned: true };
   const tt = imdbId(override) || imdbId(film.imdb);
   if (tt) {
     const r = await findByImdb(tt);
     if (r) return { status: 'matched', tmdbId: r.id, hints, pinned: true };
   }
-  let results = await search(hints.query, hints.year);
-  if (!results.length && hints.query.includes(':')) results = await search(hints.query.split(':')[0], hints.year);
-  if (!results.length && /^the\s/i.test(hints.query)) results = await search(hints.query.replace(/^the\s+/i, ''), hints.year);
-  const ranked = M.rank(results, film, hints);
+  const ranked = await searchRanked(film, hints);
   if (!ranked.length) return { status: 'none', hints, candidates: [] };
   return {
     status: M.confident(ranked, hints) ? 'matched' : 'review',
-    tmdbId: ranked[0].result.id, hints, candidates: ranked.slice(0, 3)
+    tmdbId: ranked[0].result.id, hints, candidates: ranked.slice(0, MAX_CANDIDATES)
   };
 }
 
@@ -134,6 +144,31 @@ async function poster(tmdbId, posterPath, dir) {
   fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
 }
 
+function needsChoice(status) { return status === 'none' || status === 'review'; }
+
+/* The details kept for a TMDB film. */
+function facts(d, ratings) {
+  if (!d) return null;
+  const tt = (d.external_ids && d.external_ids.imdb_id) || '';
+  const r = ratings.get(tt);
+  const crew = (d.credits && d.credits.crew) || [];
+  return {
+    tmdbId: d.id,
+    imdbId: tt,
+    matchedTitle: d.title,
+    year: d.release_date ? Number(d.release_date.slice(0, 4)) : null,
+    runtime: d.runtime || null,
+    genres: (d.genres || []).map(g => g.name),
+    director: crew.filter(c => c.job === 'Director').map(c => c.name).join(', '),
+    cast: ((d.credits && d.credits.cast) || []).slice(0, 5).map(c => c.name),
+    overview: d.overview || '',
+    poster: d.poster_path || '',
+    posterFile: d.poster_path ? 'posters/t' + d.id + '.jpg' : '',
+    imdbRating: r ? r.rating : null,
+    imdbVotes: r ? r.votes : null
+  };
+}
+
 function describe(r) {
   return r.title + ' (' + (r.release_date || '????').slice(0, 4) + ', tmdb ' + r.id + ')';
 }
@@ -142,7 +177,13 @@ async function main() {
   const raw = JSON.parse(fs.readFileSync(filmsFile, 'utf8'));
   let films = Array.isArray(raw) ? raw : raw.movies;
   const known = detailsFile && fs.existsSync(detailsFile) ? JSON.parse(fs.readFileSync(detailsFile, 'utf8')).films || {} : {};
-  const current = f => known[f.id] && known[f.id].forTitle === M.key0(f.title) && (known[f.id].forImdb || '') === (imdbId(f.imdb) || '');
+  const current = f => {
+    const k = known[f.id];
+    if (!k || k.forTitle !== M.key0(f.title)) return false;
+    const tt = imdbId(f.imdb);
+    if ((k.forImdb || '') !== tt && !(tt && tt === k.imdbId)) return false; // a link to the film it already has is fine
+    return !needsChoice(k.status) || Array.isArray(k.candidates); // older entries had no suggestions
+  };
   if (detailsFile) {
     films = films.filter(f => !current(f));
     console.error(films.length + ' films need details');
@@ -158,7 +199,8 @@ async function main() {
     if (++done % 50 === 0) console.error('matched ' + done + '/' + films.length);
   });
 
-  const ids = Array.from(new Set(matches.filter(m => m.tmdbId).map(m => m.tmdbId)));
+  const ids = Array.from(new Set(matches.flatMap(m => [m.tmdbId].concat(
+    needsChoice(m.status) ? (m.candidates || []).map(c => c.result.id) : [])).filter(Boolean)));
   const info = new Map();
   await pool(ids, 8, async id => { info.set(id, await details(id)); });
 
@@ -174,32 +216,18 @@ async function main() {
   const review = [];
   films.forEach((film, i) => {
     const m = matches[i];
+    // Suggestions for you to choose from; only films with an IMDb ID, since picking one sets `imdb`.
+    const candidates = needsChoice(m.status)
+      ? (m.candidates || []).map(c => facts(info.get(c.result.id), ratings)).filter(c => c && c.imdbId)
+      : null;
     if (!m.tmdbId) {
-      enriched[film.id] = { status: 'none', checkedAt };
-      review.push('- **' + film.title + '** (' + film.date + ', ' + film.id + '): no match found');
+      enriched[film.id] = { status: 'none', candidates: candidates || [], checkedAt };
+      review.push('- **' + film.title + '** (' + film.date + ', ' + film.id + '): no match found' +
+        (candidates && candidates.length ? '; suggestions: ' + candidates.map(c => c.matchedTitle + ' (' + c.year + ')').join(', ') : ''));
       return;
     }
-    const d = info.get(m.tmdbId);
-    const tt = (d.external_ids && d.external_ids.imdb_id) || '';
-    const r = ratings.get(tt);
-    const crew = (d.credits && d.credits.crew) || [];
-    enriched[film.id] = {
-      status: m.status,
-      tmdbId: d.id,
-      imdbId: tt,
-      matchedTitle: d.title,
-      year: d.release_date ? Number(d.release_date.slice(0, 4)) : null,
-      runtime: d.runtime || null,
-      genres: (d.genres || []).map(g => g.name),
-      director: crew.filter(c => c.job === 'Director').map(c => c.name).join(', '),
-      cast: ((d.credits && d.credits.cast) || []).slice(0, 5).map(c => c.name),
-      overview: d.overview || '',
-      poster: d.poster_path || '',
-      posterFile: d.poster_path ? 'posters/t' + d.id + '.jpg' : '',
-      imdbRating: r ? r.rating : null,
-      imdbVotes: r ? r.votes : null,
-      checkedAt
-    };
+    enriched[film.id] = Object.assign({ status: m.status }, facts(info.get(m.tmdbId), ratings),
+      candidates ? { candidates } : {}, { checkedAt });
     if (m.status === 'review') {
       review.push('- **' + film.title + '** (' + film.date + ', ' + film.id + '): ' +
         m.candidates.map((c, k) => (k ? 'or ' : '→ ') + describe(c.result)).join(' '));
