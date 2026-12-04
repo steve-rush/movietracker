@@ -1,0 +1,4166 @@
+{
+ "version": 1,
+ "exportedAt": "2026-12-04T17:42:35.717Z",
+ "settings": {
+  "monthlyFee": 19.99,
+  "memberSince": "2016-08-20",
+  "prices": {
+   "Standard": 13.99,
+   "IMAX": 18.49,
+   "IMAX 3D": 19.49,
+   "4DX": 18.99,
+   "ScreenX": 16.99,
+   "SuperScreen": 15.99,
+   "Unlimited Screening": 13.99,
+   "Event": 15
+  },
+  "extras": {
+   "Standard": 0,
+   "IMAX": 5,
+   "IMAX 3D": 6,
+   "4DX": 5,
+   "ScreenX": 0,
+   "SuperScreen": 0,
+   "Unlimited Screening": 0,
+   "Event": 5
+  }
+ },
+ "movies": [
+  {
+   "id": "m0001",
+   "title": "Jason Bourne",
+   "date": "2016-08-20",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G11"
+  },
+  {
+   "id": "m0002",
+   "title": "War dogs",
+   "date": "2016-08-27",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H9"
+  },
+  {
+   "id": "m0003",
+   "title": "Mechanic Resurection",
+   "date": "2016-08-28",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J10"
+  },
+  {
+   "id": "m0004",
+   "title": "Sausage Party",
+   "date": "2016-09-03",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "E13"
+  },
+  {
+   "id": "m0005",
+   "title": "Hell or High Water",
+   "date": "2016-09-10",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H11"
+  },
+  {
+   "id": "m0006",
+   "title": "The Infiltrator",
+   "date": "2016-09-17",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G5"
+  },
+  {
+   "id": "m0007",
+   "title": "The Magnificent Seven",
+   "date": "2016-09-24",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0008",
+   "title": "Deepwater Horizon",
+   "date": "2016-10-01",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "D13"
+  },
+  {
+   "id": "m0009",
+   "title": "The Accountant",
+   "date": "2016-10-05",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F13"
+  },
+  {
+   "id": "m0010",
+   "title": "Miss Peregrine's Home For",
+   "date": "2016-10-16",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G14"
+  },
+  {
+   "id": "m0011",
+   "title": "Inferno",
+   "date": "2016-10-22",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G11"
+  },
+  {
+   "id": "m0012",
+   "title": "Jack Reacher: Never go back",
+   "date": "2016-10-23",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0013",
+   "title": "Dr Strange",
+   "date": "2016-10-26",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J11"
+  },
+  {
+   "id": "m0014",
+   "title": "Keeping Up with the Joneses",
+   "date": "2016-10-30",
+   "format": "Standard",
+   "screen": "Studio B",
+   "seat": "C6"
+  },
+  {
+   "id": "m0015",
+   "title": "Arrival",
+   "date": "2016-11-12",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "D13"
+  },
+  {
+   "id": "m0016",
+   "title": "Fantastic Beasts And where to find them",
+   "date": "2016-11-18",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H25"
+  },
+  {
+   "id": "m0017",
+   "title": "Sully: Miracle on the hudson",
+   "date": "2016-12-04",
+   "format": "Standard",
+   "screen": "",
+   "seat": ""
+  },
+  {
+   "id": "m0018",
+   "title": "Star Wars: Rogue One",
+   "date": "2016-12-16",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H22"
+  },
+  {
+   "id": "m0019",
+   "title": "Assassin's Creed",
+   "date": "2017-01-01",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "E13"
+  },
+  {
+   "id": "m0020",
+   "title": "Wonder Woman",
+   "date": "2017-01-06",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0021",
+   "title": "Underworld Blood Wars",
+   "date": "2017-01-19",
+   "format": "Standard",
+   "screen": "Studio C",
+   "seat": "C10"
+  },
+  {
+   "id": "m0022",
+   "title": "Passengers",
+   "date": "2017-01-22",
+   "format": "Standard",
+   "screen": "Studio F",
+   "seat": "D9"
+  },
+  {
+   "id": "m0023",
+   "title": "The Founder",
+   "date": "2017-02-18",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H11"
+  },
+  {
+   "id": "m0024",
+   "title": "John Wick: Chapter 2",
+   "date": "2017-02-24",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "E13"
+  },
+  {
+   "id": "m0025",
+   "title": "Logan",
+   "date": "2017-03-03",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J13"
+  },
+  {
+   "id": "m0026",
+   "title": "Kong: Skull Island",
+   "date": "2017-03-20",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "H12"
+  },
+  {
+   "id": "m0027",
+   "title": "Ghost in the Shell",
+   "date": "2017-04-02",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0028",
+   "title": "Guardians of the Galazy Vol 2",
+   "date": "2017-04-28",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H11"
+  },
+  {
+   "id": "m0029",
+   "title": "Miss Sloane",
+   "date": "2017-05-15",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G6"
+  },
+  {
+   "id": "m0030",
+   "title": "PIRATES OF THE CARIBBEAN: SALAZAR'S REVENGE",
+   "date": "2017-05-25",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0031",
+   "title": "The Mummy",
+   "date": "2017-06-10",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0032",
+   "title": "Transformers: THE LAST KNIGHT",
+   "date": "2017-06-24",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H11"
+  },
+  {
+   "id": "m0033",
+   "title": "Baby Driver",
+   "date": "2017-06-28",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "J7"
+  },
+  {
+   "id": "m0034",
+   "title": "The House",
+   "date": "2017-06-30",
+   "format": "Standard",
+   "screen": "",
+   "seat": ""
+  },
+  {
+   "id": "m0035",
+   "title": "Spiderman: Homecoming",
+   "date": "2017-07-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H25"
+  },
+  {
+   "id": "m0036",
+   "title": "War for the planet of the apes",
+   "date": "2017-07-15",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G9"
+  },
+  {
+   "id": "m0037",
+   "title": "Dunkirk",
+   "date": "2017-08-05",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H10"
+  },
+  {
+   "id": "m0038",
+   "title": "Atomic Blonde",
+   "date": "2017-08-10",
+   "format": "Standard",
+   "screen": "Screen 7",
+   "seat": "J2"
+  },
+  {
+   "id": "m0039",
+   "title": "the Hitman's Bodyguard",
+   "date": "2017-08-17",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F8"
+  },
+  {
+   "id": "m0040",
+   "title": "American Made",
+   "date": "2017-08-26",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "E13"
+  },
+  {
+   "id": "m0041",
+   "title": "Lucky Logan",
+   "date": "2017-08-27",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G8"
+  },
+  {
+   "id": "m0042",
+   "title": "Marvel's Inhumans",
+   "date": "2017-09-01",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0043",
+   "title": "American Assassin",
+   "date": "2017-09-16",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F8"
+  },
+  {
+   "id": "m0044",
+   "title": "Kingsman The Golden Circle",
+   "date": "2017-09-20",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0045",
+   "title": "Blade Runner 2049",
+   "date": "2017-10-07",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J16"
+  },
+  {
+   "id": "m0046",
+   "title": "GeoStorm",
+   "date": "2017-10-21",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0047",
+   "title": "Thor: Ragnarok",
+   "date": "2017-10-25",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "G18"
+  },
+  {
+   "id": "m0048",
+   "title": "Murder on the Orient Express",
+   "date": "2017-11-12",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "F17"
+  },
+  {
+   "id": "m0049",
+   "title": "Justice League",
+   "date": "2017-11-18",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H21"
+  },
+  {
+   "id": "m0050",
+   "title": "Suburbicon",
+   "date": "2017-11-24",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G11"
+  },
+  {
+   "id": "m0051",
+   "title": "Jumanji",
+   "date": "2017-12-08",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H22"
+  },
+  {
+   "id": "m0052",
+   "title": "Molly's Game",
+   "date": "2017-12-09",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "F10"
+  },
+  {
+   "id": "m0053",
+   "title": "The Last Jedi",
+   "date": "2017-12-14",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H18"
+  },
+  {
+   "id": "m0054",
+   "title": "The Last Jedi",
+   "date": "2017-12-26",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0055",
+   "title": "All The Money In The World",
+   "date": "2018-01-06",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G14"
+  },
+  {
+   "id": "m0056",
+   "title": "The Darkest Hour",
+   "date": "2018-01-13",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "E11"
+  },
+  {
+   "id": "m0057",
+   "title": "Three Billboards Outside Ebbing",
+   "date": "2018-01-20",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "G12"
+  },
+  {
+   "id": "m0058",
+   "title": "The Post",
+   "date": "2018-01-21",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0059",
+   "title": "The Commuter",
+   "date": "2018-01-25",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "J19"
+  },
+  {
+   "id": "m0060",
+   "title": "Downsizing",
+   "date": "2018-01-28",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "F7"
+  },
+  {
+   "id": "m0061",
+   "title": "Den of Thieves",
+   "date": "2018-02-03",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "D16"
+  },
+  {
+   "id": "m0062",
+   "title": "Black Panther",
+   "date": "2018-02-13",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "G11"
+  },
+  {
+   "id": "m0063",
+   "title": "I, Tonya",
+   "date": "2018-02-25",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0064",
+   "title": "Red Sparrow",
+   "date": "2018-03-03",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J16"
+  },
+  {
+   "id": "m0065",
+   "title": "Game Night",
+   "date": "2018-03-05",
+   "format": "Standard",
+   "screen": "Screen 1",
+   "seat": "H11"
+  },
+  {
+   "id": "m0066",
+   "title": "Tomb Raider",
+   "date": "2018-03-17",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H16"
+  },
+  {
+   "id": "m0067",
+   "title": "Ready Player One",
+   "date": "2018-03-30",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K20"
+  },
+  {
+   "id": "m0068",
+   "title": "Blockers",
+   "date": "2018-04-05",
+   "format": "Standard",
+   "screen": "",
+   "seat": ""
+  },
+  {
+   "id": "m0069",
+   "title": "Rampage",
+   "date": "2018-04-12",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0070",
+   "title": "Avengers Infinity War",
+   "date": "2018-04-27",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K11"
+  },
+  {
+   "id": "m0071",
+   "title": "Deadpool 2",
+   "date": "2018-05-16",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J21"
+  },
+  {
+   "id": "m0072",
+   "title": "Solo: A Star Wars Story",
+   "date": "2018-05-26",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H19"
+  },
+  {
+   "id": "m0073",
+   "title": "Deadpool 2",
+   "date": "2018-05-27",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "D15"
+  },
+  {
+   "id": "m0074",
+   "title": "Jurassic World: Fallen Kingdom",
+   "date": "2018-06-08",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "G10"
+  },
+  {
+   "id": "m0075",
+   "title": "Oceans's Eight",
+   "date": "2018-06-23",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0076",
+   "title": "Tag",
+   "date": "2018-06-29",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "G11"
+  },
+  {
+   "id": "m0077",
+   "title": "The Incredibles 2",
+   "date": "2018-07-13",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "F11"
+  },
+  {
+   "id": "m0078",
+   "title": "Skyscraper",
+   "date": "2018-07-14",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0079",
+   "title": "Hotel Artemis",
+   "date": "2018-07-20",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "B7"
+  },
+  {
+   "id": "m0080",
+   "title": "Mission Impossible: Fallout",
+   "date": "2018-07-25",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": ""
+  },
+  {
+   "id": "m0081",
+   "title": "Ant Man and the Wasp",
+   "date": "2018-08-02",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "G14"
+  },
+  {
+   "id": "m0082",
+   "title": "The Equalizer 2",
+   "date": "2018-08-18",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "G11"
+  },
+  {
+   "id": "m0083",
+   "title": "The Festival",
+   "date": "2018-08-19",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G11"
+  },
+  {
+   "id": "m0084",
+   "title": "The Spy who dumped me",
+   "date": "2018-08-22",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "F11"
+  },
+  {
+   "id": "m0085",
+   "title": "BlacKkKlansman",
+   "date": "2018-08-27",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C10"
+  },
+  {
+   "id": "m0086",
+   "title": "The Happy Time Murders",
+   "date": "2018-08-31",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "K14"
+  },
+  {
+   "id": "m0087",
+   "title": "American Animals",
+   "date": "2018-09-17",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "F10"
+  },
+  {
+   "id": "m0088",
+   "title": "King of Thieves",
+   "date": "2018-09-19",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G13"
+  },
+  {
+   "id": "m0089",
+   "title": "Mile 22",
+   "date": "2018-09-20",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H23"
+  },
+  {
+   "id": "m0090",
+   "title": "A Start is Born",
+   "date": "2018-09-27",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "D6"
+  },
+  {
+   "id": "m0091",
+   "title": "A Simple Favour",
+   "date": "2018-09-29",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "D16"
+  },
+  {
+   "id": "m0092",
+   "title": "Venom",
+   "date": "2018-10-03",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H10"
+  },
+  {
+   "id": "m0093",
+   "title": "Johnny English Strikes Again",
+   "date": "2018-10-07",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "F10"
+  },
+  {
+   "id": "m0094",
+   "title": "First Man",
+   "date": "2018-10-13",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J12"
+  },
+  {
+   "id": "m0095",
+   "title": "Bad times at the El Royale",
+   "date": "2018-10-16",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "F10"
+  },
+  {
+   "id": "m0096",
+   "title": "bohemian rhapsody",
+   "date": "2018-10-27",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H18"
+  },
+  {
+   "id": "m0097",
+   "title": "Widows",
+   "date": "2018-11-10",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G11"
+  },
+  {
+   "id": "m0098",
+   "title": "Fantasic Beasts: Crimes of Grindelwald",
+   "date": "2018-11-19",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0099",
+   "title": "Robin Hood",
+   "date": "2018-11-22",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0100",
+   "title": "Mortal Engines",
+   "date": "2018-12-09",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "D16"
+  },
+  {
+   "id": "m0101",
+   "title": "Aquaman",
+   "date": "2018-12-13",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H19"
+  },
+  {
+   "id": "m0102",
+   "title": "BumbleBee",
+   "date": "2018-12-15",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "G12"
+  },
+  {
+   "id": "m0103",
+   "title": "Spider-Man: INTO THE SPIDER-VERSE",
+   "date": "2018-12-20",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "D6"
+  },
+  {
+   "id": "m0104",
+   "title": "Holmes & Watson",
+   "date": "2018-12-26",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C8"
+  },
+  {
+   "id": "m0105",
+   "title": "Stan & Ollie",
+   "date": "2019-01-14",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G18"
+  },
+  {
+   "id": "m0106",
+   "title": "The Mule",
+   "date": "2019-01-25",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "F9"
+  },
+  {
+   "id": "m0107",
+   "title": "Vice",
+   "date": "2019-01-26",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G14"
+  },
+  {
+   "id": "m0108",
+   "title": "Glass",
+   "date": "2019-02-02",
+   "format": "Standard",
+   "screen": "",
+   "seat": ""
+  },
+  {
+   "id": "m0109",
+   "title": "Can you ever forgive me?",
+   "date": "2019-02-03",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "F10"
+  },
+  {
+   "id": "m0110",
+   "title": "Alita: Battle Angel",
+   "date": "2019-02-06",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H20"
+  },
+  {
+   "id": "m0111",
+   "title": "Green Book",
+   "date": "2019-02-11",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0112",
+   "title": "Instant Family",
+   "date": "2019-02-16",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G11"
+  },
+  {
+   "id": "m0113",
+   "title": "On The Basis Of Sex",
+   "date": "2019-02-20",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "E10"
+  },
+  {
+   "id": "m0114",
+   "title": "Cold Pursuit",
+   "date": "2019-02-22",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0115",
+   "title": "Fighting With My Family",
+   "date": "2019-03-02",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0116",
+   "title": "Captain Marvel",
+   "date": "2019-03-08",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H20"
+  },
+  {
+   "id": "m0117",
+   "title": "Captain Marvel",
+   "date": "2019-03-11",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0118",
+   "title": "What Men Want",
+   "date": "2019-03-19",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G10"
+  },
+  {
+   "id": "m0119",
+   "title": "The LEGO Movie 2",
+   "date": "2019-03-26",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "C6"
+  },
+  {
+   "id": "m0120",
+   "title": "Shazam!",
+   "date": "2019-03-30",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "J11"
+  },
+  {
+   "id": "m0121",
+   "title": "Eaten By Lions",
+   "date": "2019-04-03",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "C7"
+  },
+  {
+   "id": "m0122",
+   "title": "The Sisters Brothers",
+   "date": "2019-04-07",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "C7"
+  },
+  {
+   "id": "m0123",
+   "title": "Avengers: ENDGAME",
+   "date": "2019-04-10",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "G15"
+  },
+  {
+   "id": "m0124",
+   "title": "Long Shot",
+   "date": "2019-04-27",
+   "format": "Unlimited Screening",
+   "screen": "Screen 11",
+   "seat": "E10"
+  },
+  {
+   "id": "m0125",
+   "title": "Avengers: ENDGAME",
+   "date": "2019-05-01",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H19"
+  },
+  {
+   "id": "m0126",
+   "title": "Pokemon Detective Pikachu",
+   "date": "2019-05-11",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0127",
+   "title": "The Hustle",
+   "date": "2019-05-12",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "C11"
+  },
+  {
+   "id": "m0128",
+   "title": "Rocketman",
+   "date": "2019-05-16",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H22"
+  },
+  {
+   "id": "m0129",
+   "title": "John Wick: CHAPTER 3 - PARABELLUM",
+   "date": "2019-05-16",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0130",
+   "title": "Godzilla: King Of The Monsters",
+   "date": "2019-05-28",
+   "format": "SuperScreen",
+   "screen": "Screen 1",
+   "seat": "H16"
+  },
+  {
+   "id": "m0131",
+   "title": "Aladdin",
+   "date": "2019-06-02",
+   "format": "Standard",
+   "screen": "",
+   "seat": ""
+  },
+  {
+   "id": "m0132",
+   "title": "Late Night",
+   "date": "2019-06-11",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C8"
+  },
+  {
+   "id": "m0133",
+   "title": "X-Men: DARK PHOENIX",
+   "date": "2019-06-13",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "G16"
+  },
+  {
+   "id": "m0134",
+   "title": "Men In Black International",
+   "date": "2019-06-14",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H18"
+  },
+  {
+   "id": "m0135",
+   "title": "Spider-Man: FAR FROM HOME",
+   "date": "2019-06-25",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "J20"
+  },
+  {
+   "id": "m0136",
+   "title": "Yesterday",
+   "date": "2019-06-28",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "J21"
+  },
+  {
+   "id": "m0137",
+   "title": "Anna",
+   "date": "2019-07-04",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F19"
+  },
+  {
+   "id": "m0138",
+   "title": "Stuber",
+   "date": "2019-07-17",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "D6"
+  },
+  {
+   "id": "m0139",
+   "title": "Once Upon A Time In... Hollywood",
+   "date": "2019-08-16",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H7"
+  },
+  {
+   "id": "m0140",
+   "title": "Good Boys",
+   "date": "2019-08-24",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "C7"
+  },
+  {
+   "id": "m0141",
+   "title": "Angel Has Fallen",
+   "date": "2019-08-27",
+   "format": "ScreenX",
+   "screen": "ScreenX",
+   "seat": "G11"
+  },
+  {
+   "id": "m0142",
+   "title": "Fast & Furious: Hobbs & Shaw!",
+   "date": "2019-09-07",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "F15"
+  },
+  {
+   "id": "m0143",
+   "title": "Hustlers!",
+   "date": "2019-09-14",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "F10"
+  },
+  {
+   "id": "m0144",
+   "title": "Ad Astra!",
+   "date": "2019-09-18",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0145",
+   "title": "Joker",
+   "date": "2019-09-29",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J16"
+  },
+  {
+   "id": "m0146",
+   "title": "Rambo: Last Blood",
+   "date": "2019-09-30",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "F9"
+  },
+  {
+   "id": "m0147",
+   "title": "Gemini Man",
+   "date": "2019-10-10",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F19"
+  },
+  {
+   "id": "m0148",
+   "title": "Zombieland: Double Tap",
+   "date": "2019-10-14",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F16"
+  },
+  {
+   "id": "m0149",
+   "title": "Terminator: DARK FATE!",
+   "date": "2019-10-22",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0150",
+   "title": "Le Mans '66!",
+   "date": "2019-11-23",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0151",
+   "title": "Knives Out",
+   "date": "2019-11-25",
+   "format": "Unlimited Screening",
+   "screen": "Screen 4",
+   "seat": "H9"
+  },
+  {
+   "id": "m0152",
+   "title": "Charlie's Angels (2019)",
+   "date": "2019-11-26",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "L21"
+  },
+  {
+   "id": "m0153",
+   "title": "Jumanji: The Next Level!",
+   "date": "2019-12-08",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0154",
+   "title": "Star Wars: The Rise Of Jedi",
+   "date": "2019-12-19",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K18"
+  },
+  {
+   "id": "m0155",
+   "title": "Star Wars: The Rise Of Jedi",
+   "date": "2019-12-29",
+   "format": "4DX",
+   "screen": "4DX",
+   "seat": "F9"
+  },
+  {
+   "id": "m0156",
+   "title": "The Gentlemen!",
+   "date": "2020-01-03",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0157",
+   "title": "1917!",
+   "date": "2020-01-11",
+   "format": "SuperScreen",
+   "screen": "SuperScreen",
+   "seat": "J19"
+  },
+  {
+   "id": "m0158",
+   "title": "JoJo Rabbit!",
+   "date": "2020-01-12",
+   "format": "Standard",
+   "screen": "Screen 7",
+   "seat": "E10"
+  },
+  {
+   "id": "m0159",
+   "title": "Bad Boys for Life!",
+   "date": "2020-01-16",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "E14"
+  },
+  {
+   "id": "m0160",
+   "title": "Greed",
+   "date": "2020-01-17",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K22"
+  },
+  {
+   "id": "m0161",
+   "title": "Bombshell!",
+   "date": "2020-01-18",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "D8"
+  },
+  {
+   "id": "m0162",
+   "title": "The Rhythm Section!",
+   "date": "2020-01-29",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G17"
+  },
+  {
+   "id": "m0163",
+   "title": "Dolittle",
+   "date": "2020-02-01",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F16"
+  },
+  {
+   "id": "m0164",
+   "title": "Birds Of Prey!",
+   "date": "2020-02-08",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H16"
+  },
+  {
+   "id": "m0165",
+   "title": "Sonic the Hedgehog",
+   "date": "2020-02-16",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "G11"
+  },
+  {
+   "id": "m0166",
+   "title": "Dark Waters",
+   "date": "2020-02-17",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H21"
+  },
+  {
+   "id": "m0167",
+   "title": "Bloodshot!",
+   "date": "2020-03-14",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "E11"
+  },
+  {
+   "id": "m0168",
+   "title": "Tenant",
+   "date": "2020-08-29",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H18"
+  },
+  {
+   "id": "m0169",
+   "title": "Bill & Ted face the music",
+   "date": "2020-09-17",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "L21"
+  },
+  {
+   "id": "m0170",
+   "title": "Godzilla Vs Kong",
+   "date": "2021-05-19",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F10"
+  },
+  {
+   "id": "m0171",
+   "title": "Nomadland",
+   "date": "2021-05-22",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F9"
+  },
+  {
+   "id": "m0172",
+   "title": "Mortal Kombat",
+   "date": "2021-05-23",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J12"
+  },
+  {
+   "id": "m0173",
+   "title": "Nobody",
+   "date": "2021-06-07",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "G20"
+  },
+  {
+   "id": "m0174",
+   "title": "In the heights",
+   "date": "2021-06-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J15"
+  },
+  {
+   "id": "m0175",
+   "title": "The hitmans wife's bodyguard",
+   "date": "2021-06-12",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0176",
+   "title": "Monster Hunter",
+   "date": "2021-06-19",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "E16"
+  },
+  {
+   "id": "m0177",
+   "title": "Fast and Furious 9",
+   "date": "2021-06-26",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J13"
+  },
+  {
+   "id": "m0178",
+   "title": "Black Widow",
+   "date": "2021-07-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0179",
+   "title": "Black Widow",
+   "date": "2021-07-24",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F16"
+  },
+  {
+   "id": "m0180",
+   "title": "The Suicide Squad",
+   "date": "2021-07-30",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H16"
+  },
+  {
+   "id": "m0181",
+   "title": "Jungle Cruise",
+   "date": "2021-07-31",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H16"
+  },
+  {
+   "id": "m0182",
+   "title": "Stillwater",
+   "date": "2021-08-07",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F10"
+  },
+  {
+   "id": "m0183",
+   "title": "Free guy",
+   "date": "2021-08-13",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0184",
+   "title": "Snake eyes: GI Joe origins",
+   "date": "2021-08-14",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "M21"
+  },
+  {
+   "id": "m0185",
+   "title": "The courier",
+   "date": "2021-08-15",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C8"
+  },
+  {
+   "id": "m0186",
+   "title": "Remenisence",
+   "date": "2021-08-20",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C8"
+  },
+  {
+   "id": "m0187",
+   "title": "People Just Do Nothing: Big In Japan",
+   "date": "2021-08-27",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "G11"
+  },
+  {
+   "id": "m0188",
+   "title": "Shang-Chi legend of the ten rings",
+   "date": "2021-09-03",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0189",
+   "title": "Copshop",
+   "date": "2021-09-10",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0190",
+   "title": "The many saints of newark",
+   "date": "2021-09-24",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0191",
+   "title": "Shang-Chi legend of the ten rings",
+   "date": "2021-09-29",
+   "format": "4DX",
+   "screen": "4DX",
+   "seat": "F12"
+  },
+  {
+   "id": "m0192",
+   "title": "No time to die",
+   "date": "2021-09-30",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0193",
+   "title": "Venom let there be carnage",
+   "date": "2021-10-15",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H12"
+  },
+  {
+   "id": "m0194",
+   "title": "The last dual",
+   "date": "2021-10-16",
+   "format": "Standard",
+   "screen": "",
+   "seat": ""
+  },
+  {
+   "id": "m0195",
+   "title": "Dune",
+   "date": "2021-10-18",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K20"
+  },
+  {
+   "id": "m0196",
+   "title": "last night in soho",
+   "date": "2021-11-03",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "F9"
+  },
+  {
+   "id": "m0197",
+   "title": "Eternals",
+   "date": "2021-11-08",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0198",
+   "title": "The card counter",
+   "date": "2021-11-09",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D5"
+  },
+  {
+   "id": "m0199",
+   "title": "Cry macho",
+   "date": "2021-11-12",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0200",
+   "title": "Ghost busters afterlife",
+   "date": "2021-11-19",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0201",
+   "title": "King Richard",
+   "date": "2021-11-20",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0202",
+   "title": "House of Gucci",
+   "date": "2021-11-26",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0203",
+   "title": "Spiderman: No way Home",
+   "date": "2021-12-15",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H9"
+  },
+  {
+   "id": "m0204",
+   "title": "The Matrix: Resurrections",
+   "date": "2021-12-22",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K15"
+  },
+  {
+   "id": "m0205",
+   "title": "Spiderman: No way Home",
+   "date": "2021-12-26",
+   "format": "ScreenX",
+   "screen": "ScreenX",
+   "seat": "F10"
+  },
+  {
+   "id": "m0206",
+   "title": "The King's Man",
+   "date": "2021-12-27",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0207",
+   "title": "The 355",
+   "date": "2022-01-07",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G16"
+  },
+  {
+   "id": "m0208",
+   "title": "Nightmare Alley",
+   "date": "2022-01-22",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0209",
+   "title": "Moonfall",
+   "date": "2022-02-02",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K13"
+  },
+  {
+   "id": "m0210",
+   "title": "Uncharted",
+   "date": "2022-02-11",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0211",
+   "title": "Death on the nile",
+   "date": "2022-02-13",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H12"
+  },
+  {
+   "id": "m0212",
+   "title": "The Duke",
+   "date": "2022-02-16",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J19"
+  },
+  {
+   "id": "m0213",
+   "title": "Dog",
+   "date": "2022-02-25",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0214",
+   "title": "The batman",
+   "date": "2022-03-04",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0215",
+   "title": "The Phantom of the open",
+   "date": "2022-03-18",
+   "format": "Unlimited Screening",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0216",
+   "title": "Ambulance",
+   "date": "2022-03-25",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0217",
+   "title": "The lost city",
+   "date": "2022-03-29",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0218",
+   "title": "Sonic the Hedgehog 2",
+   "date": "2022-04-01",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F16"
+  },
+  {
+   "id": "m0219",
+   "title": "Operation mincemeat",
+   "date": "2022-04-05",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "G19"
+  },
+  {
+   "id": "m0220",
+   "title": "Fantastic beasts the secrets of dumbledore",
+   "date": "2022-04-08",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0221",
+   "title": "The outfit",
+   "date": "2022-04-14",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "D9"
+  },
+  {
+   "id": "m0222",
+   "title": "The Unbearable Weight Of Massive Talent",
+   "date": "2022-04-18",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H19"
+  },
+  {
+   "id": "m0223",
+   "title": "The northman",
+   "date": "2022-04-26",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0224",
+   "title": "Doctor strange 2",
+   "date": "2022-05-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J11"
+  },
+  {
+   "id": "m0225",
+   "title": "Everything everywhere all at once",
+   "date": "2022-05-13",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F19"
+  },
+  {
+   "id": "m0226",
+   "title": "Father Stu",
+   "date": "2022-05-16",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "E7"
+  },
+  {
+   "id": "m0227",
+   "title": "Top gun maverick",
+   "date": "2022-05-28",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0228",
+   "title": "Top gun maverick",
+   "date": "2022-05-31",
+   "format": "4DX",
+   "screen": "4DX",
+   "seat": "E9"
+  },
+  {
+   "id": "m0229",
+   "title": "Jurassic World Dominion",
+   "date": "2022-06-10",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "J11"
+  },
+  {
+   "id": "m0230",
+   "title": "Lightyear",
+   "date": "2022-06-17",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "L17"
+  },
+  {
+   "id": "m0231",
+   "title": "Elvis",
+   "date": "2022-06-24",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K10"
+  },
+  {
+   "id": "m0232",
+   "title": "Thor love and thunder",
+   "date": "2022-07-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0233",
+   "title": "Thor love and thunder",
+   "date": "2022-07-09",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "G12"
+  },
+  {
+   "id": "m0234",
+   "title": "Bullet train",
+   "date": "2022-08-03",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J14"
+  },
+  {
+   "id": "m0235",
+   "title": "Star trek the motion picture",
+   "date": "2022-08-20",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F10"
+  },
+  {
+   "id": "m0236",
+   "title": "Three Thousand Years of Longing",
+   "date": "2022-09-02",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F18"
+  },
+  {
+   "id": "m0237",
+   "title": "Star trek 2 the wrath of khan",
+   "date": "2022-09-08",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0238",
+   "title": "See how they run",
+   "date": "2022-09-12",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F18"
+  },
+  {
+   "id": "m0239",
+   "title": "Ticket to paradise",
+   "date": "2022-09-22",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H20"
+  },
+  {
+   "id": "m0240",
+   "title": "The lost king",
+   "date": "2022-09-27",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H14"
+  },
+  {
+   "id": "m0241",
+   "title": "Amsterdam",
+   "date": "2022-10-07",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0242",
+   "title": "Black Adam",
+   "date": "2022-10-22",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0243",
+   "title": "The Banshees Of Inisherin",
+   "date": "2022-10-26",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H10"
+  },
+  {
+   "id": "m0244",
+   "title": "Living",
+   "date": "2022-11-04",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G10"
+  },
+  {
+   "id": "m0245",
+   "title": "Black panther wakanda forever",
+   "date": "2022-11-11",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0246",
+   "title": "Confess, fletch",
+   "date": "2022-11-18",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H10"
+  },
+  {
+   "id": "m0247",
+   "title": "Glass Onion: knives out mystery",
+   "date": "2022-11-24",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H10"
+  },
+  {
+   "id": "m0248",
+   "title": "She said",
+   "date": "2022-11-25",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C7"
+  },
+  {
+   "id": "m0249",
+   "title": "Matilda the musical",
+   "date": "2022-11-26",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0250",
+   "title": "Violent night",
+   "date": "2022-12-02",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0251",
+   "title": "Avatar way of water",
+   "date": "2022-12-17",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K15"
+  },
+  {
+   "id": "m0252",
+   "title": "A man called Otto",
+   "date": "2023-01-07",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H13"
+  },
+  {
+   "id": "m0253",
+   "title": "Whitney Houston: I want to dance with somebody",
+   "date": "2023-01-14",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J14"
+  },
+  {
+   "id": "m0254",
+   "title": "Plane",
+   "date": "2023-01-17",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K20"
+  },
+  {
+   "id": "m0255",
+   "title": "Tar",
+   "date": "2023-01-19",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D9"
+  },
+  {
+   "id": "m0256",
+   "title": "Babylon",
+   "date": "2023-01-20",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0257",
+   "title": "The whale",
+   "date": "2023-01-26",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "K13"
+  },
+  {
+   "id": "m0258",
+   "title": "The fablemans",
+   "date": "2023-01-27",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0259",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "date": "2023-02-17",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K11"
+  },
+  {
+   "id": "m0260",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "date": "2023-02-21",
+   "format": "4DX",
+   "screen": "4DX",
+   "seat": "F12"
+  },
+  {
+   "id": "m0261",
+   "title": "What's love got to do with it",
+   "date": "2023-02-27",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "K10"
+  },
+  {
+   "id": "m0262",
+   "title": "Champions",
+   "date": "2023-03-10",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0263",
+   "title": "Dungeons & Dragons: Honor Among Thieves",
+   "date": "2023-03-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "G19"
+  },
+  {
+   "id": "m0264",
+   "title": "Rye lane",
+   "date": "2023-03-15",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0265",
+   "title": "Shazam fury of the gods",
+   "date": "2023-03-17",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0266",
+   "title": "Allelujah",
+   "date": "2023-03-22",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F10"
+  },
+  {
+   "id": "m0267",
+   "title": "John Wick chapter 4",
+   "date": "2023-03-23",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0268",
+   "title": "The super mario bros movie",
+   "date": "2023-04-05",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H12"
+  },
+  {
+   "id": "m0269",
+   "title": "Air",
+   "date": "2023-04-06",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G10"
+  },
+  {
+   "id": "m0270",
+   "title": "Renfield",
+   "date": "2023-04-14",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0271",
+   "title": "Assassin club",
+   "date": "2023-04-20",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "D8"
+  },
+  {
+   "id": "m0272",
+   "title": "How to blow up a pipe line",
+   "date": "2023-04-21",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D8"
+  },
+  {
+   "id": "m0273",
+   "title": "Big George foreman",
+   "date": "2023-04-27",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0274",
+   "title": "Guardians of the galaxy 3",
+   "date": "2023-05-03",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H11"
+  },
+  {
+   "id": "m0275",
+   "title": "Hypnotic",
+   "date": "2023-05-15",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "G17"
+  },
+  {
+   "id": "m0276",
+   "title": "Fast x",
+   "date": "2023-05-19",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0277",
+   "title": "Guardians of the galaxy 3",
+   "date": "2023-05-21",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0278",
+   "title": "The machine",
+   "date": "2023-05-25",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "G14"
+  },
+  {
+   "id": "m0279",
+   "title": "Spiderman across the spiderverse",
+   "date": "2023-06-01",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K24"
+  },
+  {
+   "id": "m0280",
+   "title": "War pony",
+   "date": "2023-06-06",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J17"
+  },
+  {
+   "id": "m0281",
+   "title": "Transformers rise of the beasts",
+   "date": "2023-06-08",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0282",
+   "title": "The flash",
+   "date": "2023-06-14",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "G15"
+  },
+  {
+   "id": "m0283",
+   "title": "No hard feelings",
+   "date": "2023-06-19",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H20"
+  },
+  {
+   "id": "m0284",
+   "title": "Asteroid city",
+   "date": "2023-06-23",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0285",
+   "title": "Indiana Jones and the dial of destiny",
+   "date": "2023-06-28",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K13"
+  },
+  {
+   "id": "m0286",
+   "title": "Mission impossible dead reckoning part 1",
+   "date": "2023-07-10",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H14"
+  },
+  {
+   "id": "m0287",
+   "title": "Oppenheimer",
+   "date": "2023-07-21",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H11"
+  },
+  {
+   "id": "m0288",
+   "title": "Barbie",
+   "date": "2023-07-24",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G11"
+  },
+  {
+   "id": "m0289",
+   "title": "Teenage mutant ninja turtles",
+   "date": "2023-07-31",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0290",
+   "title": "Joy ride",
+   "date": "2023-08-04",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0291",
+   "title": "Gran turismo",
+   "date": "2023-08-07",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H14"
+  },
+  {
+   "id": "m0292",
+   "title": "Mission impossible dead reckoning part 1",
+   "date": "2023-08-11",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "E8"
+  },
+  {
+   "id": "m0293",
+   "title": "Blue beetle",
+   "date": "2023-08-19",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0294",
+   "title": "Strays",
+   "date": "2023-08-21",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0295",
+   "title": "Scrapper",
+   "date": "2023-08-27",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "C7"
+  },
+  {
+   "id": "m0296",
+   "title": "Training day 4k restoration",
+   "date": "2023-08-29",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G9"
+  },
+  {
+   "id": "m0297",
+   "title": "The equaliser 3",
+   "date": "2023-08-30",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0298",
+   "title": "A haunting in venice",
+   "date": "2023-09-15",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0299",
+   "title": "Dumb money",
+   "date": "2023-09-18",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0300",
+   "title": "Lotr fellowship of the ring",
+   "date": "2023-09-22",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0301",
+   "title": "Lotr the two towers",
+   "date": "2023-09-23",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0302",
+   "title": "Lotr return of the king",
+   "date": "2023-09-24",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H13"
+  },
+  {
+   "id": "m0303",
+   "title": "The creator",
+   "date": "2023-09-28",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0304",
+   "title": "Blackberry",
+   "date": "2023-10-02",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H20"
+  },
+  {
+   "id": "m0305",
+   "title": "Sumotherhood",
+   "date": "2023-10-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0306",
+   "title": "Killers of the flower moon",
+   "date": "2023-10-21",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H12"
+  },
+  {
+   "id": "m0307",
+   "title": "Cat person",
+   "date": "2023-10-23",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0308",
+   "title": "Dream Scenario",
+   "date": "2023-11-04",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J16"
+  },
+  {
+   "id": "m0309",
+   "title": "Saltburn",
+   "date": "2023-11-08",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J17"
+  },
+  {
+   "id": "m0310",
+   "title": "The marvels",
+   "date": "2023-11-10",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0311",
+   "title": "The marvels",
+   "date": "2023-11-20",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G11"
+  },
+  {
+   "id": "m0312",
+   "title": "Napoleon",
+   "date": "2023-11-25",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0313",
+   "title": "The hunger games:ballad of songbirds and snakes",
+   "date": "2023-12-04",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0314",
+   "title": "Wonka",
+   "date": "2023-12-08",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G7"
+  },
+  {
+   "id": "m0315",
+   "title": "Ferrari",
+   "date": "2023-12-19",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J15"
+  },
+  {
+   "id": "m0316",
+   "title": "Aquaman And The Lost Kingdom",
+   "date": "2023-12-22",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0317",
+   "title": "Next goal wins",
+   "date": "2023-12-26",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "F9"
+  },
+  {
+   "id": "m0318",
+   "title": "Anyone but you",
+   "date": "2023-12-27",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G10"
+  },
+  {
+   "id": "m0319",
+   "title": "One life",
+   "date": "2024-01-02",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G9"
+  },
+  {
+   "id": "m0320",
+   "title": "The beekeeper",
+   "date": "2024-01-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J16"
+  },
+  {
+   "id": "m0321",
+   "title": "Poor things",
+   "date": "2024-01-12",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H10"
+  },
+  {
+   "id": "m0322",
+   "title": "The boys in the boat",
+   "date": "2024-01-13",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H10"
+  },
+  {
+   "id": "m0323",
+   "title": "Mean girls",
+   "date": "2024-01-17",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "K21"
+  },
+  {
+   "id": "m0324",
+   "title": "The holdovers",
+   "date": "2024-01-19",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0325",
+   "title": "American fiction",
+   "date": "2024-01-22",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "L22"
+  },
+  {
+   "id": "m0326",
+   "title": "The iron claw",
+   "date": "2024-01-30",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J16"
+  },
+  {
+   "id": "m0327",
+   "title": "Argylle",
+   "date": "2024-02-01",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H13"
+  },
+  {
+   "id": "m0328",
+   "title": "Madam web",
+   "date": "2024-02-14",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0329",
+   "title": "Bob marley: one love",
+   "date": "2024-02-16",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0330",
+   "title": "Wicked little letters",
+   "date": "2024-02-23",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "J17"
+  },
+  {
+   "id": "m0331",
+   "title": "Dune (2021) rerelease",
+   "date": "2024-02-29",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0332",
+   "title": "Dune 2",
+   "date": "2024-03-01",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K22"
+  },
+  {
+   "id": "m0333",
+   "title": "The Persian version",
+   "date": "2024-03-04",
+   "format": "Unlimited Screening",
+   "screen": "Screen 4",
+   "seat": "G12"
+  },
+  {
+   "id": "m0334",
+   "title": "Fight club 25th anniversary",
+   "date": "2024-03-15",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0335",
+   "title": "Drive away dolls",
+   "date": "2024-03-16",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0336",
+   "title": "Ghost busters frozen empire",
+   "date": "2024-03-22",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0337",
+   "title": "A mother's instinct",
+   "date": "2024-03-25",
+   "format": "Unlimited Screening",
+   "screen": "Screen 5",
+   "seat": "H14"
+  },
+  {
+   "id": "m0338",
+   "title": "Godzilla x Kong new empire",
+   "date": "2024-03-29",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0339",
+   "title": "Seize them!",
+   "date": "2024-04-06",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "F16"
+  },
+  {
+   "id": "m0340",
+   "title": "Ordinary angels",
+   "date": "2024-04-08",
+   "format": "Unlimited Screening",
+   "screen": "Screen 5",
+   "seat": "J8"
+  },
+  {
+   "id": "m0341",
+   "title": "Civil war",
+   "date": "2024-04-09",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0342",
+   "title": "Back to black",
+   "date": "2024-04-12",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J11"
+  },
+  {
+   "id": "m0343",
+   "title": "Monkey man",
+   "date": "2024-04-15",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G9"
+  },
+  {
+   "id": "m0344",
+   "title": "Challengers",
+   "date": "2024-04-21",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H18"
+  },
+  {
+   "id": "m0345",
+   "title": "The book of clarence",
+   "date": "2024-04-25",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D7"
+  },
+  {
+   "id": "m0346",
+   "title": "Boy kills world",
+   "date": "2024-04-26",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H10"
+  },
+  {
+   "id": "m0347",
+   "title": "The American Society of Magical Negroes",
+   "date": "2024-04-27",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0348",
+   "title": "Fall guy",
+   "date": "2024-05-02",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0349",
+   "title": "Kingdom of the planet of the apes",
+   "date": "2024-05-10",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H12"
+  },
+  {
+   "id": "m0350",
+   "title": "Transformers 40th anniversary",
+   "date": "2024-05-15",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G11"
+  },
+  {
+   "id": "m0351",
+   "title": "Hit man",
+   "date": "2024-05-24",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G16"
+  },
+  {
+   "id": "m0352",
+   "title": "Trainspotting",
+   "date": "2024-05-28",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H16"
+  },
+  {
+   "id": "m0353",
+   "title": "Furiosa a mad max saga",
+   "date": "2024-05-29",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0354",
+   "title": "Bad boys ride or die",
+   "date": "2024-06-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0355",
+   "title": "Star trek 3 the search for spock",
+   "date": "2024-06-14",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "H14"
+  },
+  {
+   "id": "m0356",
+   "title": "The bikeriders",
+   "date": "2024-06-21",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0357",
+   "title": "Kinds of kindness",
+   "date": "2024-06-30",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G8"
+  },
+  {
+   "id": "m0358",
+   "title": "Fly me to the moon",
+   "date": "2024-07-04",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J18"
+  },
+  {
+   "id": "m0359",
+   "title": "Twisters",
+   "date": "2024-07-17",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0360",
+   "title": "Thelma",
+   "date": "2024-07-19",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0361",
+   "title": "Deadpool and wolverine",
+   "date": "2024-07-25",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0362",
+   "title": "Deadpool and wolverine",
+   "date": "2024-07-30",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H17"
+  },
+  {
+   "id": "m0363",
+   "title": "Borderlands",
+   "date": "2024-08-08",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0364",
+   "title": "The crow (2024)",
+   "date": "2024-08-23",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G14"
+  },
+  {
+   "id": "m0365",
+   "title": "The terminator 40th anniversary",
+   "date": "2024-08-30",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J14"
+  },
+  {
+   "id": "m0366",
+   "title": "The critic",
+   "date": "2024-09-05",
+   "format": "Unlimited Screening",
+   "screen": "Screen 5",
+   "seat": "J9"
+  },
+  {
+   "id": "m0367",
+   "title": "Beetlejuice bettlejuice",
+   "date": "2024-09-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0368",
+   "title": "Lee",
+   "date": "2024-09-18",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "H11"
+  },
+  {
+   "id": "m0369",
+   "title": "Megalopolis",
+   "date": "2024-09-27",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0370",
+   "title": "The outrun",
+   "date": "2024-09-30",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0371",
+   "title": "Joker foilie a deux",
+   "date": "2024-10-04",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H12"
+  },
+  {
+   "id": "m0372",
+   "title": "Transformers one",
+   "date": "2024-10-07",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0373",
+   "title": "The apprentice",
+   "date": "2024-10-17",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H13"
+  },
+  {
+   "id": "m0374",
+   "title": "Venom: the last dance",
+   "date": "2024-10-25",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0375",
+   "title": "Juror #2",
+   "date": "2024-11-01",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "E8"
+  },
+  {
+   "id": "m0376",
+   "title": "Red One",
+   "date": "2024-11-07",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0377",
+   "title": "Piece by piece",
+   "date": "2024-11-08",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G10"
+  },
+  {
+   "id": "m0378",
+   "title": "Conclave",
+   "date": "2024-11-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "L5"
+  },
+  {
+   "id": "m0379",
+   "title": "Blitz",
+   "date": "2024-11-12",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "D5"
+  },
+  {
+   "id": "m0380",
+   "title": "Gladiator 2",
+   "date": "2024-11-15",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H17"
+  },
+  {
+   "id": "m0381",
+   "title": "We live in time",
+   "date": "2024-12-02",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H12"
+  },
+  {
+   "id": "m0382",
+   "title": "Nightbitch",
+   "date": "2024-12-06",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0383",
+   "title": "Rumours",
+   "date": "2024-12-11",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "E8"
+  },
+  {
+   "id": "m0384",
+   "title": "Wicked",
+   "date": "2024-12-12",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J9"
+  },
+  {
+   "id": "m0385",
+   "title": "Kraven the hunter",
+   "date": "2024-12-14",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G11"
+  },
+  {
+   "id": "m0386",
+   "title": "Sonic the hedgehog 3",
+   "date": "2024-12-21",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "F10"
+  },
+  {
+   "id": "m0387",
+   "title": "Better man",
+   "date": "2024-12-27",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F12"
+  },
+  {
+   "id": "m0388",
+   "title": "A real pain",
+   "date": "2025-01-08",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G11"
+  },
+  {
+   "id": "m0389",
+   "title": "A complete unknown",
+   "date": "2025-01-17",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0390",
+   "title": "Saipan",
+   "date": "2025-01-28",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "E8"
+  },
+  {
+   "id": "m0391",
+   "title": "Flight risk",
+   "date": "2025-01-29",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0392",
+   "title": "Shelter",
+   "date": "2025-01-30",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "G10"
+  },
+  {
+   "id": "m0393",
+   "title": "Crouching tiger, hidden dragon (25th anniversary)",
+   "date": "2025-01-31",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J14"
+  },
+  {
+   "id": "m0394",
+   "title": "Saturday night (2025)",
+   "date": "2025-02-01",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "H11"
+  },
+  {
+   "id": "m0395",
+   "title": "September 5th",
+   "date": "2025-02-03",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H13"
+  },
+  {
+   "id": "m0396",
+   "title": "Love hurts",
+   "date": "2025-02-08",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G16"
+  },
+  {
+   "id": "m0397",
+   "title": "The last showgirl",
+   "date": "2025-02-10",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J19"
+  },
+  {
+   "id": "m0398",
+   "title": "Captain America a brave new world",
+   "date": "2025-02-14",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "H14"
+  },
+  {
+   "id": "m0399",
+   "title": "Last breath",
+   "date": "2025-03-05",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0400",
+   "title": "Mickey 17",
+   "date": "2025-03-08",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "H17"
+  },
+  {
+   "id": "m0401",
+   "title": "Marching powder",
+   "date": "2025-03-09",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "C4"
+  },
+  {
+   "id": "m0402",
+   "title": "Black bag",
+   "date": "2025-03-14",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J13"
+  },
+  {
+   "id": "m0403",
+   "title": "Novocaine",
+   "date": "2025-03-15",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K24"
+  },
+  {
+   "id": "m0404",
+   "title": "The alto knights",
+   "date": "2025-03-22",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G16"
+  },
+  {
+   "id": "m0405",
+   "title": "A working man",
+   "date": "2025-04-01",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0406",
+   "title": "The penguin lessons",
+   "date": "2025-04-07",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "K11"
+  },
+  {
+   "id": "m0407",
+   "title": "The amateur",
+   "date": "2025-04-11",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0408",
+   "title": "Drop",
+   "date": "2025-04-13",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G12"
+  },
+  {
+   "id": "m0409",
+   "title": "Warfare",
+   "date": "2025-04-16",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J11"
+  },
+  {
+   "id": "m0410",
+   "title": "The accountant 2",
+   "date": "2025-04-25",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J12"
+  },
+  {
+   "id": "m0411",
+   "title": "The Thunderbolts*",
+   "date": "2025-05-01",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0412",
+   "title": "The surfer",
+   "date": "2025-05-06",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H13"
+  },
+  {
+   "id": "m0413",
+   "title": "Mission impossible the final reckoning",
+   "date": "2025-05-15",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0414",
+   "title": "The phoencian scheme",
+   "date": "2025-05-23",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "H8"
+  },
+  {
+   "id": "m0415",
+   "title": "Karate kid legends",
+   "date": "2025-05-28",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H11"
+  },
+  {
+   "id": "m0416",
+   "title": "The ballad of Wallis island",
+   "date": "2025-05-31",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C4"
+  },
+  {
+   "id": "m0417",
+   "title": "Ballerina",
+   "date": "2025-06-06",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "J17"
+  },
+  {
+   "id": "m0418",
+   "title": "How to train your dragon",
+   "date": "2025-06-22",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0419",
+   "title": "F1 the movie",
+   "date": "2025-06-28",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0420",
+   "title": "Jurassic world rebirth",
+   "date": "2025-07-02",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0421",
+   "title": "Superman (2025)",
+   "date": "2025-07-11",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J16"
+  },
+  {
+   "id": "m0422",
+   "title": "Superman (2025)",
+   "date": "2025-07-19",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "M21"
+  },
+  {
+   "id": "m0423",
+   "title": "Materialists",
+   "date": "2025-07-23",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0424",
+   "title": "The fantastic four: first steps",
+   "date": "2025-07-24",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J13"
+  },
+  {
+   "id": "m0425",
+   "title": "The naked gun",
+   "date": "2025-08-01",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0426",
+   "title": "The life of chuck",
+   "date": "2025-08-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0427",
+   "title": "Nobody 2",
+   "date": "2025-08-21",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "D5"
+  },
+  {
+   "id": "m0428",
+   "title": "Eddington",
+   "date": "2025-08-27",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G8"
+  },
+  {
+   "id": "m0429",
+   "title": "Caught Stealing",
+   "date": "2025-08-29",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G10"
+  },
+  {
+   "id": "m0430",
+   "title": "The roses",
+   "date": "2025-08-30",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "H7"
+  },
+  {
+   "id": "m0431",
+   "title": "Honey don't",
+   "date": "2025-09-01",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0432",
+   "title": "Spinal Tap 2 the end continues",
+   "date": "2025-09-14",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G10"
+  },
+  {
+   "id": "m0433",
+   "title": "A big bold beautiful journey",
+   "date": "2025-09-19",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0434",
+   "title": "I swear",
+   "date": "2025-09-22",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J27"
+  },
+  {
+   "id": "m0435",
+   "title": "One battle after another",
+   "date": "2025-09-26",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0436",
+   "title": "Urchin",
+   "date": "2025-09-29",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "L25"
+  },
+  {
+   "id": "m0437",
+   "title": "Dead of Winter",
+   "date": "2025-09-30",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C4"
+  },
+  {
+   "id": "m0438",
+   "title": "The Smashing Machine (2025)",
+   "date": "2025-10-03",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H9"
+  },
+  {
+   "id": "m0439",
+   "title": "Tron: Ares",
+   "date": "2025-10-12",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K15"
+  },
+  {
+   "id": "m0440",
+   "title": "Roofman",
+   "date": "2025-10-17",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H10"
+  },
+  {
+   "id": "m0441",
+   "title": "Good fortune",
+   "date": "2025-10-18",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "D10"
+  },
+  {
+   "id": "m0442",
+   "title": "Springsteen: deliver me from nowhere",
+   "date": "2025-10-25",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "H9"
+  },
+  {
+   "id": "m0443",
+   "title": "Bugonia",
+   "date": "2025-10-31",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H9"
+  },
+  {
+   "id": "m0444",
+   "title": "Running Man",
+   "date": "2025-11-12",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0445",
+   "title": "Now you see me,now you dont",
+   "date": "2025-11-16",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0446",
+   "title": "Wicked for Good",
+   "date": "2025-11-24",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "K11"
+  },
+  {
+   "id": "m0447",
+   "title": "Eternity",
+   "date": "2025-12-01",
+   "format": "Unlimited Screening",
+   "screen": "Screen 5",
+   "seat": "G12"
+  },
+  {
+   "id": "m0448",
+   "title": "Christy",
+   "date": "2025-12-03",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "D5"
+  },
+  {
+   "id": "m0449",
+   "title": "Kill Bill: the whole bloody affair",
+   "date": "2025-12-05",
+   "format": "Standard",
+   "screen": "Screen 12",
+   "seat": "K15"
+  },
+  {
+   "id": "m0450",
+   "title": "Fackham Hall",
+   "date": "2025-12-13",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0451",
+   "title": "Ella Mccay",
+   "date": "2025-12-14",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G9"
+  },
+  {
+   "id": "m0452",
+   "title": "Giant",
+   "date": "2025-12-15",
+   "format": "Unlimited Screening",
+   "screen": "Screen 5",
+   "seat": "J12"
+  },
+  {
+   "id": "m0453",
+   "title": "Avatar fire and ash",
+   "date": "2025-12-19",
+   "format": "IMAX 3D",
+   "screen": "IMAX",
+   "seat": "K14"
+  },
+  {
+   "id": "m0454",
+   "title": "The Housemaid",
+   "date": "2025-12-22",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "J11"
+  },
+  {
+   "id": "m0455",
+   "title": "Marry Supreme",
+   "date": "2025-12-26",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "G10"
+  },
+  {
+   "id": "m0456",
+   "title": "Sentimental Value",
+   "date": "2025-12-31",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D4"
+  },
+  {
+   "id": "m0457",
+   "title": "Song sung blue",
+   "date": "2026-01-04",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F10"
+  },
+  {
+   "id": "m0458",
+   "title": "Rental Family",
+   "date": "2026-01-12",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "J14"
+  },
+  {
+   "id": "m0459",
+   "title": "Mercy",
+   "date": "2026-01-24",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "C4"
+  },
+  {
+   "id": "m0460",
+   "title": "H is for hawk",
+   "date": "2026-01-25",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "D10"
+  },
+  {
+   "id": "m0461",
+   "title": "Is this thing on?",
+   "date": "2026-01-26",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J26"
+  },
+  {
+   "id": "m0462",
+   "title": "Send Help",
+   "date": "2026-02-02",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K27"
+  },
+  {
+   "id": "m0463",
+   "title": "Wastemen",
+   "date": "2026-02-11",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "H11"
+  },
+  {
+   "id": "m0464",
+   "title": "Crime 101",
+   "date": "2026-02-13",
+   "format": "Standard",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0465",
+   "title": "Good luck, have fun, don't die",
+   "date": "2026-02-20",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "G10"
+  },
+  {
+   "id": "m0466",
+   "title": "How to make a killing",
+   "date": "2026-03-02",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "J17"
+  },
+  {
+   "id": "m0467",
+   "title": "Mothers pride",
+   "date": "2026-03-08",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "H12"
+  },
+  {
+   "id": "m0468",
+   "title": "Project hail mary",
+   "date": "2026-03-14",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K17"
+  },
+  {
+   "id": "m0469",
+   "title": "The good boy",
+   "date": "2026-03-16",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K24"
+  },
+  {
+   "id": "m0470",
+   "title": "Splitsville",
+   "date": "2026-03-29",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "D6"
+  },
+  {
+   "id": "m0471",
+   "title": "Super Mario Galaxy",
+   "date": "2026-04-01",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0472",
+   "title": "California schemin'",
+   "date": "2026-04-13",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "D6"
+  },
+  {
+   "id": "m0473",
+   "title": "Fuze",
+   "date": "2026-04-29",
+   "format": "Standard",
+   "screen": "Screen 9",
+   "seat": "G13"
+  },
+  {
+   "id": "m0474",
+   "title": "The sheep detectives",
+   "date": "2026-05-02",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "F9"
+  },
+  {
+   "id": "m0475",
+   "title": "Michael",
+   "date": "2026-05-03",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "E4"
+  },
+  {
+   "id": "m0476",
+   "title": "The devil wears prada 2",
+   "date": "2026-05-04",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G7"
+  },
+  {
+   "id": "m0477",
+   "title": "Mortal Kombat 2",
+   "date": "2026-05-09",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "K16"
+  },
+  {
+   "id": "m0478",
+   "title": "Normal",
+   "date": "2026-05-18",
+   "format": "Standard",
+   "screen": "Screen 13",
+   "seat": "E8"
+  },
+  {
+   "id": "m0479",
+   "title": "The Christophers",
+   "date": "2026-05-20",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G11"
+  },
+  {
+   "id": "m0480",
+   "title": "The Mandalorian and Grogu",
+   "date": "2026-05-22",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J16"
+  },
+  {
+   "id": "m0481",
+   "title": "Tuner",
+   "date": "2026-05-29",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "F10"
+  },
+  {
+   "id": "m0482",
+   "title": "Power Ballard",
+   "date": "2026-05-31",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D4"
+  },
+  {
+   "id": "m0483",
+   "title": "Masters of the universe",
+   "date": "2026-06-03",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0484",
+   "title": "Savage House",
+   "date": "2026-06-06",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C4"
+  },
+  {
+   "id": "m0485",
+   "title": "Disclosure day",
+   "date": "2026-06-10",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "J11"
+  },
+  {
+   "id": "m0486",
+   "title": "Supergirl",
+   "date": "2026-06-26",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0487",
+   "title": "The Invite",
+   "date": "2026-07-03",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H10"
+  },
+  {
+   "id": "m0488",
+   "title": "The odyssey",
+   "date": "2026-07-18",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J15"
+  },
+  {
+   "id": "m0489",
+   "title": "Spiderman: Brand new day",
+   "date": "2026-07-29",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J16"
+  },
+  {
+   "id": "m0490",
+   "title": "The end of oak street",
+   "date": "2026-08-16",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G8"
+  },
+  {
+   "id": "m0491",
+   "title": "Mutiny",
+   "date": "2026-08-21",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "H11"
+  },
+  {
+   "id": "m0492",
+   "title": "Coyote vs acme",
+   "date": "2026-08-23",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "L12"
+  },
+  {
+   "id": "m0493",
+   "title": "One night only",
+   "date": "2026-08-24",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K24"
+  },
+  {
+   "id": "m0494",
+   "title": "The dog stars",
+   "date": "2026-08-29",
+   "format": "Standard",
+   "screen": "Screen 10",
+   "seat": "H5"
+  },
+  {
+   "id": "m0495",
+   "title": "The death of Robin hood",
+   "date": "2026-09-02",
+   "format": "Standard",
+   "screen": "Screen 4",
+   "seat": "J10"
+  },
+  {
+   "id": "m0496",
+   "title": "Star trek iv: the voyage home",
+   "date": "2026-09-04",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "K15"
+  },
+  {
+   "id": "m0497",
+   "title": "Gail Daughtry And The Celebrity Sex Pass",
+   "date": "2026-09-07",
+   "format": "Standard",
+   "screen": "Screen 14",
+   "seat": "D5"
+  },
+  {
+   "id": "m0498",
+   "title": "Pressure",
+   "date": "2026-09-09",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "K11"
+  },
+  {
+   "id": "m0499",
+   "title": "Runner",
+   "date": "2026-09-11",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "D9"
+  },
+  {
+   "id": "m0500",
+   "title": "Transformers the movie 40th anniversary",
+   "date": "2026-09-18",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "G8"
+  },
+  {
+   "id": "m0501",
+   "title": "Bad apples",
+   "date": "2026-09-23",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D4"
+  },
+  {
+   "id": "m0502",
+   "title": "Heart of the beast",
+   "date": "2026-09-28",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "J11"
+  },
+  {
+   "id": "m0503",
+   "title": "Digger",
+   "date": "2026-10-05",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "H15"
+  },
+  {
+   "id": "m0504",
+   "title": "The social reckoning",
+   "date": "2026-10-12",
+   "format": "Standard",
+   "screen": "Screen 6",
+   "seat": "G16"
+  },
+  {
+   "id": "m0505",
+   "title": "Street fighter 2026",
+   "date": "2026-10-18",
+   "format": "IMAX",
+   "screen": "IMAX",
+   "seat": "J13"
+  },
+  {
+   "id": "m0506",
+   "title": "The Sixty-Year Mission: Star Trek",
+   "date": "2026-10-21",
+   "format": "Event",
+   "screen": "Screen 2",
+   "seat": "H10"
+  },
+  {
+   "id": "m0507",
+   "title": "Klara and the sun",
+   "date": "2026-10-28",
+   "format": "Standard",
+   "screen": "Screen 16",
+   "seat": "C4"
+  },
+  {
+   "id": "m0508",
+   "title": "Wild horse nine",
+   "date": "2026-11-02",
+   "format": "Unlimited Screening",
+   "screen": "Screen 12",
+   "seat": "K25"
+  },
+  {
+   "id": "m0509",
+   "title": "Prime time",
+   "date": "2026-11-04",
+   "format": "Standard",
+   "screen": "Screen 2",
+   "seat": "H11"
+  },
+  {
+   "id": "m0510",
+   "title": "I play rocky",
+   "date": "2026-11-07",
+   "format": "Standard",
+   "screen": "Screen 5",
+   "seat": "K12"
+  },
+  {
+   "id": "m0511",
+   "title": "How to rob a bank",
+   "date": "2026-11-14",
+   "format": "Standard",
+   "screen": "Screen 3",
+   "seat": "G9"
+  },
+  {
+   "id": "m0512",
+   "title": "A talent for murder",
+   "date": "2026-11-16",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "L5"
+  },
+  {
+   "id": "m0513",
+   "title": "Your mother your mother your mother",
+   "date": "2026-11-22",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H11"
+  },
+  {
+   "id": "m0514",
+   "title": "Focker in-law",
+   "date": "2026-11-25",
+   "format": "Standard",
+   "screen": "Screen 8",
+   "seat": "L13"
+  },
+  {
+   "id": "m0515",
+   "title": "Paper tiger",
+   "date": "2026-11-28",
+   "format": "Unlimited Screening",
+   "screen": "Screen 8",
+   "seat": "J6"
+  },
+  {
+   "id": "m0516",
+   "title": "You can see everything",
+   "date": "2026-12-03",
+   "format": "Standard",
+   "screen": "Screen 15",
+   "seat": "D5"
+  },
+  {
+   "id": "m0517",
+   "title": "Violent night 2",
+   "date": "2026-12-04",
+   "format": "Standard",
+   "screen": "Screen 11",
+   "seat": "H9"
+  }
+ ]
+}
