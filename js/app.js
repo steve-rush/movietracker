@@ -113,11 +113,11 @@
   });
 
   /* ---------- routing ---------- */
-  const TABS = ['log', 'films', 'stats', 'data'];
+  const TABS = ['stats', 'films', 'log', 'data'];
   function route() {
     let tab = location.hash.slice(1);
     if (!TABS.includes(tab) || (Store.readOnly && (tab === 'log' || tab === 'data'))) {
-      tab = Store.readOnly ? 'stats' : state.movies.length ? 'log' : 'data';
+      tab = Store.readOnly || state.movies.length ? 'stats' : 'data';
     }
     $('#loading').hidden = Store.ready;
     if (!Store.ready) { TABS.forEach(t => { $('#view-' + t).hidden = true; }); return; }
