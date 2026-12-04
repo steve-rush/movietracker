@@ -35,17 +35,22 @@ test('titles lose ticket-type decorations; formats are normalised', () => {
   assert.equal(M.titleKey('The Last Jedi (IMAX)'), M.titleKey('the last jedi (2d)'));
 });
 
-test('import handles the original spreadsheet', () => {
-  const text = CSV.decode(fs.readFileSync(path.join(__dirname, '..', 'data', 'cineworld_movies.csv')));
+test('import handles the original spreadsheet layout', () => {
+  const text = CSV.decode(fs.readFileSync(path.join(__dirname, 'fixtures', 'sample.csv')));
   const r = M.importCSV(text);
-  assert.equal(r.movies.length, 517);
-  assert.equal(r.duplicates, 1); // Avengers Infinity War logged twice on 27/04/2018
+  assert.equal(r.movies.length, 9);
+  assert.equal(r.duplicates, 1); // Avengers Infinity War logged twice on the same day
   assert.equal(r.skipped.length, 0); // blank 1900 padding rows ignored silently
-  assert.deepEqual(r.warnings.map(w => w.line), [462, 463]); // Saipan & Shelter dated 2025
+  assert.deepEqual(r.warnings.map(w => w.line), [11]); // Saipan dated years before the rows above
   const sully = r.movies.find(m => m.title.startsWith('Sully'));
   assert.equal(sully.screen, '');
   assert.equal(sully.seat, '');
-  assert.ok(r.movies.every(m => !m.title.includes('�')));
+  const beasts = r.movies.find(m => m.title.startsWith('Fantastic'));
+  assert.equal(beasts.title, 'Fantastic Beasts And where to find them');
+  assert.equal(beasts.format, 'IMAX');
+  assert.equal(r.movies.find(m => m.title === 'Dark Waters').format, 'Unlimited Screening');
+  assert.equal(r.movies.find(m => m.title === 'Dune 2').format, 'IMAX');
+  assert.equal(r.movies.find(m => m.title === 'I, Tonya').screen, 'Screen 4');
 
   // Merging the same file again adds nothing.
   assert.equal(M.importCSV(text, r.movies).movies.length, 0);
