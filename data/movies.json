@@ -1,6 +1,6 @@
 {
  "version": 1,
- "exportedAt": "2026-12-04T18:07:20.440Z",
+ "exportedAt": "2026-12-04T18:49:33.467Z",
  "settings": {
   "monthlyFee": 19.99,
   "memberSince": "2016-08-20",
@@ -58,12 +58,13 @@
     "posterFile": "posters/t324668.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 262237,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jason Bourne",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0002",
-   "title": "War dogs",
+   "title": "War Dogs",
    "date": "2016-08-27",
    "format": "Standard",
    "screen": "Screen 11",
@@ -93,12 +94,13 @@
     "posterFile": "posters/t308266.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 313397,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "War Dogs",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0003",
-   "title": "Mechanic Resurection",
+   "title": "Mechanic: Resurrection",
    "date": "2016-08-28",
    "format": "Standard",
    "screen": "Screen 5",
@@ -129,7 +131,8 @@
     "posterFile": "posters/t278924.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 106049,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mechanic: Resurrection",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -165,7 +168,8 @@
     "posterFile": "posters/t223702.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 230474,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sausage Party",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -200,7 +204,8 @@
     "posterFile": "posters/t338766.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 284287,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Hell or High Water",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -235,7 +240,8 @@
     "posterFile": "posters/t325789.jpg",
     "imdbRating": 7,
     "imdbVotes": 86171,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Infiltrator",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -270,7 +276,8 @@
     "posterFile": "posters/t333484.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 251125,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Magnificent Seven",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -304,7 +311,8 @@
     "posterFile": "posters/t296524.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 203608,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Deepwater Horizon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -339,12 +347,13 @@
     "posterFile": "posters/t302946.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 406972,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Accountant",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0010",
-   "title": "Miss Peregrine's Home For",
+   "title": "Miss Peregrine's Home for Peculiar Children",
    "date": "2016-10-16",
    "format": "Standard",
    "screen": "Screen 10",
@@ -373,7 +382,8 @@
     "posterFile": "posters/t283366.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 212747,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Miss Peregrine's Home for Peculiar Children",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -407,12 +417,13 @@
     "posterFile": "posters/t207932.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 206013,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Inferno",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0012",
-   "title": "Jack Reacher: Never go back",
+   "title": "Jack Reacher: Never Go Back",
    "date": "2016-10-23",
    "format": "IMAX",
    "screen": "IMAX",
@@ -442,12 +453,13 @@
     "posterFile": "posters/t343611.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 197305,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jack Reacher: Never Go Back",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0013",
-   "title": "Dr Strange",
+   "title": "Doctor Strange",
    "date": "2016-10-26",
    "format": "IMAX",
    "screen": "IMAX",
@@ -477,7 +489,8 @@
     "posterFile": "posters/t284052.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 906588,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Doctor Strange",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -511,7 +524,8 @@
     "posterFile": "posters/t331313.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 73147,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Keeping Up with the Joneses",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -546,12 +560,13 @@
     "posterFile": "posters/t329865.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 889072,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Arrival",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0016",
-   "title": "Fantastic Beasts And where to find them",
+   "title": "Fantastic Beasts and Where to Find Them",
    "date": "2016-11-18",
    "format": "IMAX",
    "screen": "IMAX",
@@ -580,12 +595,13 @@
     "posterFile": "posters/t259316.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 548931,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fantastic Beasts and Where to Find Them",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0017",
-   "title": "Sully: Miracle on the hudson",
+   "title": "Sully: Miracle on the Hudson",
    "date": "2016-12-04",
    "format": "Standard",
    "screen": "",
@@ -614,12 +630,13 @@
     "posterFile": "posters/t363676.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 329067,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sully: Miracle on the Hudson",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0018",
-   "title": "Star Wars: Rogue One",
+   "title": "Rogue One: A Star Wars Story",
    "date": "2016-12-16",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -649,7 +666,8 @@
     "posterFile": "posters/t330459.jpg",
     "imdbRating": 7.8,
     "imdbVotes": 770669,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rogue One: A Star Wars Story",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -684,12 +702,13 @@
     "posterFile": "posters/t121856.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 222104,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Assassin's Creed",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0021",
-   "title": "Underworld Blood Wars",
+   "title": "Underworld: Blood Wars",
    "date": "2017-01-19",
    "format": "Standard",
    "screen": "Studio C",
@@ -720,7 +739,8 @@
     "posterFile": "posters/t346672.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 87967,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Underworld: Blood Wars",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -755,7 +775,8 @@
     "posterFile": "posters/t274870.jpg",
     "imdbRating": 7,
     "imdbVotes": 509308,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Passengers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -789,7 +810,8 @@
     "posterFile": "posters/t310307.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 211688,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Founder",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -824,7 +846,8 @@
     "posterFile": "posters/t324552.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 583562,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "John Wick: Chapter 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -859,7 +882,8 @@
     "posterFile": "posters/t263115.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 949220,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Logan",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -894,7 +918,8 @@
     "posterFile": "posters/t293167.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 381859,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Kong: Skull Island",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -929,12 +954,13 @@
     "posterFile": "posters/t315837.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 243142,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ghost in the Shell",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0028",
-   "title": "Guardians of the Galazy Vol 2",
+   "title": "Guardians of the Galaxy Vol. 2",
    "date": "2017-04-28",
    "format": "IMAX",
    "screen": "IMAX",
@@ -964,7 +990,8 @@
     "posterFile": "posters/t283995.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 855415,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Guardians of the Galaxy Vol. 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -999,12 +1026,13 @@
     "posterFile": "posters/t376290.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 90555,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Miss Sloane",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0030",
-   "title": "PIRATES OF THE CARIBBEAN: SALAZAR'S REVENGE",
+   "title": "Pirates of the Caribbean: Salazar's Revenge",
    "date": "2017-05-25",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -1034,13 +1062,14 @@
     "posterFile": "posters/t166426.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 395460,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Pirates of the Caribbean: Salazar's Revenge",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
+   "id": "m0020",
    "date": "2017-06-01",
    "format": "IMAX 3D",
-   "id": "m0020",
    "notes": "",
    "rating": null,
    "screen": "IMAX",
@@ -1072,7 +1101,8 @@
     "posterFile": "posters/t297762.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 745702,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wonder Woman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1109,12 +1139,13 @@
     "posterFile": "posters/t282035.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 227122,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Mummy",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0032",
-   "title": "Transformers: THE LAST KNIGHT",
+   "title": "Transformers: The Last Knight",
    "date": "2017-06-24",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -1144,7 +1175,8 @@
     "posterFile": "posters/t335988.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 191222,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Transformers: The Last Knight",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1178,7 +1210,8 @@
     "posterFile": "posters/t339403.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 701043,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Baby Driver",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1212,12 +1245,13 @@
     "posterFile": "posters/t345914.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 51492,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The House",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0035",
-   "title": "Spiderman: Homecoming",
+   "title": "Spider-Man: Homecoming",
    "date": "2017-07-07",
    "format": "IMAX",
    "screen": "IMAX",
@@ -1247,12 +1281,13 @@
     "posterFile": "posters/t315635.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 849661,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: Homecoming",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0036",
-   "title": "War for the planet of the apes",
+   "title": "War for the Planet of the Apes",
    "date": "2017-07-15",
    "format": "Standard",
    "screen": "Screen 4",
@@ -1282,7 +1317,8 @@
     "posterFile": "posters/t281338.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 332369,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "War for the Planet of the Apes",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1317,7 +1353,8 @@
     "posterFile": "posters/t374720.jpg",
     "imdbRating": 7.8,
     "imdbVotes": 834624,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dunkirk",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1351,12 +1388,13 @@
     "posterFile": "posters/t341013.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 223728,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Atomic Blonde",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0039",
-   "title": "the Hitman's Bodyguard",
+   "title": "The Hitman's Bodyguard",
    "date": "2017-08-17",
    "format": "Standard",
    "screen": "Screen 3",
@@ -1387,7 +1425,8 @@
     "posterFile": "posters/t390043.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 266410,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Hitman's Bodyguard",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1422,12 +1461,13 @@
     "posterFile": "posters/t337170.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 240232,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "American Made",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0041",
-   "title": "Lucky Logan",
+   "title": "Logan Lucky",
    "date": "2017-08-27",
    "format": "Standard",
    "screen": "Screen 3",
@@ -1456,12 +1496,13 @@
     "posterFile": "posters/t399170.jpg",
     "imdbRating": 7,
     "imdbVotes": 179583,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Logan Lucky",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0042",
-   "title": "Marvel's Inhumans",
+   "title": "Inhumans: The First Chapter",
    "date": "2017-09-01",
    "format": "IMAX",
    "screen": "IMAX",
@@ -1491,7 +1532,8 @@
     "posterFile": "posters/t474227.jpg",
     "imdbRating": 3.9,
     "imdbVotes": 31,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Inhumans: The First Chapter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1526,12 +1568,13 @@
     "posterFile": "posters/t415842.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 102656,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "American Assassin",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0044",
-   "title": "Kingsman The Golden Circle",
+   "title": "Kingsman: The Golden Circle",
    "date": "2017-09-20",
    "format": "IMAX",
    "screen": "IMAX",
@@ -1561,7 +1604,8 @@
     "posterFile": "posters/t343668.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 408593,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Kingsman: The Golden Circle",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1595,12 +1639,13 @@
     "posterFile": "posters/t335984.jpg",
     "imdbRating": 8,
     "imdbVotes": 779623,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Blade Runner 2049",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0046",
-   "title": "GeoStorm",
+   "title": "Geostorm",
    "date": "2017-10-21",
    "format": "Standard",
    "screen": "Screen 12",
@@ -1630,7 +1675,8 @@
     "posterFile": "posters/t274855.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 136193,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Geostorm",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1666,7 +1712,8 @@
     "posterFile": "posters/t284053.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 922888,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Thor: Ragnarok",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1701,7 +1748,8 @@
     "posterFile": "posters/t392044.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 327309,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Murder on the Orient Express",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1736,7 +1784,8 @@
     "posterFile": "posters/t141052.jpg",
     "imdbRating": 6,
     "imdbVotes": 512939,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Justice League",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1772,12 +1821,13 @@
     "posterFile": "posters/t395458.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 50692,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Suburbicon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0051",
-   "title": "Jumanji",
+   "title": "Jumanji: Welcome to the Jungle",
    "date": "2017-12-08",
    "format": "Standard",
    "screen": "Screen 12",
@@ -1807,7 +1857,8 @@
     "posterFile": "posters/t353486.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 517030,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jumanji: Welcome to the Jungle",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -1841,12 +1892,13 @@
     "posterFile": "posters/t396371.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 207644,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Molly's Game",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0053",
-   "title": "The Last Jedi",
+   "title": "Star Wars: The Last Jedi",
    "date": "2017-12-14",
    "format": "IMAX",
    "screen": "IMAX",
@@ -1876,12 +1928,13 @@
     "posterFile": "posters/t181808.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 731421,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Wars: The Last Jedi",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0054",
-   "title": "The Last Jedi",
+   "title": "Star Wars: The Last Jedi",
    "date": "2017-12-26",
    "format": "Standard",
    "screen": "Screen 12",
@@ -1911,12 +1964,13 @@
     "posterFile": "posters/t181808.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 731421,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Wars: The Last Jedi",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0055",
-   "title": "All The Money In The World",
+   "title": "All the Money in the World",
    "date": "2018-01-06",
    "format": "Standard",
    "screen": "Screen 3",
@@ -1946,12 +2000,13 @@
     "posterFile": "posters/t446791.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 97796,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "All the Money in the World",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0056",
-   "title": "The Darkest Hour",
+   "title": "Darkest Hour",
    "date": "2018-01-13",
    "format": "Standard",
    "screen": "Screen 8",
@@ -1980,12 +2035,13 @@
     "posterFile": "posters/t399404.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 247448,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Darkest Hour",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0057",
-   "title": "Three Billboards Outside Ebbing",
+   "title": "Three Billboards Outside Ebbing, Missouri",
    "date": "2018-01-20",
    "format": "Standard",
    "screen": "Screen 5",
@@ -2014,7 +2070,8 @@
     "posterFile": "posters/t359940.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 621916,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Three Billboards Outside Ebbing, Missouri",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2048,7 +2105,8 @@
     "posterFile": "posters/t446354.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 175055,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Post",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2083,7 +2141,8 @@
     "posterFile": "posters/t399035.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 135953,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Commuter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2118,7 +2177,8 @@
     "posterFile": "posters/t301337.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 139962,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Downsizing",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2153,7 +2213,8 @@
     "posterFile": "posters/t449443.jpg",
     "imdbRating": 7,
     "imdbVotes": 156957,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Den of Thieves",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2188,7 +2249,8 @@
     "posterFile": "posters/t284054.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 934849,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Black Panther",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2222,7 +2284,8 @@
     "posterFile": "posters/t389015.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 265540,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "I, Tonya",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2256,7 +2319,8 @@
     "posterFile": "posters/t401981.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 221428,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Red Sparrow",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2291,7 +2355,8 @@
     "posterFile": "posters/t445571.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 287979,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Game Night",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2325,7 +2390,8 @@
     "posterFile": "posters/t338970.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 246017,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Tomb Raider",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2360,7 +2426,8 @@
     "posterFile": "posters/t333339.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 556464,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ready Player One",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2393,7 +2460,8 @@
     "posterFile": "posters/t437557.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 93284,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Blockers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2428,12 +2496,13 @@
     "posterFile": "posters/t427641.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 206345,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rampage",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0070",
-   "title": "Avengers Infinity War",
+   "title": "Avengers: Infinity War",
    "date": "2018-04-27",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -2463,7 +2532,8 @@
     "posterFile": "posters/t299536.jpg",
     "imdbRating": 8.4,
     "imdbVotes": 1428594,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Avengers: Infinity War",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2498,7 +2568,8 @@
     "posterFile": "posters/t383498.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 765193,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Deadpool 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2533,7 +2604,8 @@
     "posterFile": "posters/t348350.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 417521,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Solo: A Star Wars Story",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2568,7 +2640,8 @@
     "posterFile": "posters/t383498.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 765193,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Deadpool 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2603,12 +2676,13 @@
     "posterFile": "posters/t351286.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 390657,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jurassic World: Fallen Kingdom",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0075",
-   "title": "Oceans's Eight",
+   "title": "Ocean's Eight",
    "date": "2018-06-23",
    "format": "Standard",
    "screen": "Screen 12",
@@ -2638,7 +2712,8 @@
     "posterFile": "posters/t402900.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 266877,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ocean's Eight",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2672,12 +2747,13 @@
     "posterFile": "posters/t455980.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 166295,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Tag",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0077",
-   "title": "The Incredibles 2",
+   "title": "Incredibles 2",
    "date": "2018-07-13",
    "format": "Standard",
    "screen": "Screen 2",
@@ -2708,7 +2784,8 @@
     "posterFile": "posters/t260513.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 381042,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Incredibles 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2743,7 +2820,8 @@
     "posterFile": "posters/t447200.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 148418,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Skyscraper",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2777,12 +2855,13 @@
     "posterFile": "posters/t406761.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 63422,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Hotel Artemis",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0080",
-   "title": "Mission Impossible: Fallout",
+   "title": "Mission: Impossible - Fallout",
    "date": "2018-07-25",
    "format": "IMAX",
    "screen": "IMAX",
@@ -2811,12 +2890,13 @@
     "posterFile": "posters/t353081.jpg",
     "imdbRating": 7.7,
     "imdbVotes": 427790,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mission: Impossible - Fallout",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0081",
-   "title": "Ant Man and the Wasp",
+   "title": "Ant-Man and the Wasp",
    "date": "2018-08-02",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -2846,7 +2926,8 @@
     "posterFile": "posters/t363088.jpg",
     "imdbRating": 7,
     "imdbVotes": 512981,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ant-Man and the Wasp",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2881,7 +2962,8 @@
     "posterFile": "posters/t345887.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 235789,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Equalizer 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2915,12 +2997,13 @@
     "posterFile": "posters/t502385.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 8409,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Festival",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0084",
-   "title": "The Spy who dumped me",
+   "title": "The Spy Who Dumped Me",
    "date": "2018-08-22",
    "format": "Standard",
    "screen": "Screen 2",
@@ -2950,7 +3033,8 @@
     "posterFile": "posters/t454992.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 88313,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Spy Who Dumped Me",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -2985,12 +3069,13 @@
     "posterFile": "posters/t487558.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 319110,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "BlacKkKlansman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0086",
-   "title": "The Happy Time Murders",
+   "title": "The Happytime Murders",
    "date": "2018-08-31",
    "format": "Standard",
    "screen": "Screen 8",
@@ -3020,7 +3105,8 @@
     "posterFile": "posters/t412988.jpg",
     "imdbRating": 5.5,
     "imdbVotes": 32653,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Happytime Murders",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3055,7 +3141,8 @@
     "posterFile": "posters/t489931.jpg",
     "imdbRating": 7,
     "imdbVotes": 54232,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "American Animals",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3089,7 +3176,8 @@
     "posterFile": "posters/t520360.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 18145,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "King of Thieves",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3123,12 +3211,13 @@
     "posterFile": "posters/t347375.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 95516,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mile 22",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0090",
-   "title": "A Start is Born",
+   "title": "A Star Is Born",
    "date": "2018-09-27",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -3158,7 +3247,8 @@
     "posterFile": "posters/t332562.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 455420,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Star Is Born",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3193,7 +3283,8 @@
     "posterFile": "posters/t484247.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 193189,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Simple Favour",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3227,7 +3318,8 @@
     "posterFile": "posters/t335983.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 622168,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Venom",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3262,7 +3354,8 @@
     "posterFile": "posters/t463272.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 92575,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Johnny English Strikes Again",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3296,12 +3389,13 @@
     "posterFile": "posters/t369972.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 221048,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "First Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0095",
-   "title": "Bad times at the El Royale",
+   "title": "Bad Times at the El Royale",
    "date": "2018-10-16",
    "format": "Standard",
    "screen": "Screen 4",
@@ -3332,12 +3426,13 @@
     "posterFile": "posters/t446021.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 182053,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bad Times at the El Royale",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0096",
-   "title": "bohemian rhapsody",
+   "title": "Bohemian Rhapsody",
    "date": "2018-10-27",
    "format": "IMAX",
    "screen": "IMAX",
@@ -3366,7 +3461,8 @@
     "posterFile": "posters/t424694.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 658542,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bohemian Rhapsody",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3401,12 +3497,13 @@
     "posterFile": "posters/t401469.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 110281,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Widows",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0098",
-   "title": "Fantasic Beasts: Crimes of Grindelwald",
+   "title": "Fantastic Beasts: The Crimes of Grindelwald",
    "date": "2018-11-19",
    "format": "IMAX",
    "screen": "IMAX",
@@ -3435,7 +3532,8 @@
     "posterFile": "posters/t338952.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 337619,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3471,7 +3569,8 @@
     "posterFile": "posters/t375588.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 88027,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Robin Hood",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3505,7 +3604,8 @@
     "posterFile": "posters/t428078.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 155866,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mortal Engines",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3540,12 +3640,13 @@
     "posterFile": "posters/t297802.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 563504,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Aquaman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0102",
-   "title": "BumbleBee",
+   "title": "Bumblebee",
    "date": "2018-12-15",
    "format": "Standard",
    "screen": "Screen 5",
@@ -3575,12 +3676,13 @@
     "posterFile": "posters/t424783.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 214023,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bumblebee",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0103",
-   "title": "Spider-Man: INTO THE SPIDER-VERSE",
+   "title": "Spider-Man: Into the Spider-Verse",
    "date": "2018-12-20",
    "format": "Standard",
    "screen": "Screen 13",
@@ -3611,7 +3713,8 @@
     "posterFile": "posters/t324857.jpg",
     "imdbRating": 8.4,
     "imdbVotes": 826989,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: Into the Spider-Verse",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3646,7 +3749,8 @@
     "posterFile": "posters/t426563.jpg",
     "imdbRating": 4,
     "imdbVotes": 43269,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Holmes & Watson",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3680,7 +3784,8 @@
     "posterFile": "posters/t394741.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 42130,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Stan & Ollie",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3714,7 +3819,8 @@
     "posterFile": "posters/t504172.jpg",
     "imdbRating": 7,
     "imdbVotes": 172195,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Mule",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3747,7 +3853,8 @@
     "posterFile": "posters/t429197.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 178088,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Vice",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3782,12 +3889,13 @@
     "posterFile": "posters/t450465.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 310053,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Glass",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0109",
-   "title": "Can you ever forgive me?",
+   "title": "Can You Ever Forgive Me?",
    "date": "2019-02-03",
    "format": "Standard",
    "screen": "Screen 11",
@@ -3817,7 +3925,8 @@
     "posterFile": "posters/t401847.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 59416,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Can You Ever Forgive Me?",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3852,7 +3961,8 @@
     "posterFile": "posters/t399579.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 329531,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Alita: Battle Angel",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3887,7 +3997,8 @@
     "posterFile": "posters/t490132.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 714037,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Green Book",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3921,12 +4032,13 @@
     "posterFile": "posters/t491418.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 138675,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Instant Family",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0113",
-   "title": "On The Basis Of Sex",
+   "title": "On the Basis of Sex",
    "date": "2019-02-20",
    "format": "Standard",
    "screen": "Screen 3",
@@ -3955,7 +4067,8 @@
     "posterFile": "posters/t339380.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 42998,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "On the Basis of Sex",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -3990,12 +4103,13 @@
     "posterFile": "posters/t438650.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 85730,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Cold Pursuit",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0115",
-   "title": "Fighting With My Family",
+   "title": "Fighting with My Family",
    "date": "2019-03-02",
    "format": "Standard",
    "screen": "Screen 12",
@@ -4023,7 +4137,8 @@
     "posterFile": "posters/t445629.jpg",
     "imdbRating": 7,
     "imdbVotes": 94829,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fighting with My Family",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4058,7 +4173,8 @@
     "posterFile": "posters/t299537.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 679925,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Captain Marvel",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4093,7 +4209,8 @@
     "posterFile": "posters/t299537.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 679925,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Captain Marvel",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4127,12 +4244,13 @@
     "posterFile": "posters/t487297.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 35508,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "What Men Want",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0119",
-   "title": "The LEGO Movie 2",
+   "title": "The Lego Movie 2: The Second Part",
    "date": "2019-03-26",
    "format": "Standard",
    "screen": "Screen 14",
@@ -4164,7 +4282,8 @@
     "posterFile": "posters/t280217.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 87916,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Lego Movie 2: The Second Part",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4199,12 +4318,13 @@
     "posterFile": "posters/t287947.jpg",
     "imdbRating": 7,
     "imdbVotes": 421673,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Shazam!",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0121",
-   "title": "Eaten By Lions",
+   "title": "Eaten by Lions",
    "date": "2019-04-03",
    "format": "Standard",
    "screen": "Screen 15",
@@ -4233,7 +4353,8 @@
     "posterFile": "posters/t525906.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 1362,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Eaten by Lions",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4268,12 +4389,13 @@
     "posterFile": "posters/t440161.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 76509,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Sisters Brothers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0123",
-   "title": "Avengers: ENDGAME",
+   "title": "Avengers: Endgame",
    "date": "2019-04-10",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -4303,7 +4425,8 @@
     "posterFile": "posters/t299534.jpg",
     "imdbRating": 8.4,
     "imdbVotes": 1513945,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Avengers: Endgame",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4337,12 +4460,13 @@
     "posterFile": "posters/t459992.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 130352,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Long Shot",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0125",
-   "title": "Avengers: ENDGAME",
+   "title": "Avengers: Endgame",
    "date": "2019-05-01",
    "format": "Standard",
    "screen": "Screen 12",
@@ -4372,12 +4496,13 @@
     "posterFile": "posters/t299534.jpg",
     "imdbRating": 8.4,
     "imdbVotes": 1513945,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Avengers: Endgame",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0126",
-   "title": "Pokemon Detective Pikachu",
+   "title": "Pokémon Detective Pikachu",
    "date": "2019-05-11",
    "format": "Standard",
    "screen": "Screen 8",
@@ -4407,7 +4532,8 @@
     "posterFile": "posters/t447404.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 201268,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Pokémon Detective Pikachu",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4441,7 +4567,8 @@
     "posterFile": "posters/t449562.jpg",
     "imdbRating": 5.5,
     "imdbVotes": 75367,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Hustle",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4475,12 +4602,13 @@
     "posterFile": "posters/t504608.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 213492,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rocketman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0129",
-   "title": "John Wick: CHAPTER 3 - PARABELLUM",
+   "title": "John Wick: Chapter 3 - Parabellum",
    "date": "2019-05-16",
    "format": "Standard",
    "screen": "Screen 12",
@@ -4510,12 +4638,13 @@
     "posterFile": "posters/t458156.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 492562,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "John Wick: Chapter 3 - Parabellum",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0130",
-   "title": "Godzilla: King Of The Monsters",
+   "title": "Godzilla: King of the Monsters",
    "date": "2019-05-28",
    "format": "SuperScreen",
    "screen": "Screen 1",
@@ -4544,7 +4673,8 @@
     "posterFile": "posters/t373571.jpg",
     "imdbRating": 6,
     "imdbVotes": 234856,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Godzilla: King of the Monsters",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4580,7 +4710,8 @@
     "posterFile": "posters/t420817.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 321843,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Aladdin",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4614,12 +4745,13 @@
     "posterFile": "posters/t523172.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 43982,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Late Night",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0133",
-   "title": "X-Men: DARK PHOENIX",
+   "title": "X-Men: Dark Phoenix",
    "date": "2019-06-13",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -4649,12 +4781,13 @@
     "posterFile": "posters/t320288.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 237096,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "X-Men: Dark Phoenix",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0134",
-   "title": "Men In Black International",
+   "title": "Men in Black: International",
    "date": "2019-06-14",
    "format": "IMAX",
    "screen": "IMAX",
@@ -4685,12 +4818,13 @@
     "posterFile": "posters/t479455.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 164102,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Men in Black: International",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0135",
-   "title": "Spider-Man: FAR FROM HOME",
+   "title": "Spider-Man: Far From Home",
    "date": "2019-06-25",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -4720,7 +4854,8 @@
     "posterFile": "posters/t429617.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 687280,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: Far From Home",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4756,7 +4891,8 @@
     "posterFile": "posters/t515195.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 188389,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Yesterday",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4791,7 +4927,8 @@
     "posterFile": "posters/t484641.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 110533,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Anna",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4825,12 +4962,13 @@
     "posterFile": "posters/t513045.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 55288,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Stuber",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0139",
-   "title": "Once Upon A Time In... Hollywood",
+   "title": "Once Upon a Time in... Hollywood",
    "date": "2019-08-16",
    "format": "Standard",
    "screen": "Screen 5",
@@ -4860,7 +4998,8 @@
     "posterFile": "posters/t466272.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 989475,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Once Upon a Time in... Hollywood",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4893,7 +5032,8 @@
     "posterFile": "posters/t521777.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 91603,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Good Boys",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -4927,12 +5067,13 @@
     "posterFile": "posters/t423204.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 125438,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Angel Has Fallen",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0142",
-   "title": "Fast & Furious: Hobbs & Shaw!",
+   "title": "Fast & Furious: Hobbs & Shaw",
    "date": "2019-09-07",
    "format": "Standard",
    "screen": "Screen 4",
@@ -4962,12 +5103,13 @@
     "posterFile": "posters/t384018.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 263510,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fast & Furious: Hobbs & Shaw",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0143",
-   "title": "Hustlers!",
+   "title": "Hustlers",
    "date": "2019-09-14",
    "format": "Standard",
    "screen": "Screen 11",
@@ -4997,12 +5139,13 @@
     "posterFile": "posters/t540901.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 114465,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Hustlers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0144",
-   "title": "Ad Astra!",
+   "title": "Ad Astra",
    "date": "2019-09-18",
    "format": "IMAX",
    "screen": "IMAX",
@@ -5031,7 +5174,8 @@
     "posterFile": "posters/t419704.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 287384,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ad Astra",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5066,7 +5210,8 @@
     "posterFile": "posters/t475557.jpg",
     "imdbRating": 8.3,
     "imdbVotes": 1740166,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Joker",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5101,7 +5246,8 @@
     "posterFile": "posters/t522938.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 122238,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rambo: Last Blood",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5136,7 +5282,8 @@
     "posterFile": "posters/t453405.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 133325,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Gemini Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5171,12 +5318,13 @@
     "posterFile": "posters/t338967.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 231748,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Zombieland: Double Tap",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0149",
-   "title": "Terminator: DARK FATE!",
+   "title": "Terminator: Dark Fate",
    "date": "2019-10-22",
    "format": "IMAX",
    "screen": "IMAX",
@@ -5207,12 +5355,13 @@
     "posterFile": "posters/t290859.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 216776,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Terminator: Dark Fate",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0150",
-   "title": "Le Mans '66!",
+   "title": "Le Mans '66",
    "date": "2019-11-23",
    "format": "IMAX",
    "screen": "IMAX",
@@ -5242,7 +5391,8 @@
     "posterFile": "posters/t359724.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 594114,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Le Mans '66",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5277,7 +5427,8 @@
     "posterFile": "posters/t546554.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 899022,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Knives Out",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5312,12 +5463,13 @@
     "posterFile": "posters/t458897.jpg",
     "imdbRating": 5,
     "imdbVotes": 86201,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Charlie's Angels (2019)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0153",
-   "title": "Jumanji: The Next Level!",
+   "title": "Jumanji: The Next Level",
    "date": "2019-12-08",
    "format": "IMAX",
    "screen": "IMAX",
@@ -5347,12 +5499,13 @@
     "posterFile": "posters/t512200.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 328669,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jumanji: The Next Level",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0154",
-   "title": "Star Wars: The Rise Of Jedi",
+   "title": "Star Wars: The Rise of Skywalker",
    "date": "2019-12-19",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -5382,12 +5535,13 @@
     "posterFile": "posters/t181812.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 555295,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Wars: The Rise of Skywalker",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0155",
-   "title": "Star Wars: The Rise Of Jedi",
+   "title": "Star Wars: The Rise of Skywalker",
    "date": "2019-12-29",
    "format": "4DX",
    "screen": "4DX",
@@ -5417,12 +5571,13 @@
     "posterFile": "posters/t181812.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 555295,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Wars: The Rise of Skywalker",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0156",
-   "title": "The Gentlemen!",
+   "title": "The Gentlemen",
    "date": "2020-01-03",
    "format": "Standard",
    "screen": "Screen 5",
@@ -5451,12 +5606,13 @@
     "posterFile": "posters/t522627.jpg",
     "imdbRating": 7.8,
     "imdbVotes": 473785,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Gentlemen",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0157",
-   "title": "1917!",
+   "title": "1917",
    "date": "2020-01-11",
    "format": "SuperScreen",
    "screen": "SuperScreen",
@@ -5486,12 +5642,13 @@
     "posterFile": "posters/t530915.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 794153,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "1917",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0158",
-   "title": "JoJo Rabbit!",
+   "title": "Jojo Rabbit",
    "date": "2020-01-12",
    "format": "Standard",
    "screen": "Screen 7",
@@ -5521,12 +5678,13 @@
     "posterFile": "posters/t515001.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 498449,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jojo Rabbit",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0159",
-   "title": "Bad Boys for Life!",
+   "title": "Bad Boys for Life",
    "date": "2020-01-16",
    "format": "Standard",
    "screen": "Screen 6",
@@ -5556,7 +5714,8 @@
     "posterFile": "posters/t38700.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 200995,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bad Boys for Life",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5590,12 +5749,13 @@
     "posterFile": "posters/t567598.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 8961,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Greed",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0161",
-   "title": "Bombshell!",
+   "title": "Bombshell",
    "date": "2020-01-18",
    "format": "Standard",
    "screen": "Screen 10",
@@ -5623,12 +5783,13 @@
     "posterFile": "posters/t525661.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 138389,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bombshell",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0162",
-   "title": "The Rhythm Section!",
+   "title": "The Rhythm Section",
    "date": "2020-01-29",
    "format": "Standard",
    "screen": "Screen 6",
@@ -5657,7 +5818,8 @@
     "posterFile": "posters/t466622.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 21712,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Rhythm Section",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5693,12 +5855,13 @@
     "posterFile": "posters/t448119.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 81123,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dolittle",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0164",
-   "title": "Birds Of Prey!",
+   "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
    "date": "2020-02-08",
    "format": "IMAX",
    "screen": "IMAX",
@@ -5727,7 +5890,8 @@
     "posterFile": "posters/t495764.jpg",
     "imdbRating": 6,
     "imdbVotes": 287567,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5763,7 +5927,8 @@
     "posterFile": "posters/t454626.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 198614,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sonic the Hedgehog",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5797,12 +5962,13 @@
     "posterFile": "posters/t552178.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 124529,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dark Waters",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0167",
-   "title": "Bloodshot!",
+   "title": "Bloodshot",
    "date": "2020-03-14",
    "format": "Standard",
    "screen": "Screen 2",
@@ -5832,12 +5998,13 @@
     "posterFile": "posters/t338762.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 92680,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bloodshot",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0168",
-   "title": "Tenant",
+   "title": "Tenet",
    "date": "2020-08-29",
    "format": "IMAX",
    "screen": "IMAX",
@@ -5867,12 +6034,13 @@
     "posterFile": "posters/t577922.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 718909,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Tenet",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0169",
-   "title": "Bill & Ted face the music",
+   "title": "Bill & Ted Face the Music",
    "date": "2020-09-17",
    "format": "Standard",
    "screen": "Screen 12",
@@ -5903,12 +6071,13 @@
     "posterFile": "posters/t501979.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 57650,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bill & Ted Face the Music",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0170",
-   "title": "Godzilla Vs Kong",
+   "title": "Godzilla vs. Kong",
    "date": "2021-05-19",
    "format": "Standard",
    "screen": "Screen 3",
@@ -5938,7 +6107,8 @@
     "posterFile": "posters/t399566.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 273847,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Godzilla vs. Kong",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -5971,7 +6141,8 @@
     "posterFile": "posters/t581734.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 223794,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Nomadland",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6006,7 +6177,8 @@
     "posterFile": "posters/t460465.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 225522,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mortal Kombat",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6040,12 +6212,13 @@
     "posterFile": "posters/t615457.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 410670,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Nobody",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0174",
-   "title": "In the heights",
+   "title": "In the Heights",
    "date": "2021-06-11",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -6074,12 +6247,13 @@
     "posterFile": "posters/t467909.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 56650,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "In the Heights",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0175",
-   "title": "The hitmans wife's bodyguard",
+   "title": "The Hitman's Wife's Bodyguard",
    "date": "2021-06-12",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -6110,7 +6284,8 @@
     "posterFile": "posters/t522931.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 122300,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Hitman's Wife's Bodyguard",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6144,12 +6319,13 @@
     "posterFile": "posters/t458576.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 76749,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Monster Hunter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0177",
-   "title": "Fast and Furious 9",
+   "title": "Fast & Furious 9",
    "date": "2021-06-26",
    "format": "IMAX",
    "screen": "IMAX",
@@ -6179,7 +6355,8 @@
     "posterFile": "posters/t385128.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 186030,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fast & Furious 9",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6214,7 +6391,8 @@
     "posterFile": "posters/t497698.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 496300,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Black Widow",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6249,7 +6427,8 @@
     "posterFile": "posters/t497698.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 496300,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Black Widow",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6284,7 +6463,8 @@
     "posterFile": "posters/t436969.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 470333,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Suicide Squad",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6319,7 +6499,8 @@
     "posterFile": "posters/t451048.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 231250,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jungle Cruise",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6354,12 +6535,13 @@
     "posterFile": "posters/t616651.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 65724,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Stillwater",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0183",
-   "title": "Free guy",
+   "title": "Free Guy",
    "date": "2021-08-13",
    "format": "Standard",
    "screen": "Screen 12",
@@ -6389,12 +6571,13 @@
     "posterFile": "posters/t550988.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 502527,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Free Guy",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0184",
-   "title": "Snake eyes: GI Joe origins",
+   "title": "Snake Eyes: G.I. Joe Origins",
    "date": "2021-08-14",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -6423,12 +6606,13 @@
     "posterFile": "posters/t568620.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 49530,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Snake Eyes: G.I. Joe Origins",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0185",
-   "title": "The courier",
+   "title": "The Courier",
    "date": "2021-08-15",
    "format": "Standard",
    "screen": "Screen 16",
@@ -6458,12 +6642,13 @@
     "posterFile": "posters/t522241.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 83422,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Courier",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0186",
-   "title": "Remenisence",
+   "title": "Reminiscence",
    "date": "2021-08-20",
    "format": "Standard",
    "screen": "Screen 16",
@@ -6493,12 +6678,13 @@
     "posterFile": "posters/t579047.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 72060,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Reminiscence",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0187",
-   "title": "People Just Do Nothing: Big In Japan",
+   "title": "People Just Do Nothing: Big in Japan",
    "date": "2021-08-27",
    "format": "Standard",
    "screen": "Screen 8",
@@ -6526,12 +6712,13 @@
     "posterFile": "posters/t685169.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 4326,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "People Just Do Nothing: Big in Japan",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0188",
-   "title": "Shang-Chi legend of the ten rings",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
    "date": "2021-09-03",
    "format": "IMAX",
    "screen": "IMAX",
@@ -6561,7 +6748,8 @@
     "posterFile": "posters/t566525.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 511019,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6596,12 +6784,13 @@
     "posterFile": "posters/t738652.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 47256,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Copshop",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0190",
-   "title": "The many saints of newark",
+   "title": "The Many Saints of Newark",
    "date": "2021-09-24",
    "format": "Standard",
    "screen": "Screen 8",
@@ -6630,12 +6819,13 @@
     "posterFile": "posters/t524369.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 70182,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Many Saints of Newark",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0191",
-   "title": "Shang-Chi legend of the ten rings",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
    "date": "2021-09-29",
    "format": "4DX",
    "screen": "4DX",
@@ -6665,12 +6855,13 @@
     "posterFile": "posters/t566525.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 511019,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0192",
-   "title": "No time to die",
+   "title": "No Time to Die",
    "date": "2021-09-30",
    "format": "IMAX",
    "screen": "IMAX",
@@ -6700,12 +6891,13 @@
     "posterFile": "posters/t370172.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 499639,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "No Time to Die",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0193",
-   "title": "Venom let there be carnage",
+   "title": "Venom: Let There Be Carnage",
    "date": "2021-10-15",
    "format": "Standard",
    "screen": "Screen 5",
@@ -6735,12 +6927,13 @@
     "posterFile": "posters/t580489.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 315112,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Venom: Let There Be Carnage",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0194",
-   "title": "The last dual",
+   "title": "The Last Duel",
    "date": "2021-10-16",
    "format": "Standard",
    "screen": "",
@@ -6769,7 +6962,8 @@
     "posterFile": "posters/t617653.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 212817,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Last Duel",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6803,12 +6997,13 @@
     "posterFile": "posters/t438631.jpg",
     "imdbRating": 8,
     "imdbVotes": 1107763,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dune",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0196",
-   "title": "last night in soho",
+   "title": "Last Night in Soho",
    "date": "2021-11-03",
    "format": "Standard",
    "screen": "Screen 4",
@@ -6838,7 +7033,8 @@
     "posterFile": "posters/t576845.jpg",
     "imdbRating": 7,
     "imdbVotes": 204258,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Last Night in Soho",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -6873,12 +7069,13 @@
     "posterFile": "posters/t524434.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 442288,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Eternals",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0198",
-   "title": "The card counter",
+   "title": "The Card Counter",
    "date": "2021-11-09",
    "format": "Standard",
    "screen": "Screen 15",
@@ -6907,12 +7104,13 @@
     "posterFile": "posters/t643532.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 47951,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Card Counter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0199",
-   "title": "Cry macho",
+   "title": "Cry Macho",
    "date": "2021-11-12",
    "format": "Standard",
    "screen": "Screen 10",
@@ -6941,12 +7139,13 @@
     "posterFile": "posters/t749274.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 37468,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Cry Macho",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0200",
-   "title": "Ghost busters afterlife",
+   "title": "Ghostbusters: Afterlife",
    "date": "2021-11-19",
    "format": "IMAX",
    "screen": "IMAX",
@@ -6976,7 +7175,8 @@
     "posterFile": "posters/t425909.jpg",
     "imdbRating": 7,
     "imdbVotes": 245652,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ghostbusters: Afterlife",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7010,7 +7210,8 @@
     "posterFile": "posters/t614917.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 194981,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "King Richard",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7044,12 +7245,13 @@
     "posterFile": "posters/t644495.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 178473,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "House of Gucci",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0203",
-   "title": "Spiderman: No way Home",
+   "title": "Spider-Man: No Way Home",
    "date": "2021-12-15",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -7079,12 +7281,13 @@
     "posterFile": "posters/t634649.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 1092629,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: No Way Home",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0204",
-   "title": "The Matrix: Resurrections",
+   "title": "The Matrix Resurrections",
    "date": "2021-12-22",
    "format": "IMAX",
    "screen": "IMAX",
@@ -7114,12 +7317,13 @@
     "posterFile": "posters/t624860.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 309187,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Matrix Resurrections",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0205",
-   "title": "Spiderman: No way Home",
+   "title": "Spider-Man: No Way Home",
    "date": "2021-12-26",
    "format": "ScreenX",
    "screen": "ScreenX",
@@ -7149,7 +7353,8 @@
     "posterFile": "posters/t634649.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 1092629,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: No Way Home",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7184,7 +7389,8 @@
     "posterFile": "posters/t476669.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 200408,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The King's Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7219,7 +7425,8 @@
     "posterFile": "posters/t522016.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 44762,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The 355",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7254,7 +7461,8 @@
     "posterFile": "posters/t597208.jpg",
     "imdbRating": 7,
     "imdbVotes": 186100,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Nightmare Alley",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7288,7 +7496,8 @@
     "posterFile": "posters/t406759.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 116923,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Moonfall",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7323,12 +7532,13 @@
     "posterFile": "posters/t335787.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 311201,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Uncharted",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0211",
-   "title": "Death on the nile",
+   "title": "Death on the Nile",
    "date": "2022-02-13",
    "format": "Standard",
    "screen": "Screen 5",
@@ -7358,7 +7568,8 @@
     "posterFile": "posters/t505026.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 218042,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Death on the Nile",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7393,7 +7604,8 @@
     "posterFile": "posters/t645689.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 16694,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Duke",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7427,12 +7639,13 @@
     "posterFile": "posters/t626735.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 53699,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dog",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0214",
-   "title": "The batman",
+   "title": "The Batman",
    "date": "2022-03-04",
    "format": "IMAX",
    "screen": "IMAX",
@@ -7462,12 +7675,13 @@
     "posterFile": "posters/t414906.jpg",
     "imdbRating": 7.8,
     "imdbVotes": 961533,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Batman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0215",
-   "title": "The Phantom of the open",
+   "title": "The Phantom of the Open",
    "date": "2022-03-18",
    "format": "Unlimited Screening",
    "screen": "Screen 2",
@@ -7496,7 +7710,8 @@
     "posterFile": "posters/t717151.jpg",
     "imdbRating": 7,
     "imdbVotes": 9326,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Phantom of the Open",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7532,12 +7747,13 @@
     "posterFile": "posters/t763285.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 115959,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ambulance",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0217",
-   "title": "The lost city",
+   "title": "The Lost City",
    "date": "2022-03-29",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -7567,7 +7783,8 @@
     "posterFile": "posters/t752623.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 181037,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Lost City",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7603,12 +7820,13 @@
     "posterFile": "posters/t675353.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 121035,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sonic the Hedgehog 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0219",
-   "title": "Operation mincemeat",
+   "title": "Operation Mincemeat",
    "date": "2022-04-05",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -7638,12 +7856,13 @@
     "posterFile": "posters/t661231.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 45418,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Operation Mincemeat",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0220",
-   "title": "Fantastic beasts the secrets of dumbledore",
+   "title": "Fantastic Beasts: The Secrets of Dumbledore",
    "date": "2022-04-08",
    "format": "IMAX",
    "screen": "IMAX",
@@ -7672,12 +7891,13 @@
     "posterFile": "posters/t338953.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 197676,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0221",
-   "title": "The outfit",
+   "title": "The Outfit",
    "date": "2022-04-14",
    "format": "Standard",
    "screen": "Screen 13",
@@ -7708,12 +7928,13 @@
     "posterFile": "posters/t799876.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 89304,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Outfit",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0222",
-   "title": "The Unbearable Weight Of Massive Talent",
+   "title": "The Unbearable Weight of Massive Talent",
    "date": "2022-04-18",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -7743,12 +7964,13 @@
     "posterFile": "posters/t648579.jpg",
     "imdbRating": 7,
     "imdbVotes": 183008,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Unbearable Weight of Massive Talent",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0223",
-   "title": "The northman",
+   "title": "The Northman",
    "date": "2022-04-26",
    "format": "Standard",
    "screen": "Screen 2",
@@ -7778,12 +8000,13 @@
     "posterFile": "posters/t639933.jpg",
     "imdbRating": 7,
     "imdbVotes": 310077,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Northman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0224",
-   "title": "Doctor strange 2",
+   "title": "Doctor Strange in the Multiverse of Madness",
    "date": "2022-05-07",
    "format": "IMAX",
    "screen": "IMAX",
@@ -7813,12 +8036,13 @@
     "posterFile": "posters/t453395.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 569551,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0225",
-   "title": "Everything everywhere all at once",
+   "title": "Everything Everywhere All at Once",
    "date": "2022-05-13",
    "format": "Standard",
    "screen": "Screen 6",
@@ -7848,7 +8072,8 @@
     "posterFile": "posters/t545611.jpg",
     "imdbRating": 7.7,
     "imdbVotes": 667832,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Everything Everywhere All at Once",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7881,12 +8106,13 @@
     "posterFile": "posters/t809140.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 37101,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Father Stu",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0227",
-   "title": "Top gun maverick",
+   "title": "Top Gun: Maverick",
    "date": "2022-05-28",
    "format": "IMAX",
    "screen": "IMAX",
@@ -7915,12 +8141,13 @@
     "posterFile": "posters/t361743.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 915524,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Top Gun: Maverick",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0228",
-   "title": "Top gun maverick",
+   "title": "Top Gun: Maverick",
    "date": "2022-05-31",
    "format": "4DX",
    "screen": "4DX",
@@ -7949,7 +8176,8 @@
     "posterFile": "posters/t361743.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 915524,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Top Gun: Maverick",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -7984,7 +8212,8 @@
     "posterFile": "posters/t507086.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 253969,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jurassic World Dominion",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8020,7 +8249,8 @@
     "posterFile": "posters/t718789.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 140108,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Lightyear",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8055,12 +8285,13 @@
     "posterFile": "posters/t614934.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 266685,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Elvis",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0232",
-   "title": "Thor love and thunder",
+   "title": "Thor: Love and Thunder",
    "date": "2022-07-07",
    "format": "IMAX",
    "screen": "IMAX",
@@ -8090,12 +8321,13 @@
     "posterFile": "posters/t616037.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 481862,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Thor: Love and Thunder",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0233",
-   "title": "Thor love and thunder",
+   "title": "Thor: Love and Thunder",
    "date": "2022-07-09",
    "format": "Standard",
    "screen": "Screen 5",
@@ -8125,12 +8357,13 @@
     "posterFile": "posters/t616037.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 481862,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Thor: Love and Thunder",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0234",
-   "title": "Bullet train",
+   "title": "Bullet Train",
    "date": "2022-08-03",
    "format": "IMAX",
    "screen": "IMAX",
@@ -8160,12 +8393,13 @@
     "posterFile": "posters/t718930.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 554180,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bullet Train",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0235",
-   "title": "Star trek the motion picture",
+   "title": "Star Trek: The Motion Picture",
    "date": "2022-08-20",
    "format": "Standard",
    "screen": "Screen 3",
@@ -8195,7 +8429,8 @@
     "posterFile": "posters/t152.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 102949,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Trek: The Motion Picture",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8230,12 +8465,13 @@
     "posterFile": "posters/t556694.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 74620,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Three Thousand Years of Longing",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0237",
-   "title": "Star trek 2 the wrath of khan",
+   "title": "Star Trek II: The Wrath of Khan",
    "date": "2022-09-08",
    "format": "Standard",
    "screen": "Screen 12",
@@ -8265,12 +8501,13 @@
     "posterFile": "posters/t154.jpg",
     "imdbRating": 7.7,
     "imdbVotes": 137821,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Trek II: The Wrath of Khan",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0238",
-   "title": "See how they run",
+   "title": "See How They Run",
    "date": "2022-09-12",
    "format": "Standard",
    "screen": "Screen 6",
@@ -8300,12 +8537,13 @@
     "posterFile": "posters/t766475.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 76054,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "See How They Run",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0239",
-   "title": "Ticket to paradise",
+   "title": "Ticket to Paradise",
    "date": "2022-09-22",
    "format": "Standard",
    "screen": "Screen 12",
@@ -8335,12 +8573,13 @@
     "posterFile": "posters/t800939.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 83182,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ticket to Paradise",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0240",
-   "title": "The lost king",
+   "title": "The Lost King",
    "date": "2022-09-27",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -8370,7 +8609,8 @@
     "posterFile": "posters/t914216.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 10896,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Lost King",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8405,7 +8645,8 @@
     "posterFile": "posters/t664469.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 110086,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Amsterdam",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8440,12 +8681,13 @@
     "posterFile": "posters/t436270.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 311467,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Black Adam",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0243",
-   "title": "The Banshees Of Inisherin",
+   "title": "The Banshees of Inisherin",
    "date": "2022-10-26",
    "format": "Standard",
    "screen": "Screen 4",
@@ -8474,7 +8716,8 @@
     "posterFile": "posters/t674324.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 304213,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Banshees of Inisherin",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8507,12 +8750,13 @@
     "posterFile": "posters/t760099.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 41018,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Living",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0245",
-   "title": "Black panther wakanda forever",
+   "title": "Black Panther: Wakanda Forever",
    "date": "2022-11-11",
    "format": "IMAX",
    "screen": "IMAX",
@@ -8542,12 +8786,13 @@
     "posterFile": "posters/t505642.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 408492,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Black Panther: Wakanda Forever",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0246",
-   "title": "Confess, fletch",
+   "title": "Confess, Fletch",
    "date": "2022-11-18",
    "format": "Standard",
    "screen": "Screen 4",
@@ -8577,12 +8822,13 @@
     "posterFile": "posters/t724665.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 27888,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Confess, Fletch",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0247",
-   "title": "Glass Onion: knives out mystery",
+   "title": "Glass Onion: A Knives Out Mystery",
    "date": "2022-11-24",
    "format": "Standard",
    "screen": "Screen 4",
@@ -8612,12 +8858,13 @@
     "posterFile": "posters/t661374.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 538712,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Glass Onion: A Knives Out Mystery",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0248",
-   "title": "She said",
+   "title": "She Said",
    "date": "2022-11-25",
    "format": "Standard",
    "screen": "Screen 16",
@@ -8646,12 +8893,13 @@
     "posterFile": "posters/t837881.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 50907,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "She Said",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0249",
-   "title": "Matilda the musical",
+   "title": "Matilda the Musical",
    "date": "2022-11-26",
    "format": "Standard",
    "screen": "Screen 8",
@@ -8681,12 +8929,13 @@
     "posterFile": "posters/t668482.jpg",
     "imdbRating": 7,
     "imdbVotes": 34246,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Matilda the Musical",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0250",
-   "title": "Violent night",
+   "title": "Violent Night",
    "date": "2022-12-02",
    "format": "IMAX",
    "screen": "IMAX",
@@ -8715,12 +8964,13 @@
     "posterFile": "posters/t899112.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 124951,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Violent Night",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0251",
-   "title": "Avatar way of water",
+   "title": "Avatar: The Way of Water",
    "date": "2022-12-17",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -8750,12 +9000,13 @@
     "posterFile": "posters/t76600.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 653617,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Avatar: The Way of Water",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0252",
-   "title": "A man called Otto",
+   "title": "A Man Called Otto",
    "date": "2023-01-07",
    "format": "Standard",
    "screen": "Screen 11",
@@ -8784,12 +9035,13 @@
     "posterFile": "posters/t937278.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 218942,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Man Called Otto",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0253",
-   "title": "Whitney Houston: I want to dance with somebody",
+   "title": "Whitney Houston: I Wanna Dance with Somebody",
    "date": "2023-01-14",
    "format": "Standard",
    "screen": "Screen 5",
@@ -8818,7 +9070,8 @@
     "posterFile": "posters/t696157.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 27685,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Whitney Houston: I Wanna Dance with Somebody",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8853,12 +9106,13 @@
     "posterFile": "posters/t646389.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 106621,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Plane",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0255",
-   "title": "Tar",
+   "title": "TÁR",
    "date": "2023-01-19",
    "format": "Standard",
    "screen": "Screen 15",
@@ -8887,7 +9141,8 @@
     "posterFile": "posters/t817758.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 111857,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "TÁR",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -8921,12 +9176,13 @@
     "posterFile": "posters/t615777.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 212259,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Babylon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0257",
-   "title": "The whale",
+   "title": "The Whale",
    "date": "2023-01-26",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -8954,12 +9210,13 @@
     "posterFile": "posters/t785084.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 313682,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Whale",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0258",
-   "title": "The fablemans",
+   "title": "The Fabelmans",
    "date": "2023-01-27",
    "format": "Standard",
    "screen": "Screen 8",
@@ -8987,7 +9244,8 @@
     "posterFile": "posters/t804095.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 138278,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Fabelmans",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9022,7 +9280,8 @@
     "posterFile": "posters/t640146.jpg",
     "imdbRating": 6,
     "imdbVotes": 284607,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9057,12 +9316,13 @@
     "posterFile": "posters/t640146.jpg",
     "imdbRating": 6,
     "imdbVotes": 284607,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0261",
-   "title": "What's love got to do with it",
+   "title": "What's Love Got to Do with It?",
    "date": "2023-02-27",
    "format": "Standard",
    "screen": "Screen 4",
@@ -9091,7 +9351,8 @@
     "posterFile": "posters/t800301.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 12826,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "What's Love Got to Do with It?",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9125,7 +9386,8 @@
     "posterFile": "posters/t933419.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 37796,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Champions",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9160,12 +9422,13 @@
     "posterFile": "posters/t493529.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 281112,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dungeons & Dragons: Honor Among Thieves",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0264",
-   "title": "Rye lane",
+   "title": "Rye Lane",
    "date": "2023-03-15",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -9194,12 +9457,13 @@
     "posterFile": "posters/t1049638.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 16975,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rye Lane",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0265",
-   "title": "Shazam fury of the gods",
+   "title": "Shazam! Fury of the Gods",
    "date": "2023-03-17",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9229,7 +9493,8 @@
     "posterFile": "posters/t594767.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 150120,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Shazam! Fury of the Gods",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9262,12 +9527,13 @@
     "posterFile": "posters/t894201.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 2284,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Allelujah",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0267",
-   "title": "John Wick chapter 4",
+   "title": "John Wick: Chapter 4",
    "date": "2023-03-23",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9297,12 +9563,13 @@
     "posterFile": "posters/t603692.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 424147,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "John Wick: Chapter 4",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0268",
-   "title": "The super mario bros movie",
+   "title": "The Super Mario Bros. Movie",
    "date": "2023-04-05",
    "format": "Standard",
    "screen": "Screen 5",
@@ -9334,7 +9601,8 @@
     "posterFile": "posters/t502356.jpg",
     "imdbRating": 7,
     "imdbVotes": 305222,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Super Mario Bros. Movie",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9368,7 +9636,8 @@
     "posterFile": "posters/t964980.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 201310,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Air",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9403,12 +9672,13 @@
     "posterFile": "posters/t649609.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 122678,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Renfield",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0271",
-   "title": "Assassin club",
+   "title": "Assassin Club",
    "date": "2023-04-20",
    "format": "Standard",
    "screen": "Screen 16",
@@ -9438,12 +9708,13 @@
     "posterFile": "posters/t876969.jpg",
     "imdbRating": 4.8,
     "imdbVotes": 4223,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Assassin Club",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0272",
-   "title": "How to blow up a pipe line",
+   "title": "How to Blow Up a Pipeline",
    "date": "2023-04-21",
    "format": "Standard",
    "screen": "Screen 15",
@@ -9473,12 +9744,13 @@
     "posterFile": "posters/t1008048.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 12799,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "How to Blow Up a Pipeline",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0273",
-   "title": "Big George foreman",
+   "title": "Big George Foreman",
    "date": "2023-04-27",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -9507,12 +9779,13 @@
     "posterFile": "posters/t878361.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 13200,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Big George Foreman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0274",
-   "title": "Guardians of the galaxy 3",
+   "title": "Guardians of the Galaxy Vol. 3",
    "date": "2023-05-03",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -9542,7 +9815,8 @@
     "posterFile": "posters/t447365.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 496064,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Guardians of the Galaxy Vol. 3",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9577,12 +9851,13 @@
     "posterFile": "posters/t536437.jpg",
     "imdbRating": 5.5,
     "imdbVotes": 49050,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Hypnotic",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0276",
-   "title": "Fast x",
+   "title": "Fast X",
    "date": "2023-05-19",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9612,12 +9887,13 @@
     "posterFile": "posters/t385687.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 152089,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fast X",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0277",
-   "title": "Guardians of the galaxy 3",
+   "title": "Guardians of the Galaxy Vol. 3",
    "date": "2023-05-21",
    "format": "Standard",
    "screen": "Screen 4",
@@ -9647,12 +9923,13 @@
     "posterFile": "posters/t447365.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 496064,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Guardians of the Galaxy Vol. 3",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0278",
-   "title": "The machine",
+   "title": "The Machine",
    "date": "2023-05-25",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -9682,12 +9959,13 @@
     "posterFile": "posters/t647250.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 18437,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Machine",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0279",
-   "title": "Spiderman across the spiderverse",
+   "title": "Spider-Man: Across the Spider-Verse",
    "date": "2023-06-01",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9718,12 +9996,13 @@
     "posterFile": "posters/t569094.jpg",
     "imdbRating": 8.5,
     "imdbVotes": 564963,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: Across the Spider-Verse",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0280",
-   "title": "War pony",
+   "title": "War Pony",
    "date": "2023-06-06",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -9751,12 +10030,13 @@
     "posterFile": "posters/t962566.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 3135,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "War Pony",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0281",
-   "title": "Transformers rise of the beasts",
+   "title": "Transformers: Rise of the Beasts",
    "date": "2023-06-08",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -9786,12 +10066,13 @@
     "posterFile": "posters/t667538.jpg",
     "imdbRating": 6,
     "imdbVotes": 135483,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Transformers: Rise of the Beasts",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0282",
-   "title": "The flash",
+   "title": "The Flash",
    "date": "2023-06-14",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9821,12 +10102,13 @@
     "posterFile": "posters/t298618.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 254769,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Flash",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0283",
-   "title": "No hard feelings",
+   "title": "No Hard Feelings",
    "date": "2023-06-19",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -9855,12 +10137,13 @@
     "posterFile": "posters/t884605.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 225475,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "No Hard Feelings",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0284",
-   "title": "Asteroid city",
+   "title": "Asteroid City",
    "date": "2023-06-23",
    "format": "Standard",
    "screen": "Screen 5",
@@ -9889,12 +10172,13 @@
     "posterFile": "posters/t747188.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 148307,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Asteroid City",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0285",
-   "title": "Indiana Jones and the dial of destiny",
+   "title": "Indiana Jones and the Dial of Destiny",
    "date": "2023-06-28",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9923,12 +10207,13 @@
     "posterFile": "posters/t335977.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 239022,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Indiana Jones and the Dial of Destiny",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0286",
-   "title": "Mission impossible dead reckoning part 1",
+   "title": "Mission: Impossible - Dead Reckoning Part One",
    "date": "2023-07-10",
    "format": "IMAX",
    "screen": "IMAX",
@@ -9958,7 +10243,8 @@
     "posterFile": "posters/t575264.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 335861,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mission: Impossible - Dead Reckoning Part One",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -9993,7 +10279,8 @@
     "posterFile": "posters/t872585.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 1116328,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Oppenheimer",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10028,12 +10315,13 @@
     "posterFile": "posters/t346698.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 712252,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Barbie",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0289",
-   "title": "Teenage mutant ninja turtles",
+   "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
    "date": "2023-07-31",
    "format": "Standard",
    "screen": "Screen 10",
@@ -10064,12 +10352,13 @@
     "posterFile": "posters/t614930.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 79936,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0290",
-   "title": "Joy ride",
+   "title": "Joy Ride",
    "date": "2023-08-04",
    "format": "Standard",
    "screen": "Screen 4",
@@ -10097,12 +10386,13 @@
     "posterFile": "posters/t864168.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 32010,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Joy Ride",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0291",
-   "title": "Gran turismo",
+   "title": "Gran Turismo",
    "date": "2023-08-07",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -10130,12 +10420,13 @@
     "posterFile": "posters/t980489.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 140982,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Gran Turismo",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0292",
-   "title": "Mission impossible dead reckoning part 1",
+   "title": "Mission: Impossible - Dead Reckoning Part One",
    "date": "2023-08-11",
    "format": "Standard",
    "screen": "Screen 3",
@@ -10165,12 +10456,13 @@
     "posterFile": "posters/t575264.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 335861,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mission: Impossible - Dead Reckoning Part One",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0293",
-   "title": "Blue beetle",
+   "title": "Blue Beetle",
    "date": "2023-08-19",
    "format": "IMAX",
    "screen": "IMAX",
@@ -10200,7 +10492,8 @@
     "posterFile": "posters/t565770.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 121494,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Blue Beetle",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10234,7 +10527,8 @@
     "posterFile": "posters/t912908.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 38858,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Strays",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10268,12 +10562,13 @@
     "posterFile": "posters/t935906.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 8908,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Scrapper",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0296",
-   "title": "Training day 4k restoration",
+   "title": "Training Day (4K Restoration)",
    "date": "2023-08-29",
    "format": "Standard",
    "screen": "Screen 3",
@@ -10303,12 +10598,13 @@
     "posterFile": "posters/t2034.jpg",
     "imdbRating": 7.8,
     "imdbVotes": 530920,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Training Day (4K Restoration)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0297",
-   "title": "The equaliser 3",
+   "title": "The Equalizer 3",
    "date": "2023-08-30",
    "format": "IMAX",
    "screen": "IMAX",
@@ -10338,12 +10634,13 @@
     "posterFile": "posters/t926393.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 168180,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Equalizer 3",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0298",
-   "title": "A haunting in venice",
+   "title": "A Haunting in Venice",
    "date": "2023-09-15",
    "format": "IMAX",
    "screen": "IMAX",
@@ -10373,12 +10670,13 @@
     "posterFile": "posters/t945729.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 145729,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Haunting in Venice",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0299",
-   "title": "Dumb money",
+   "title": "Dumb Money",
    "date": "2023-09-18",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -10408,12 +10706,13 @@
     "posterFile": "posters/t792293.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 65194,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dumb Money",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0300",
-   "title": "Lotr fellowship of the ring",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
    "date": "2023-09-22",
    "format": "Standard",
    "screen": "Screen 4",
@@ -10443,12 +10742,13 @@
     "posterFile": "posters/t120.jpg",
     "imdbRating": 8.9,
     "imdbVotes": 2256652,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0301",
-   "title": "Lotr the two towers",
+   "title": "The Lord of the Rings: The Two Towers",
    "date": "2023-09-23",
    "format": "Standard",
    "screen": "Screen 4",
@@ -10478,12 +10778,13 @@
     "posterFile": "posters/t121.jpg",
     "imdbRating": 8.8,
     "imdbVotes": 2000465,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Lord of the Rings: The Two Towers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0302",
-   "title": "Lotr return of the king",
+   "title": "The Lord of the Rings: The Return of the King",
    "date": "2023-09-24",
    "format": "Standard",
    "screen": "Screen 4",
@@ -10513,12 +10814,13 @@
     "posterFile": "posters/t122.jpg",
     "imdbRating": 9,
     "imdbVotes": 2211558,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Lord of the Rings: The Return of the King",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0303",
-   "title": "The creator",
+   "title": "The Creator",
    "date": "2023-09-28",
    "format": "IMAX",
    "screen": "IMAX",
@@ -10548,12 +10850,13 @@
     "posterFile": "posters/t670292.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 208185,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Creator",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0304",
-   "title": "Blackberry",
+   "title": "BlackBerry",
    "date": "2023-10-02",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -10583,7 +10886,8 @@
     "posterFile": "posters/t1016084.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 74708,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "BlackBerry",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10618,12 +10922,13 @@
     "posterFile": "posters/t1092823.jpg",
     "imdbRating": 4.6,
     "imdbVotes": 1406,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sumotherhood",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0306",
-   "title": "Killers of the flower moon",
+   "title": "Killers of the Flower Moon",
    "date": "2023-10-21",
    "format": "IMAX",
    "screen": "IMAX",
@@ -10653,12 +10958,13 @@
     "posterFile": "posters/t466420.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 317475,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Killers of the Flower Moon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0307",
-   "title": "Cat person",
+   "title": "Cat Person",
    "date": "2023-10-23",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -10687,7 +10993,8 @@
     "posterFile": "posters/t843394.jpg",
     "imdbRating": 6,
     "imdbVotes": 8824,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Cat Person",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10721,7 +11028,8 @@
     "posterFile": "posters/t823482.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 99086,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dream Scenario",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10756,12 +11064,13 @@
     "posterFile": "posters/t930564.jpg",
     "imdbRating": 7,
     "imdbVotes": 274739,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Saltburn",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0310",
-   "title": "The marvels",
+   "title": "The Marvels",
    "date": "2023-11-10",
    "format": "IMAX",
    "screen": "IMAX",
@@ -10791,12 +11100,13 @@
     "posterFile": "posters/t609681.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 175265,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Marvels",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0311",
-   "title": "The marvels",
+   "title": "The Marvels",
    "date": "2023-11-20",
    "format": "Standard",
    "screen": "Screen 3",
@@ -10826,7 +11136,8 @@
     "posterFile": "posters/t609681.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 175265,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Marvels",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10861,12 +11172,13 @@
     "posterFile": "posters/t753342.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 193479,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Napoleon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0313",
-   "title": "The hunger games:ballad of songbirds and snakes",
+   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
    "date": "2023-12-04",
    "format": "Standard",
    "screen": "Screen 10",
@@ -10896,7 +11208,8 @@
     "posterFile": "posters/t695721.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 202785,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10931,7 +11244,8 @@
     "posterFile": "posters/t787699.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 199631,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wonka",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -10965,12 +11279,13 @@
     "posterFile": "posters/t365620.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 70046,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ferrari",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0316",
-   "title": "Aquaman And The Lost Kingdom",
+   "title": "Aquaman and the Lost Kingdom",
    "date": "2023-12-22",
    "format": "IMAX",
    "screen": "IMAX",
@@ -11000,12 +11315,13 @@
     "posterFile": "posters/t572802.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 123688,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Aquaman and the Lost Kingdom",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0317",
-   "title": "Next goal wins",
+   "title": "Next Goal Wins",
    "date": "2023-12-26",
    "format": "Standard",
    "screen": "Screen 10",
@@ -11033,12 +11349,13 @@
     "posterFile": "posters/t621587.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 32341,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Next Goal Wins",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0318",
-   "title": "Anyone but you",
+   "title": "Anyone but You",
    "date": "2023-12-27",
    "format": "Standard",
    "screen": "Screen 3",
@@ -11067,12 +11384,13 @@
     "posterFile": "posters/t1072790.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 183517,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Anyone but You",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0319",
-   "title": "One life",
+   "title": "One Life",
    "date": "2024-01-02",
    "format": "Standard",
    "screen": "Screen 4",
@@ -11101,12 +11419,13 @@
     "posterFile": "posters/t760774.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 42325,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "One Life",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0320",
-   "title": "The beekeeper",
+   "title": "The Beekeeper",
    "date": "2024-01-11",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -11136,12 +11455,13 @@
     "posterFile": "posters/t866398.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 189759,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Beekeeper",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0321",
-   "title": "Poor things",
+   "title": "Poor Things",
    "date": "2024-01-12",
    "format": "Standard",
    "screen": "Screen 8",
@@ -11171,12 +11491,13 @@
     "posterFile": "posters/t792307.jpg",
     "imdbRating": 7.7,
     "imdbVotes": 428966,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Poor Things",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0322",
-   "title": "The boys in the boat",
+   "title": "The Boys in the Boat",
    "date": "2024-01-13",
    "format": "Standard",
    "screen": "Screen 4",
@@ -11205,12 +11526,13 @@
     "posterFile": "posters/t823452.jpg",
     "imdbRating": 7,
     "imdbVotes": 31321,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Boys in the Boat",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0323",
-   "title": "Mean girls",
+   "title": "Mean Girls",
    "date": "2024-01-17",
    "format": "Standard",
    "screen": "Screen 12",
@@ -11238,12 +11560,13 @@
     "posterFile": "posters/t673593.jpg",
     "imdbRating": 5.5,
     "imdbVotes": 42527,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mean Girls",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0324",
-   "title": "The holdovers",
+   "title": "The Holdovers",
    "date": "2024-01-19",
    "format": "Standard",
    "screen": "Screen 5",
@@ -11272,12 +11595,13 @@
     "posterFile": "posters/t840430.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 277519,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Holdovers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0325",
-   "title": "American fiction",
+   "title": "American Fiction",
    "date": "2024-01-22",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -11306,12 +11630,13 @@
     "posterFile": "posters/t1056360.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 158694,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "American Fiction",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0326",
-   "title": "The iron claw",
+   "title": "The Iron Claw",
    "date": "2024-01-30",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -11340,7 +11665,8 @@
     "posterFile": "posters/t850165.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 123947,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Iron Claw",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -11375,12 +11701,13 @@
     "posterFile": "posters/t848538.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 103552,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Argylle",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0328",
-   "title": "Madam web",
+   "title": "Madame Web",
    "date": "2024-02-14",
    "format": "IMAX",
    "screen": "IMAX",
@@ -11409,12 +11736,13 @@
     "posterFile": "posters/t634492.jpg",
     "imdbRating": 4.1,
     "imdbVotes": 120280,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Madame Web",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0329",
-   "title": "Bob marley: one love",
+   "title": "Bob Marley: One Love",
    "date": "2024-02-16",
    "format": "Standard",
    "screen": "Screen 5",
@@ -11444,12 +11772,13 @@
     "posterFile": "posters/t802219.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 40390,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bob Marley: One Love",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0330",
-   "title": "Wicked little letters",
+   "title": "Wicked Little Letters",
    "date": "2024-02-23",
    "format": "Standard",
    "screen": "Screen 12",
@@ -11479,12 +11808,13 @@
     "posterFile": "posters/t975773.jpg",
     "imdbRating": 7,
     "imdbVotes": 47168,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wicked Little Letters",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0331",
-   "title": "Dune (2021) rerelease",
+   "title": "Dune (Re-release)",
    "date": "2024-02-29",
    "format": "IMAX",
    "screen": "IMAX",
@@ -11513,12 +11843,13 @@
     "posterFile": "posters/t438631.jpg",
     "imdbRating": 8,
     "imdbVotes": 1107763,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dune (Re-release)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0332",
-   "title": "Dune 2",
+   "title": "Dune: Part Two",
    "date": "2024-03-01",
    "format": "IMAX",
    "screen": "IMAX",
@@ -11547,12 +11878,13 @@
     "posterFile": "posters/t693134.jpg",
     "imdbRating": 8.4,
     "imdbVotes": 811264,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dune: Part Two",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0333",
-   "title": "The Persian version",
+   "title": "The Persian Version",
    "date": "2024-03-04",
    "format": "Unlimited Screening",
    "screen": "Screen 4",
@@ -11582,12 +11914,13 @@
     "posterFile": "posters/t1058620.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 4740,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Persian Version",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0334",
-   "title": "Fight club 25th anniversary",
+   "title": "Fight Club (25th Anniversary)",
    "date": "2024-03-15",
    "format": "Standard",
    "screen": "Screen 12",
@@ -11616,12 +11949,13 @@
     "posterFile": "posters/t550.jpg",
     "imdbRating": 8.8,
     "imdbVotes": 2689208,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fight Club (25th Anniversary)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0335",
-   "title": "Drive away dolls",
+   "title": "Drive-Away Dolls",
    "date": "2024-03-16",
    "format": "Standard",
    "screen": "Screen 2",
@@ -11650,12 +11984,13 @@
     "posterFile": "posters/t957304.jpg",
     "imdbRating": 5.4,
     "imdbVotes": 29854,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Drive-Away Dolls",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0336",
-   "title": "Ghost busters frozen empire",
+   "title": "Ghostbusters: Frozen Empire",
    "date": "2024-03-22",
    "format": "Standard",
    "screen": "Screen 12",
@@ -11685,12 +12020,13 @@
     "posterFile": "posters/t967847.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 109391,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ghostbusters: Frozen Empire",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0337",
-   "title": "A mother's instinct",
+   "title": "Mothers' Instinct",
    "date": "2024-03-25",
    "format": "Unlimited Screening",
    "screen": "Screen 5",
@@ -11719,12 +12055,13 @@
     "posterFile": "posters/t758679.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 26776,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mothers' Instinct",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0338",
-   "title": "Godzilla x Kong new empire",
+   "title": "Godzilla x Kong: The New Empire",
    "date": "2024-03-29",
    "format": "IMAX",
    "screen": "IMAX",
@@ -11754,12 +12091,13 @@
     "posterFile": "posters/t823464.jpg",
     "imdbRating": 6,
     "imdbVotes": 141506,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Godzilla x Kong: The New Empire",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0339",
-   "title": "Seize them!",
+   "title": "Seize Them!",
    "date": "2024-04-06",
    "format": "Standard",
    "screen": "Screen 6",
@@ -11788,12 +12126,13 @@
     "posterFile": "posters/t954802.jpg",
     "imdbRating": 5.1,
     "imdbVotes": 1391,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Seize Them!",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0340",
-   "title": "Ordinary angels",
+   "title": "Ordinary Angels",
    "date": "2024-04-08",
    "format": "Unlimited Screening",
    "screen": "Screen 5",
@@ -11821,12 +12160,13 @@
     "posterFile": "posters/t974036.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 24291,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ordinary Angels",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0341",
-   "title": "Civil war",
+   "title": "Civil War",
    "date": "2024-04-09",
    "format": "IMAX",
    "screen": "IMAX",
@@ -11856,12 +12196,13 @@
     "posterFile": "posters/t929590.jpg",
     "imdbRating": 7,
     "imdbVotes": 277406,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Civil War",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0342",
-   "title": "Back to black",
+   "title": "Back to Black",
    "date": "2024-04-12",
    "format": "Standard",
    "screen": "Screen 5",
@@ -11891,12 +12232,13 @@
     "posterFile": "posters/t998846.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 32589,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Back to Black",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0343",
-   "title": "Monkey man",
+   "title": "Monkey Man",
    "date": "2024-04-15",
    "format": "Standard",
    "screen": "Screen 11",
@@ -11926,7 +12268,8 @@
     "posterFile": "posters/t560016.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 102318,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Monkey Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -11960,12 +12303,13 @@
     "posterFile": "posters/t937287.jpg",
     "imdbRating": 7,
     "imdbVotes": 187139,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Challengers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0345",
-   "title": "The book of clarence",
+   "title": "The Book of Clarence",
    "date": "2024-04-25",
    "format": "Standard",
    "screen": "Screen 15",
@@ -11995,12 +12339,13 @@
     "posterFile": "posters/t976584.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 8488,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Book of Clarence",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0346",
-   "title": "Boy kills world",
+   "title": "Boy Kills World",
    "date": "2024-04-26",
    "format": "Standard",
    "screen": "Screen 4",
@@ -12030,7 +12375,8 @@
     "posterFile": "posters/t882059.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 42110,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Boy Kills World",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12064,12 +12410,13 @@
     "posterFile": "posters/t1039773.jpg",
     "imdbRating": 3.9,
     "imdbVotes": 13436,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The American Society of Magical Negroes",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0348",
-   "title": "Fall guy",
+   "title": "The Fall Guy",
    "date": "2024-05-02",
    "format": "IMAX",
    "screen": "IMAX",
@@ -12099,12 +12446,13 @@
     "posterFile": "posters/t746036.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 278308,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Fall Guy",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0349",
-   "title": "Kingdom of the planet of the apes",
+   "title": "Kingdom of the Planet of the Apes",
    "date": "2024-05-10",
    "format": "IMAX",
    "screen": "IMAX",
@@ -12134,12 +12482,13 @@
     "posterFile": "posters/t653346.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 174407,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Kingdom of the Planet of the Apes",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0350",
-   "title": "Transformers 40th anniversary",
+   "title": "Transformers: 40th Anniversary Event",
    "date": "2024-05-15",
    "format": "Standard",
    "screen": "Screen 3",
@@ -12169,12 +12518,13 @@
     "posterFile": "posters/t1269459.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 64,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Transformers: 40th Anniversary Event",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0351",
-   "title": "Hit man",
+   "title": "Hit Man",
    "date": "2024-05-24",
    "format": "Standard",
    "screen": "Screen 6",
@@ -12204,7 +12554,8 @@
     "posterFile": "posters/t974635.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 136215,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Hit Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12238,12 +12589,13 @@
     "posterFile": "posters/t627.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 778985,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Trainspotting",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0353",
-   "title": "Furiosa a mad max saga",
+   "title": "Furiosa: A Mad Max Saga",
    "date": "2024-05-29",
    "format": "IMAX",
    "screen": "IMAX",
@@ -12273,12 +12625,13 @@
     "posterFile": "posters/t786892.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 331798,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Furiosa: A Mad Max Saga",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0354",
-   "title": "Bad boys ride or die",
+   "title": "Bad Boys: Ride or Die",
    "date": "2024-06-07",
    "format": "IMAX",
    "screen": "IMAX",
@@ -12308,12 +12661,13 @@
     "posterFile": "posters/t573435.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 117985,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bad Boys: Ride or Die",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0355",
-   "title": "Star trek 3 the search for spock",
+   "title": "Star Trek III: The Search for Spock",
    "date": "2024-06-14",
    "format": "Standard",
    "screen": "Screen 2",
@@ -12344,12 +12698,13 @@
     "posterFile": "posters/t157.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 92128,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Trek III: The Search for Spock",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0356",
-   "title": "The bikeriders",
+   "title": "The Bikeriders",
    "date": "2024-06-21",
    "format": "Standard",
    "screen": "Screen 10",
@@ -12378,12 +12733,13 @@
     "posterFile": "posters/t1008409.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 80878,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Bikeriders",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0357",
-   "title": "Kinds of kindness",
+   "title": "Kinds of Kindness",
    "date": "2024-06-30",
    "format": "Standard",
    "screen": "Screen 10",
@@ -12412,12 +12768,13 @@
     "posterFile": "posters/t1029955.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 75381,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Kinds of Kindness",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0358",
-   "title": "Fly me to the moon",
+   "title": "Fly Me to the Moon",
    "date": "2024-07-04",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -12446,7 +12803,8 @@
     "posterFile": "posters/t956842.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 61112,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fly Me to the Moon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12480,7 +12838,8 @@
     "posterFile": "posters/t718821.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 202820,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Twisters",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12515,12 +12874,13 @@
     "posterFile": "posters/t1051891.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 30646,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Thelma",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0361",
-   "title": "Deadpool and wolverine",
+   "title": "Deadpool & Wolverine",
    "date": "2024-07-25",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -12550,12 +12910,13 @@
     "posterFile": "posters/t533535.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 605474,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Deadpool & Wolverine",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0362",
-   "title": "Deadpool and wolverine",
+   "title": "Deadpool & Wolverine",
    "date": "2024-07-30",
    "format": "Standard",
    "screen": "Screen 8",
@@ -12585,7 +12946,8 @@
     "posterFile": "posters/t533535.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 605474,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Deadpool & Wolverine",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12620,12 +12982,13 @@
     "posterFile": "posters/t365177.jpg",
     "imdbRating": 4.7,
     "imdbVotes": 61692,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Borderlands",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0364",
-   "title": "The crow (2024)",
+   "title": "The Crow (2024)",
    "date": "2024-08-23",
    "format": "Standard",
    "screen": "Screen 11",
@@ -12655,12 +13018,13 @@
     "posterFile": "posters/t957452.jpg",
     "imdbRating": 4.7,
     "imdbVotes": 43971,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Crow (2024)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0365",
-   "title": "The terminator 40th anniversary",
+   "title": "The Terminator (40th Anniversary)",
    "date": "2024-08-30",
    "format": "Standard",
    "screen": "Screen 8",
@@ -12690,12 +13054,13 @@
     "posterFile": "posters/t218.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 1026831,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Terminator (40th Anniversary)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0366",
-   "title": "The critic",
+   "title": "The Critic",
    "date": "2024-09-05",
    "format": "Unlimited Screening",
    "screen": "Screen 5",
@@ -12726,12 +13091,13 @@
     "posterFile": "posters/t992940.jpg",
     "imdbRating": 6,
     "imdbVotes": 6905,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Critic",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0367",
-   "title": "Beetlejuice bettlejuice",
+   "title": "Beetlejuice Beetlejuice",
    "date": "2024-09-07",
    "format": "IMAX",
    "screen": "IMAX",
@@ -12761,7 +13127,8 @@
     "posterFile": "posters/t917496.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 183732,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Beetlejuice Beetlejuice",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12796,7 +13163,8 @@
     "posterFile": "posters/t832964.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 37096,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Lee",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -12831,12 +13199,13 @@
     "posterFile": "posters/t592831.jpg",
     "imdbRating": 4.6,
     "imdbVotes": 43676,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Megalopolis",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0370",
-   "title": "The outrun",
+   "title": "The Outrun",
    "date": "2024-09-30",
    "format": "Standard",
    "screen": "Screen 4",
@@ -12864,12 +13233,13 @@
     "posterFile": "posters/t785542.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 23964,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Outrun",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0371",
-   "title": "Joker foilie a deux",
+   "title": "Joker: Folie à Deux",
    "date": "2024-10-04",
    "format": "Standard",
    "screen": "Screen 5",
@@ -12899,12 +13269,13 @@
     "posterFile": "posters/t889737.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 191356,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Joker: Folie à Deux",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0372",
-   "title": "Transformers one",
+   "title": "Transformers One",
    "date": "2024-10-07",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -12935,12 +13306,13 @@
     "posterFile": "posters/t698687.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 71071,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Transformers One",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0373",
-   "title": "The apprentice",
+   "title": "The Apprentice",
    "date": "2024-10-17",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -12968,12 +13340,13 @@
     "posterFile": "posters/t1182047.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 77421,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Apprentice",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0374",
-   "title": "Venom: the last dance",
+   "title": "Venom: The Last Dance",
    "date": "2024-10-25",
    "format": "IMAX",
    "screen": "IMAX",
@@ -13003,7 +13376,8 @@
     "posterFile": "posters/t912649.jpg",
     "imdbRating": 6,
     "imdbVotes": 168576,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Venom: The Last Dance",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13037,7 +13411,8 @@
     "posterFile": "posters/t1106739.jpg",
     "imdbRating": 7,
     "imdbVotes": 134281,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Juror #2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13073,12 +13448,13 @@
     "posterFile": "posters/t845781.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 163941,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Red One",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0377",
-   "title": "Piece by piece",
+   "title": "Piece by Piece",
    "date": "2024-11-08",
    "format": "Standard",
    "screen": "Screen 3",
@@ -13108,7 +13484,8 @@
     "posterFile": "posters/t1236419.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 8336,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Piece by Piece",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13142,7 +13519,8 @@
     "posterFile": "posters/t974576.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 292113,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Conclave",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13177,12 +13555,13 @@
     "posterFile": "posters/t896151.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 19453,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Blitz",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0380",
-   "title": "Gladiator 2",
+   "title": "Gladiator II",
    "date": "2024-11-15",
    "format": "IMAX",
    "screen": "IMAX",
@@ -13212,12 +13591,13 @@
     "posterFile": "posters/t558449.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 318653,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Gladiator II",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0381",
-   "title": "We live in time",
+   "title": "We Live in Time",
    "date": "2024-12-02",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -13246,7 +13626,8 @@
     "posterFile": "posters/t1100099.jpg",
     "imdbRating": 7,
     "imdbVotes": 77942,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "We Live in Time",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13280,7 +13661,8 @@
     "posterFile": "posters/t728949.jpg",
     "imdbRating": 5.5,
     "imdbVotes": 26355,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Nightbitch",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13314,7 +13696,8 @@
     "posterFile": "posters/t1187417.jpg",
     "imdbRating": 4.8,
     "imdbVotes": 6692,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rumours",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13349,12 +13732,13 @@
     "posterFile": "posters/t402431.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 260942,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wicked",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0385",
-   "title": "Kraven the hunter",
+   "title": "Kraven the Hunter",
    "date": "2024-12-14",
    "format": "Standard",
    "screen": "Screen 4",
@@ -13384,12 +13768,13 @@
     "posterFile": "posters/t539972.jpg",
     "imdbRating": 5.5,
     "imdbVotes": 90670,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Kraven the Hunter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0386",
-   "title": "Sonic the hedgehog 3",
+   "title": "Sonic the Hedgehog 3",
    "date": "2024-12-21",
    "format": "Standard",
    "screen": "Screen 10",
@@ -13420,12 +13805,13 @@
     "posterFile": "posters/t939243.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 86685,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sonic the Hedgehog 3",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0387",
-   "title": "Better man",
+   "title": "Better Man",
    "date": "2024-12-27",
    "format": "Standard",
    "screen": "Screen 3",
@@ -13454,12 +13840,13 @@
     "posterFile": "posters/t799766.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 48469,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Better Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0388",
-   "title": "A real pain",
+   "title": "A Real Pain",
    "date": "2025-01-08",
    "format": "Standard",
    "screen": "Screen 9",
@@ -13488,12 +13875,13 @@
     "posterFile": "posters/t1013850.jpg",
     "imdbRating": 7,
     "imdbVotes": 168391,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Real Pain",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0389",
-   "title": "A complete unknown",
+   "title": "A Complete Unknown",
    "date": "2025-01-17",
    "format": "Standard",
    "screen": "Screen 2",
@@ -13522,12 +13910,13 @@
     "posterFile": "posters/t661539.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 124605,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Complete Unknown",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0391",
-   "title": "Flight risk",
+   "title": "Flight Risk",
    "date": "2025-01-29",
    "format": "Standard",
    "screen": "Screen 5",
@@ -13556,12 +13945,13 @@
     "posterFile": "posters/t1126166.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 47995,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Flight Risk",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0393",
-   "title": "Crouching tiger, hidden dragon (25th anniversary)",
+   "title": "Crouching Tiger, Hidden Dragon (25th Anniversary)",
    "date": "2025-01-31",
    "format": "Standard",
    "screen": "Screen 8",
@@ -13591,12 +13981,13 @@
     "posterFile": "posters/t146.jpg",
     "imdbRating": 7.8,
     "imdbVotes": 299005,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Crouching Tiger, Hidden Dragon (25th Anniversary)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0394",
-   "title": "Saturday night (2025)",
+   "title": "Saturday Night (2025)",
    "date": "2025-02-01",
    "format": "Standard",
    "screen": "Screen 2",
@@ -13625,12 +14016,13 @@
     "posterFile": "posters/t1120911.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 40974,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Saturday Night (2025)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0395",
-   "title": "September 5th",
+   "title": "September 5",
    "date": "2025-02-03",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -13660,12 +14052,13 @@
     "posterFile": "posters/t1211472.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 40007,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "September 5",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0396",
-   "title": "Love hurts",
+   "title": "Love Hurts",
    "date": "2025-02-08",
    "format": "Standard",
    "screen": "Screen 6",
@@ -13695,12 +14088,13 @@
     "posterFile": "posters/t1226406.jpg",
     "imdbRating": 5.3,
     "imdbVotes": 19685,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Love Hurts",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0397",
-   "title": "The last showgirl",
+   "title": "The Last Showgirl",
    "date": "2025-02-10",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -13728,12 +14122,13 @@
     "posterFile": "posters/t1235499.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 23034,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Last Showgirl",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0398",
-   "title": "Captain America a brave new world",
+   "title": "Captain America: Brave New World",
    "date": "2025-02-14",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -13763,12 +14158,13 @@
     "posterFile": "posters/t822119.jpg",
     "imdbRating": 5.6,
     "imdbVotes": 199896,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Captain America: Brave New World",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0399",
-   "title": "Last breath",
+   "title": "Last Breath",
    "date": "2025-03-05",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -13797,7 +14193,8 @@
     "posterFile": "posters/t972533.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 39995,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Last Breath",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13832,12 +14229,13 @@
     "posterFile": "posters/t696506.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 274268,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mickey 17",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0401",
-   "title": "Marching powder",
+   "title": "Marching Powder",
    "date": "2025-03-09",
    "format": "Standard",
    "screen": "Screen 14",
@@ -13868,12 +14266,13 @@
     "posterFile": "posters/t1253003.jpg",
     "imdbRating": 5.3,
     "imdbVotes": 4359,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Marching Powder",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0402",
-   "title": "Black bag",
+   "title": "Black Bag",
    "date": "2025-03-14",
    "format": "Standard",
    "screen": "Screen 5",
@@ -13902,7 +14301,8 @@
     "posterFile": "posters/t1233575.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 101567,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Black Bag",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -13937,12 +14337,13 @@
     "posterFile": "posters/t1195506.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 99273,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Novocaine",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0404",
-   "title": "The alto knights",
+   "title": "The Alto Knights",
    "date": "2025-03-22",
    "format": "Standard",
    "screen": "Screen 6",
@@ -13971,12 +14372,13 @@
     "posterFile": "posters/t1013601.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 23523,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Alto Knights",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0405",
-   "title": "A working man",
+   "title": "A Working Man",
    "date": "2025-04-01",
    "format": "Standard",
    "screen": "Screen 5",
@@ -14006,12 +14408,13 @@
     "posterFile": "posters/t1197306.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 83961,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Working Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0406",
-   "title": "The penguin lessons",
+   "title": "The Penguin Lessons",
    "date": "2025-04-07",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -14039,12 +14442,13 @@
     "posterFile": "posters/t1086497.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 12766,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Penguin Lessons",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0407",
-   "title": "The amateur",
+   "title": "The Amateur",
    "date": "2025-04-11",
    "format": "IMAX",
    "screen": "IMAX",
@@ -14073,7 +14477,8 @@
     "posterFile": "posters/t1087891.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 105957,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Amateur",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14107,7 +14512,8 @@
     "posterFile": "posters/t1249213.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 62502,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Drop",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14141,12 +14547,13 @@
     "posterFile": "posters/t1241436.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 119534,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Warfare",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0410",
-   "title": "The accountant 2",
+   "title": "The Accountant²",
    "date": "2025-04-25",
    "format": "Standard",
    "screen": "Screen 8",
@@ -14176,12 +14583,13 @@
     "posterFile": "posters/t870028.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 139340,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Accountant²",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0411",
-   "title": "The Thunderbolts*",
+   "title": "Thunderbolts*",
    "date": "2025-05-01",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -14211,12 +14619,13 @@
     "posterFile": "posters/t986056.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 316923,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Thunderbolts*",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0412",
-   "title": "The surfer",
+   "title": "The Surfer",
    "date": "2025-05-06",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -14245,12 +14654,13 @@
     "posterFile": "posters/t1128655.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 23073,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Surfer",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0413",
-   "title": "Mission impossible the final reckoning",
+   "title": "Mission: Impossible - The Final Reckoning",
    "date": "2025-05-15",
    "format": "IMAX",
    "screen": "IMAX",
@@ -14280,12 +14690,13 @@
     "posterFile": "posters/t575265.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 245336,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mission: Impossible - The Final Reckoning",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0414",
-   "title": "The phoencian scheme",
+   "title": "The Phoenician Scheme",
    "date": "2025-05-23",
    "format": "Standard",
    "screen": "Screen 3",
@@ -14315,12 +14726,13 @@
     "posterFile": "posters/t1137350.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 75623,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Phoenician Scheme",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0415",
-   "title": "Karate kid legends",
+   "title": "Karate Kid: Legends",
    "date": "2025-05-28",
    "format": "Standard",
    "screen": "Screen 5",
@@ -14350,12 +14762,13 @@
     "posterFile": "posters/t1011477.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 51688,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Karate Kid: Legends",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0416",
-   "title": "The ballad of Wallis island",
+   "title": "The Ballad of Wallis Island",
    "date": "2025-05-31",
    "format": "Standard",
    "screen": "Screen 16",
@@ -14385,7 +14798,8 @@
     "posterFile": "posters/t1122099.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 26829,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Ballad of Wallis Island",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14420,12 +14834,13 @@
     "posterFile": "posters/t541671.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 166929,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ballerina",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0418",
-   "title": "How to train your dragon",
+   "title": "How to Train Your Dragon",
    "date": "2025-06-22",
    "format": "IMAX",
    "screen": "IMAX",
@@ -14456,12 +14871,13 @@
     "posterFile": "posters/t1087192.jpg",
     "imdbRating": 7.7,
     "imdbVotes": 144625,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "How to Train Your Dragon",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0419",
-   "title": "F1 the movie",
+   "title": "F1",
    "date": "2025-06-28",
    "format": "IMAX",
    "screen": "IMAX",
@@ -14490,12 +14906,13 @@
     "posterFile": "posters/t911430.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 404860,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "F1",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0420",
-   "title": "Jurassic world rebirth",
+   "title": "Jurassic World Rebirth",
    "date": "2025-07-02",
    "format": "Standard",
    "screen": "Screen 8",
@@ -14525,7 +14942,8 @@
     "posterFile": "posters/t1234821.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 209852,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Jurassic World Rebirth",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14560,7 +14978,8 @@
     "posterFile": "posters/t1061474.jpg",
     "imdbRating": 7,
     "imdbVotes": 457093,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Superman (2025)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14595,7 +15014,8 @@
     "posterFile": "posters/t1061474.jpg",
     "imdbRating": 7,
     "imdbVotes": 457093,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Superman (2025)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14629,12 +15049,13 @@
     "posterFile": "posters/t1136867.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 110264,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Materialists",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0424",
-   "title": "The fantastic four: first steps",
+   "title": "The Fantastic 4: First Steps",
    "date": "2025-07-24",
    "format": "IMAX",
    "screen": "IMAX",
@@ -14664,12 +15085,13 @@
     "posterFile": "posters/t617126.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 303427,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Fantastic 4: First Steps",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0425",
-   "title": "The naked gun",
+   "title": "The Naked Gun",
    "date": "2025-08-01",
    "format": "Standard",
    "screen": "Screen 5",
@@ -14699,12 +15121,13 @@
     "posterFile": "posters/t1035259.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 138301,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Naked Gun",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0426",
-   "title": "The life of chuck",
+   "title": "The Life of Chuck",
    "date": "2025-08-11",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -14733,7 +15156,8 @@
     "posterFile": "posters/t842924.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 82488,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Life of Chuck",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14768,7 +15192,8 @@
     "posterFile": "posters/t1007734.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 108417,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Nobody 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14803,7 +15228,8 @@
     "posterFile": "posters/t648878.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 67982,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Eddington",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -14838,12 +15264,13 @@
     "posterFile": "posters/t1245993.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 93397,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Caught Stealing",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0430",
-   "title": "The roses",
+   "title": "The Roses",
    "date": "2025-08-30",
    "format": "Standard",
    "screen": "Screen 3",
@@ -14873,12 +15300,13 @@
     "posterFile": "posters/t1267905.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 64481,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Roses",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0431",
-   "title": "Honey don't",
+   "title": "Honey Don't!",
    "date": "2025-09-01",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -14908,12 +15336,13 @@
     "posterFile": "posters/t1149504.jpg",
     "imdbRating": 5.3,
     "imdbVotes": 31842,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Honey Don't!",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0432",
-   "title": "Spinal Tap 2 the end continues",
+   "title": "Spinal Tap II: The End Continues",
    "date": "2025-09-14",
    "format": "Standard",
    "screen": "Screen 3",
@@ -14942,12 +15371,13 @@
     "posterFile": "posters/t975225.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 10551,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spinal Tap II: The End Continues",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0433",
-   "title": "A big bold beautiful journey",
+   "title": "A Big Bold Beautiful Journey",
    "date": "2025-09-19",
    "format": "Standard",
    "screen": "Screen 5",
@@ -14977,12 +15407,13 @@
     "posterFile": "posters/t1241921.jpg",
     "imdbRating": 6,
     "imdbVotes": 24607,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Big Bold Beautiful Journey",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0434",
-   "title": "I swear",
+   "title": "I Swear",
    "date": "2025-09-22",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -15011,12 +15442,13 @@
     "posterFile": "posters/t1317149.jpg",
     "imdbRating": 8.3,
     "imdbVotes": 76954,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "I Swear",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0435",
-   "title": "One battle after another",
+   "title": "One Battle After Another",
    "date": "2025-09-26",
    "format": "IMAX",
    "screen": "IMAX",
@@ -15046,7 +15478,8 @@
     "posterFile": "posters/t1054867.jpg",
     "imdbRating": 7.6,
     "imdbVotes": 461412,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "One Battle After Another",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15079,7 +15512,8 @@
     "posterFile": "posters/t1283320.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 5396,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Urchin",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15113,7 +15547,8 @@
     "posterFile": "posters/t1235746.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 25675,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Dead of Winter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15148,12 +15583,13 @@
     "posterFile": "posters/t760329.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 79517,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Smashing Machine (2025)",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0439",
-   "title": "Tron: Ares",
+   "title": "TRON: Ares",
    "date": "2025-10-12",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -15183,7 +15619,8 @@
     "posterFile": "posters/t533533.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 89123,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "TRON: Ares",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15218,12 +15655,13 @@
     "posterFile": "posters/t1242419.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 92500,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Roofman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0441",
-   "title": "Good fortune",
+   "title": "Good Fortune",
    "date": "2025-10-18",
    "format": "Standard",
    "screen": "Screen 16",
@@ -15252,12 +15690,13 @@
     "posterFile": "posters/t1114967.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 59565,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Good Fortune",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0442",
-   "title": "Springsteen: deliver me from nowhere",
+   "title": "Springsteen: Deliver Me from Nowhere",
    "date": "2025-10-25",
    "format": "Standard",
    "screen": "Screen 4",
@@ -15286,7 +15725,8 @@
     "posterFile": "posters/t1230368.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 30161,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Springsteen: Deliver Me from Nowhere",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15321,12 +15761,13 @@
     "posterFile": "posters/t701387.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 237209,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bugonia",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0444",
-   "title": "Running Man",
+   "title": "The Running Man",
    "date": "2025-11-12",
    "format": "IMAX",
    "screen": "IMAX",
@@ -15356,12 +15797,13 @@
     "posterFile": "posters/t798645.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 129068,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Running Man",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0445",
-   "title": "Now you see me,now you dont",
+   "title": "Now You See Me: Now You Don't",
    "date": "2025-11-16",
    "format": "Standard",
    "screen": "Screen 8",
@@ -15390,12 +15832,13 @@
     "posterFile": "posters/t425274.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 83986,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Now You See Me: Now You Don't",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0446",
-   "title": "Wicked for Good",
+   "title": "Wicked: For Good",
    "date": "2025-11-24",
    "format": "Standard",
    "screen": "Screen 5",
@@ -15425,7 +15868,8 @@
     "posterFile": "posters/t967941.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 76889,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wicked: For Good",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15460,7 +15904,8 @@
     "posterFile": "posters/t1259102.jpg",
     "imdbRating": 6.9,
     "imdbVotes": 71619,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Eternity",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15494,12 +15939,13 @@
     "posterFile": "posters/t1287322.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 19974,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Christy",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0449",
-   "title": "Kill Bill: the whole bloody affair",
+   "title": "Kill Bill: The Whole Bloody Affair",
    "date": "2025-12-05",
    "format": "Standard",
    "screen": "Screen 12",
@@ -15528,7 +15974,8 @@
     "posterFile": "posters/t414419.jpg",
     "imdbRating": 8.7,
     "imdbVotes": 72136,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Kill Bill: The Whole Bloody Affair",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15561,12 +16008,13 @@
     "posterFile": "posters/t1175174.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 18350,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fackham Hall",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0451",
-   "title": "Ella Mccay",
+   "title": "Ella McCay",
    "date": "2025-12-14",
    "format": "Standard",
    "screen": "Screen 10",
@@ -15595,7 +16043,8 @@
     "posterFile": "posters/t1206008.jpg",
     "imdbRating": 5.2,
     "imdbVotes": 7592,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Ella McCay",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15629,12 +16078,13 @@
     "posterFile": "posters/t1078581.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 4052,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Giant",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0453",
-   "title": "Avatar fire and ash",
+   "title": "Avatar: Fire and Ash",
    "date": "2025-12-19",
    "format": "IMAX 3D",
    "screen": "IMAX",
@@ -15664,7 +16114,8 @@
     "posterFile": "posters/t83533.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 221488,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Avatar: Fire and Ash",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15698,12 +16149,13 @@
     "posterFile": "posters/t1368166.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 217391,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Housemaid",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0455",
-   "title": "Marry Supreme",
+   "title": "Marty Supreme",
    "date": "2025-12-26",
    "format": "Standard",
    "screen": "Screen 11",
@@ -15732,7 +16184,8 @@
     "posterFile": "posters/t1317288.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 233345,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Marty Supreme",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15765,12 +16218,13 @@
     "posterFile": "posters/t1124566.jpg",
     "imdbRating": 7.7,
     "imdbVotes": 94542,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Sentimental Value",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0457",
-   "title": "Song sung blue",
+   "title": "Song Sung Blue",
    "date": "2026-01-04",
    "format": "Standard",
    "screen": "Screen 3",
@@ -15800,7 +16254,8 @@
     "posterFile": "posters/t1371185.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 34836,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Song Sung Blue",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15834,7 +16289,8 @@
     "posterFile": "posters/t1208348.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 70346,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Rental Family",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -15870,12 +16326,13 @@
     "posterFile": "posters/t1236153.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 86009,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mercy",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0460",
-   "title": "H is for hawk",
+   "title": "H Is for Hawk",
    "date": "2026-01-25",
    "format": "Standard",
    "screen": "Screen 16",
@@ -15903,12 +16360,13 @@
     "posterFile": "posters/t1243006.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 3044,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "H Is for Hawk",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0461",
-   "title": "Is this thing on?",
+   "title": "Is This Thing On?",
    "date": "2026-01-26",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -15938,13 +16396,14 @@
     "posterFile": "posters/t1140498.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 21170,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Is This Thing On?",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
+   "id": "m0390",
    "date": "2026-01-28",
    "format": "Standard",
-   "id": "m0390",
    "notes": "",
    "rating": null,
    "screen": "Screen 13",
@@ -15975,13 +16434,14 @@
     "posterFile": "posters/t1322692.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 3801,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Saipan",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
+   "id": "m0392",
    "date": "2026-01-30",
    "format": "Standard",
-   "id": "m0392",
    "notes": "",
    "rating": null,
    "screen": "Screen 4",
@@ -16013,7 +16473,8 @@
     "posterFile": "posters/t1290821.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 52934,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Shelter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16048,12 +16509,13 @@
     "posterFile": "posters/t1198994.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 166172,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Send Help",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0463",
-   "title": "Wastemen",
+   "title": "Wasteman",
    "date": "2026-02-11",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -16083,13 +16545,14 @@
     "posterFile": "posters/t1307373.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 11497,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wasteman",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
+   "id": "m0464",
    "date": "2026-02-13",
    "format": "IMAX",
-   "id": "m0464",
    "notes": "",
    "rating": null,
    "screen": "IMAX",
@@ -16120,12 +16583,13 @@
     "posterFile": "posters/t1171145.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 102002,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Crime 101",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0465",
-   "title": "Good luck, have fun, don't die",
+   "title": "Good Luck, Have Fun, Don't Die",
    "date": "2026-02-20",
    "format": "Standard",
    "screen": "Screen 10",
@@ -16156,12 +16620,13 @@
     "posterFile": "posters/t1119449.jpg",
     "imdbRating": 7,
     "imdbVotes": 89811,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Good Luck, Have Fun, Don't Die",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0466",
-   "title": "How to make a killing",
+   "title": "How to Make a Killing",
    "date": "2026-03-02",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -16191,12 +16656,13 @@
     "posterFile": "posters/t467905.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 50424,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "How to Make a Killing",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0467",
-   "title": "Mothers pride",
+   "title": "Mother's Pride",
    "date": "2026-03-08",
    "format": "Standard",
    "screen": "Screen 5",
@@ -16225,12 +16691,13 @@
     "posterFile": "posters/t1418901.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 2104,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mother's Pride",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0468",
-   "title": "Project hail mary",
+   "title": "Project Hail Mary",
    "date": "2026-03-14",
    "format": "IMAX",
    "screen": "IMAX",
@@ -16259,12 +16726,13 @@
     "posterFile": "posters/t687163.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 615736,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Project Hail Mary",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0469",
-   "title": "The good boy",
+   "title": "The Good Boy",
    "date": "2026-03-16",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -16294,7 +16762,8 @@
     "posterFile": "posters/t1381027.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 21856,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Good Boy",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16327,12 +16796,13 @@
     "posterFile": "posters/t1337562.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 19296,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Splitsville",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0471",
-   "title": "Super Mario Galaxy",
+   "title": "The Super Mario Galaxy Movie",
    "date": "2026-04-01",
    "format": "Standard",
    "screen": "Screen 8",
@@ -16364,12 +16834,13 @@
     "posterFile": "posters/t1226863.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 81131,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Super Mario Galaxy Movie",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0472",
-   "title": "California schemin'",
+   "title": "California Schemin'",
    "date": "2026-04-13",
    "format": "Standard",
    "screen": "Screen 13",
@@ -16399,7 +16870,8 @@
     "posterFile": "posters/t1193550.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 1730,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "California Schemin'",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16434,12 +16906,13 @@
     "posterFile": "posters/t1242265.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 21555,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Fuze",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0474",
-   "title": "The sheep detectives",
+   "title": "The Sheep Detectives",
    "date": "2026-05-02",
    "format": "Standard",
    "screen": "Screen 10",
@@ -16469,7 +16942,8 @@
     "posterFile": "posters/t1301421.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 129784,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Sheep Detectives",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16503,12 +16977,13 @@
     "posterFile": "posters/t936075.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 203214,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Michael",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0476",
-   "title": "The devil wears prada 2",
+   "title": "The Devil Wears Prada 2",
    "date": "2026-05-04",
    "format": "Standard",
    "screen": "Screen 6",
@@ -16537,12 +17012,13 @@
     "posterFile": "posters/t1314481.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 126303,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Devil Wears Prada 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0477",
-   "title": "Mortal Kombat 2",
+   "title": "Mortal Kombat II",
    "date": "2026-05-09",
    "format": "IMAX",
    "screen": "IMAX",
@@ -16572,7 +17048,8 @@
     "posterFile": "posters/t931285.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 99106,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mortal Kombat II",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16607,7 +17084,8 @@
     "posterFile": "posters/t1242332.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 41317,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Normal",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16641,7 +17119,8 @@
     "posterFile": "posters/t1400357.jpg",
     "imdbRating": 6.8,
     "imdbVotes": 7416,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Christophers",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16676,7 +17155,8 @@
     "posterFile": "posters/t1228710.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 128527,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Mandalorian and Grogu",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16711,12 +17191,13 @@
     "posterFile": "posters/t1340206.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 43823,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Tuner",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0482",
-   "title": "Power Ballard",
+   "title": "Power Ballad",
    "date": "2026-05-31",
    "format": "Standard",
    "screen": "Screen 15",
@@ -16746,12 +17227,13 @@
     "posterFile": "posters/t1284016.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 10625,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Power Ballad",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0483",
-   "title": "Masters of the universe",
+   "title": "Masters of the Universe",
    "date": "2026-06-03",
    "format": "Standard",
    "screen": "Screen 8",
@@ -16781,7 +17263,8 @@
     "posterFile": "posters/t454639.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 136223,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Masters of the Universe",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16815,12 +17298,13 @@
     "posterFile": "posters/t1245859.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 1803,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Savage House",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0485",
-   "title": "Disclosure day",
+   "title": "Disclosure Day",
    "date": "2026-06-10",
    "format": "Standard",
    "screen": "Screen 8",
@@ -16849,7 +17333,8 @@
     "posterFile": "posters/t1275779.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 189588,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Disclosure Day",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16884,7 +17369,8 @@
     "posterFile": "posters/t1081003.jpg",
     "imdbRating": 5.8,
     "imdbVotes": 125274,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Supergirl",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -16919,12 +17405,13 @@
     "posterFile": "posters/t950028.jpg",
     "imdbRating": 7.4,
     "imdbVotes": 112726,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Invite",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0488",
-   "title": "The odyssey",
+   "title": "The Odyssey",
    "date": "2026-07-18",
    "format": "IMAX",
    "screen": "IMAX",
@@ -16954,12 +17441,13 @@
     "posterFile": "posters/t1368337.jpg",
     "imdbRating": 8.3,
     "imdbVotes": 608648,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Odyssey",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0489",
-   "title": "Spiderman: Brand new day",
+   "title": "Spider-Man: Brand New Day",
    "date": "2026-07-29",
    "format": "Standard",
    "screen": "Screen 5",
@@ -16989,12 +17477,13 @@
     "posterFile": "posters/t969681.jpg",
     "imdbRating": 7.9,
     "imdbVotes": 406172,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Spider-Man: Brand New Day",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0490",
-   "title": "The end of oak street",
+   "title": "The End of Oak Street",
    "date": "2026-08-16",
    "format": "Standard",
    "screen": "Screen 2",
@@ -17024,7 +17513,8 @@
     "posterFile": "posters/t1101383.jpg",
     "imdbRating": 6.1,
     "imdbVotes": 119112,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The End of Oak Street",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -17058,12 +17548,13 @@
     "posterFile": "posters/t1288445.jpg",
     "imdbRating": 5.7,
     "imdbVotes": 28847,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Mutiny",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0492",
-   "title": "Coyote vs acme",
+   "title": "Coyote vs. Acme",
    "date": "2026-08-23",
    "format": "Standard",
    "screen": "Screen 5",
@@ -17094,12 +17585,13 @@
     "posterFile": "posters/t1204680.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 54922,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Coyote vs. Acme",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0493",
-   "title": "One night only",
+   "title": "One Night Only",
    "date": "2026-08-24",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -17128,12 +17620,13 @@
     "posterFile": "posters/t1433367.jpg",
     "imdbRating": 6,
     "imdbVotes": 20000,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "One Night Only",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0494",
-   "title": "The dog stars",
+   "title": "The Dog Stars",
    "date": "2026-08-29",
    "format": "Standard",
    "screen": "Screen 10",
@@ -17163,12 +17656,13 @@
     "posterFile": "posters/t1384216.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 38740,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Dog Stars",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0495",
-   "title": "The death of Robin hood",
+   "title": "The Death of Robin Hood",
    "date": "2026-09-02",
    "format": "Standard",
    "screen": "Screen 4",
@@ -17198,12 +17692,13 @@
     "posterFile": "posters/t1284465.jpg",
     "imdbRating": 6,
     "imdbVotes": 28636,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Death of Robin Hood",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0496",
-   "title": "Star trek iv: the voyage home",
+   "title": "Star Trek IV: The Voyage Home",
    "date": "2026-09-04",
    "format": "Standard",
    "screen": "Screen 5",
@@ -17232,12 +17727,13 @@
     "posterFile": "posters/t168.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 98288,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Star Trek IV: The Voyage Home",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0497",
-   "title": "Gail Daughtry And The Celebrity Sex Pass",
+   "title": "Gail Daughtry and the Celebrity Sex Pass",
    "date": "2026-09-07",
    "format": "Standard",
    "screen": "Screen 14",
@@ -17265,7 +17761,8 @@
     "posterFile": "posters/t1476682.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 7112,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Gail Daughtry and the Celebrity Sex Pass",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -17300,7 +17797,8 @@
     "posterFile": "posters/t1318413.jpg",
     "imdbRating": 7.3,
     "imdbVotes": 45853,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Pressure",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -17335,12 +17833,13 @@
     "posterFile": "posters/t1377237.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 23819,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Runner",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0500",
-   "title": "Transformers the movie 40th anniversary",
+   "title": "Transformers: The Movie (40th Anniversary)",
    "date": "2026-09-18",
    "format": "Standard",
    "screen": "Screen 2",
@@ -17372,12 +17871,13 @@
     "posterFile": "posters/t1857.jpg",
     "imdbRating": 7.2,
     "imdbVotes": 46057,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Transformers: The Movie (40th Anniversary)",
+    "checkedAt": "2026-12-04T18:49:02.175Z"
    }
   },
   {
    "id": "m0501",
-   "title": "Bad apples",
+   "title": "Bad Apples",
    "date": "2026-09-23",
    "format": "Standard",
    "screen": "Screen 15",
@@ -17406,12 +17906,13 @@
     "posterFile": "posters/t1198654.jpg",
     "imdbRating": 6.7,
     "imdbVotes": 9996,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Bad Apples",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0502",
-   "title": "Heart of the beast",
+   "title": "Heart of the Beast",
    "date": "2026-09-28",
    "format": "Standard",
    "screen": "Screen 5",
@@ -17440,7 +17941,8 @@
     "posterFile": "posters/t1263337.jpg",
     "imdbRating": 7.1,
     "imdbVotes": 73238,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Heart of the Beast",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
@@ -17475,12 +17977,13 @@
     "posterFile": "posters/t1248832.jpg",
     "imdbRating": 7.5,
     "imdbVotes": 49371,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Digger",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0504",
-   "title": "The social reckoning",
+   "title": "The Social Reckoning",
    "date": "2026-10-12",
    "format": "Standard",
    "screen": "Screen 6",
@@ -17509,12 +18012,13 @@
     "posterFile": "posters/t1281331.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 16020,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Social Reckoning",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0505",
-   "title": "Street fighter 2026",
+   "title": "Street Fighter",
    "date": "2026-10-18",
    "format": "IMAX",
    "screen": "IMAX",
@@ -17543,12 +18047,13 @@
     "posterFile": "posters/t1153576.jpg",
     "imdbRating": 5.9,
     "imdbVotes": 31463,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Street Fighter",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0506",
-   "title": "The Sixty-Year Mission: Star Trek",
+   "title": "The Sixty Year Mission: How Star Trek Changed Television and the World",
    "date": "2026-10-21",
    "format": "Event",
    "screen": "Screen 2",
@@ -17576,12 +18081,13 @@
     "posterFile": "posters/t1746535.jpg",
     "imdbRating": 8.3,
     "imdbVotes": 28,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "The Sixty Year Mission: How Star Trek Changed Television and the World",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0507",
-   "title": "Klara and the sun",
+   "title": "Klara and the Sun",
    "date": "2026-10-28",
    "format": "Standard",
    "screen": "Screen 16",
@@ -17610,12 +18116,13 @@
     "posterFile": "posters/t858035.jpg",
     "imdbRating": 6.4,
     "imdbVotes": 3059,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Klara and the Sun",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0508",
-   "title": "Wild horse nine",
+   "title": "Wild Horse Nine",
    "date": "2026-11-02",
    "format": "Unlimited Screening",
    "screen": "Screen 12",
@@ -17645,24 +18152,50 @@
     "posterFile": "posters/t891621.jpg",
     "imdbRating": 8.1,
     "imdbVotes": 32237,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Wild Horse Nine",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0509",
-   "title": "Prime time",
+   "title": "Primetime",
    "date": "2026-11-04",
    "format": "Standard",
    "screen": "Screen 2",
    "seat": "H11",
+   "imdb": "",
    "info": {
-    "status": "none",
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "status": "matched",
+    "tmdbId": 1375441,
+    "imdbId": "tt34206385",
+    "matchedTitle": "Primetime",
+    "year": 2026,
+    "runtime": 110,
+    "genres": [
+     "Thriller",
+     "Drama",
+     "Crime"
+    ],
+    "director": "Lance Oppenheim",
+    "cast": [
+     "Robert Pattinson",
+     "Merritt Wever",
+     "Skyler Gisondo",
+     "Matthew Maher",
+     "Phoebe Bridgers"
+    ],
+    "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+    "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+    "posterFile": "posters/t1375441.jpg",
+    "imdbRating": 6.8,
+    "imdbVotes": 55236,
+    "title": "Primetime",
+    "checkedAt": "2026-12-04T18:48:33.802Z"
    }
   },
   {
    "id": "m0510",
-   "title": "I play rocky",
+   "title": "I Play Rocky",
    "date": "2026-11-07",
    "format": "Standard",
    "screen": "Screen 5",
@@ -17691,12 +18224,13 @@
     "posterFile": "posters/t1286656.jpg",
     "imdbRating": 8.2,
     "imdbVotes": 16715,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "I Play Rocky",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0511",
-   "title": "How to rob a bank",
+   "title": "How to Rob a Bank",
    "date": "2026-11-14",
    "format": "Standard",
    "screen": "Screen 3",
@@ -17726,12 +18260,13 @@
     "posterFile": "posters/t1437511.jpg",
     "imdbRating": 6.5,
     "imdbVotes": 6000,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "How to Rob a Bank",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0512",
-   "title": "A talent for murder",
+   "title": "A Talent for Murder",
    "date": "2026-11-16",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -17761,12 +18296,13 @@
     "posterFile": "posters/t1084409.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 3414,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "A Talent for Murder",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0513",
-   "title": "Your mother your mother your mother",
+   "title": "Your Mother Your Mother Your Mother",
    "date": "2026-11-22",
    "format": "Standard",
    "screen": "Screen 11",
@@ -17796,12 +18332,13 @@
     "posterFile": "posters/t1437396.jpg",
     "imdbRating": 6.6,
     "imdbVotes": 10998,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Your Mother Your Mother Your Mother",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0514",
-   "title": "Focker in-law",
+   "title": "Focker In-Law",
    "date": "2026-11-25",
    "format": "Standard",
    "screen": "Screen 8",
@@ -17830,12 +18367,13 @@
     "posterFile": "posters/t1400336.jpg",
     "imdbRating": 6.3,
     "imdbVotes": 6393,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Focker In-Law",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0515",
-   "title": "Paper tiger",
+   "title": "Paper Tiger",
    "date": "2026-11-28",
    "format": "Unlimited Screening",
    "screen": "Screen 8",
@@ -17865,12 +18403,13 @@
     "posterFile": "posters/t1381273.jpg",
     "imdbRating": 7,
     "imdbVotes": 4606,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Paper Tiger",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0516",
-   "title": "You can see everything",
+   "title": "You Can See Everything",
    "date": "2026-12-03",
    "format": "Standard",
    "screen": "Screen 15",
@@ -17898,12 +18437,13 @@
     "posterFile": "posters/t1765072.jpg",
     "imdbRating": 8.7,
     "imdbVotes": 69706,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "You Can See Everything",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   },
   {
    "id": "m0517",
-   "title": "Violent night 2",
+   "title": "Violent Night 2",
    "date": "2026-12-04",
    "format": "Standard",
    "screen": "Screen 11",
@@ -17932,7 +18472,8 @@
     "posterFile": "posters/t1078446.jpg",
     "imdbRating": 6.2,
     "imdbVotes": 167,
-    "checkedAt": "2026-12-04T18:05:25.140Z"
+    "title": "Violent Night 2",
+    "checkedAt": "2026-12-04T18:48:18.146Z"
    }
   }
  ]

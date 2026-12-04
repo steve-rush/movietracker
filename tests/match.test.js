@@ -57,3 +57,21 @@ test('IMDb links and details survive the log form, CSV and snapshots', () => {
   const csv = Movies.importCSV(Movies.exportCSV([m]), []).movies[0];
   assert.equal(csv.imdb, 'tt0137523');
 });
+
+test('displayTitle fixes typos, prefers the UK title nearest what was typed, keeps re-release tags', () => {
+  assert.equal(M.displayTitle('Tenant', ['Tenet']), 'Tenet');
+  assert.equal(M.displayTitle('Marry Supreme', ['Marty Supreme']), 'Marty Supreme');
+  assert.equal(M.displayTitle('Lotr fellowship of the ring', ['The Lord of the Rings: The Fellowship of the Ring']),
+    'The Lord of the Rings: The Fellowship of the Ring');
+  assert.equal(M.displayTitle('Fight club 25th anniversary', ['Fight Club']), 'Fight Club (25th Anniversary)');
+  assert.equal(M.displayTitle('Training day 4k restoration', ['Training Day']), 'Training Day (4K Restoration)');
+  assert.equal(M.displayTitle('Dune (2021) rerelease', ['Dune']), 'Dune (Re-release)');
+  assert.equal(M.displayTitle('The crow (2024)', ['The Crow']), 'The Crow (2024)');
+  assert.equal(M.displayTitle('Le Mans \'66!', ['Ford v Ferrari', 'Le Mans \'66']), 'Le Mans \'66');
+  assert.equal(M.displayTitle('A Simple Favour', ['A Simple Favor', 'A Simple Favour']), 'A Simple Favour');
+  assert.equal(M.displayTitle('Anything', []), 'Anything');
+  assert.deepEqual(M.ukTitles({ alternative_titles: { titles: [
+    { iso_3166_1: 'GB', title: 'Transformers - The Movie', type: '' },
+    { iso_3166_1: 'GB', title: 'Working title', type: 'working title' },
+    { iso_3166_1: 'US', title: 'Elsewhere', type: '' }] } }), ['Transformers: The Movie']);
+});
