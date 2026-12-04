@@ -1,0 +1,55 @@
+# Publishes a read-only copy of the tracker to GitHub Pages whenever data/movies.json
+# (the snapshot exported from the Claude artifact) changes on main.
+# Only the app files and the snapshot are published, never anything else in the repository.
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/movies.json
+      - index.html
+      - css/**
+      - js/**
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for a snapshot
+        run: |
+          if [ ! -f data/movies.json ]; then
+            echo "::error::data/movies.json is missing. Export it from the artifact (Data > Publish to GitHub Pages) first."
+            exit 1
+          fi
+          node -e "const d=require('./data/movies.json'); if(!Array.isArray(d.movies)) throw new Error('movies.json has no movies array'); console.log(d.movies.length + ' films')"
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data
+          cp -r index.html css js _site/
+          cp data/movies.json _site/data/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
