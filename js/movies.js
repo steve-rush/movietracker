@@ -112,6 +112,12 @@
     return d + '/' + m + '/' + y;
   }
 
+  /* An IMDb title ID (tt1234567) from an ID or an IMDb link, or ''. */
+  function imdbIdFrom(s) {
+    const m = String(s || '').match(/\btt\d{6,10}\b/);
+    return m ? m[0] : '';
+  }
+
   function newId() {
     if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
     return 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
@@ -121,7 +127,7 @@
   function makeMovie(input) {
     const rawTitle = input.title || '';
     const rating = Number(input.rating);
-    return {
+    return {  // film details looked up by Claude (tools/enrich.js) travel in `info`
       id: input.id || newId(),
       title: cleanTitle(rawTitle),
       date: parseDate(input.date) || '',
@@ -130,7 +136,9 @@
       seat: normaliseSeat(input.seat),
       time: cleanText(input.time || ''),
       rating: rating >= 1 && rating <= 5 ? Math.round(rating) : null,
-      notes: cleanText(input.notes || '')
+      notes: cleanText(input.notes || ''),
+      imdb: imdbIdFrom(input.imdb),
+      ...(input.info && typeof input.info === 'object' ? { info: input.info } : {})
     };
   }
 
@@ -161,7 +169,7 @@
     const list = Array.isArray(data) ? data : (data && data.movies) || [];
     const rows = list.map(m => ({
       Movie: m.title, Date: m.date, Type: m.format, Screen: m.screen, Seat: m.seat,
-      Time: m.time, Rating: m.rating, Notes: m.notes
+      Time: m.time, Rating: m.rating, Notes: m.notes, IMDb: m.imdb, info: m.info
     }));
     const result = importRows(rows, existing);
     result.settings = !Array.isArray(data) && data ? data.settings : undefined;
@@ -192,7 +200,9 @@
         seat: pick(row, ['seat']),
         time: pick(row, ['time']),
         rating: pick(row, ['rating']),
-        notes: pick(row, ['notes'])
+        notes: pick(row, ['notes']),
+        imdb: pick(row, ['imdb']),
+        info: row.info
       });
       if (!m.date) {
         skipped.push({ line, reason: 'Unreadable date "' + cleanText(dateRaw) + '" for ' + m.title });
@@ -222,11 +232,11 @@
   }
 
   function exportCSV(movies) {
-    const header = ['Movie', 'Date', 'Type', 'Screen', 'Seat', 'Month', 'Year', 'Time', 'Rating', 'Notes'];
+    const header = ['Movie', 'Date', 'Type', 'Screen', 'Seat', 'Month', 'Year', 'Time', 'Rating', 'Notes', 'IMDb'];
     const rows = sortByDate(movies).map(m => {
       const [y, mo] = m.date.split('-');
       return [m.title, formatDateUK(m.date), m.format, m.screen, m.seat,
-        MONTHS[Number(mo) - 1], y, m.time, m.rating || '', m.notes];
+        MONTHS[Number(mo) - 1], y, m.time, m.rating || '', m.notes, m.imdb || (m.info && m.info.imdbId) || ''];
     });
     return CSV.stringify([header].concat(rows));
   }
@@ -239,7 +249,7 @@
   const Movies = {
     FORMATS, MONTHS, cleanText, cleanTitle, titleKey, normaliseFormat, normaliseScreen,
     normaliseSeat, seatRow, parseDate, toISO, formatDateUK, makeMovie, importCSV, importJSON, exportCSV,
-    sortByDate, daysBetween, sameViewing, newId
+    sortByDate, daysBetween, sameViewing, newId, imdbIdFrom
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Movies;
   else root.Movies = Movies;

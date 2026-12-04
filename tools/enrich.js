@@ -1,0 +1,221 @@
+#!/usr/bin/env node
+/*
+ * Look up details for films from TMDB, with IMDb ratings from IMDb's datasets.
+ *
+ *   NODE_USE_ENV_PROXY=1 node tools/enrich.js films.json out-dir [overrides.json] [--details data/details.json]
+ *
+ * With --details, films whose entry there is current are skipped, and new results are merged
+ * into that file (the artifact reads it; entries carry forTitle/forImdb so a renamed film is
+ * looked up again).
+ *
+ * films.json   [{ id, title, date, imdb? }, ...]  (or a movies.json snapshot)
+ * overrides    { "<film id>": <tmdb id> | "tt1234567" | null }  null = no match
+ * Writes out-dir/enriched.json ({ id: info }), out-dir/review.md and
+ * out-dir/posters/t<tmdbId>.jpg. The TMDB key is added by the network proxy;
+ * set TMDB_TOKEN to send one yourself.
+ */
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+const readline = require('readline');
+const { Readable } = require('stream');
+const M = require('./match.js');
+
+const API = 'https://api.themoviedb.org/3';
+const IMG = 'https://image.tmdb.org/t/p/w185';
+const RATINGS = 'https://datasets.imdbws.com/title.ratings.tsv.gz';
+
+const argv = process.argv.slice(2);
+const di = argv.indexOf('--details');
+const detailsFile = di >= 0 ? argv.splice(di, 2)[1] : '';
+const [filmsFile, outDir, overridesFile] = argv;
+if (!filmsFile || !outDir) {
+  console.error('usage: node tools/enrich.js films.json out-dir [overrides.json]');
+  process.exit(1);
+}
+
+const headers = { accept: 'application/json' };
+if (process.env.TMDB_TOKEN) headers.authorization = 'Bearer ' + process.env.TMDB_TOKEN;
+
+async function get(url, tries = 4) {
+  for (let i = 0; ; i++) {
+    const res = await fetch(url, { headers });
+    if (res.ok) return res.json();
+    if ((res.status === 429 || res.status >= 500) && i < tries) {
+      await sleep(1000 * (i + 1));
+      continue;
+    }
+    throw new Error(res.status + ' for ' + url.replace(API, ''));
+  }
+}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function pool(items, n, fn) {
+  let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => {
+    while (i < items.length) { const k = i++; await fn(items[k], k); }
+  }));
+}
+
+function imdbId(s) {
+  const m = String(s || '').match(/tt\d{6,10}/);
+  return m ? m[0] : '';
+}
+
+const searchCache = new Map();
+async function search(query, year) {
+  const k = query.toLowerCase() + '|' + (year || '');
+  if (!searchCache.has(k)) {
+    const p = get(API + '/search/movie?include_adult=false&query=' + encodeURIComponent(query) +
+      (year ? '&year=' + year : '')).then(d => d.results || []);
+    searchCache.set(k, p);
+  }
+  return searchCache.get(k);
+}
+
+const detailCache = new Map();
+function details(tmdbId) {
+  if (!detailCache.has(tmdbId)) {
+    detailCache.set(tmdbId, get(API + '/movie/' + tmdbId + '?append_to_response=credits,external_ids'));
+  }
+  return detailCache.get(tmdbId);
+}
+
+async function findByImdb(tt) {
+  const d = await get(API + '/find/' + tt + '?external_source=imdb_id');
+  return (d.movie_results || [])[0] || null;
+}
+
+/* Work out the TMDB film for one viewing. */
+async function match(film, override) {
+  const hints = M.prepare(film.title, film.date);
+  if (override === null) return { status: 'none', hints, candidates: [] };
+  if (typeof override === 'number') return { status: 'matched', tmdbId: override, hints, pinned: true };
+  const tt = imdbId(override) || imdbId(film.imdb);
+  if (tt) {
+    const r = await findByImdb(tt);
+    if (r) return { status: 'matched', tmdbId: r.id, hints, pinned: true };
+  }
+  let results = await search(hints.query, hints.year);
+  if (!results.length && hints.query.includes(':')) results = await search(hints.query.split(':')[0], hints.year);
+  if (!results.length && /^the\s/i.test(hints.query)) results = await search(hints.query.replace(/^the\s+/i, ''), hints.year);
+  const ranked = M.rank(results, film, hints);
+  if (!ranked.length) return { status: 'none', hints, candidates: [] };
+  return {
+    status: M.confident(ranked, hints) ? 'matched' : 'review',
+    tmdbId: ranked[0].result.id, hints, candidates: ranked.slice(0, 3)
+  };
+}
+
+async function loadRatings(wanted) {
+  const out = new Map();
+  if (!wanted.size) return out;
+  const res = await fetch(RATINGS);
+  if (!res.ok) throw new Error('IMDb ratings download failed: ' + res.status);
+  const lines = readline.createInterface({ input: Readable.fromWeb(res.body).pipe(zlib.createGunzip()) });
+  for await (const line of lines) {
+    const tab = line.indexOf('\t');
+    const id = line.slice(0, tab);
+    if (wanted.has(id)) {
+      const [, rating, votes] = line.split('\t');
+      out.set(id, { rating: Number(rating), votes: Number(votes) });
+    }
+  }
+  return out;
+}
+
+async function poster(tmdbId, posterPath, dir) {
+  const file = path.join(dir, 't' + tmdbId + '.jpg');
+  if (fs.existsSync(file)) return;
+  const res = await fetch(IMG + posterPath);
+  if (!res.ok) throw new Error('poster ' + res.status + ' for ' + posterPath);
+  fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+}
+
+function describe(r) {
+  return r.title + ' (' + (r.release_date || '????').slice(0, 4) + ', tmdb ' + r.id + ')';
+}
+
+async function main() {
+  const raw = JSON.parse(fs.readFileSync(filmsFile, 'utf8'));
+  let films = Array.isArray(raw) ? raw : raw.movies;
+  const known = detailsFile && fs.existsSync(detailsFile) ? JSON.parse(fs.readFileSync(detailsFile, 'utf8')).films || {} : {};
+  const current = f => known[f.id] && known[f.id].forTitle === M.key0(f.title) && (known[f.id].forImdb || '') === (imdbId(f.imdb) || '');
+  if (detailsFile) {
+    films = films.filter(f => !current(f));
+    console.error(films.length + ' films need details');
+  }
+  const overrides = overridesFile ? JSON.parse(fs.readFileSync(overridesFile, 'utf8')) : {};
+  const posterDir = path.join(outDir, 'posters');
+  fs.mkdirSync(posterDir, { recursive: true });
+
+  const matches = new Array(films.length);
+  let done = 0;
+  await pool(films, 8, async (film, i) => {
+    matches[i] = await match(film, Object.prototype.hasOwnProperty.call(overrides, film.id) ? overrides[film.id] : undefined);
+    if (++done % 50 === 0) console.error('matched ' + done + '/' + films.length);
+  });
+
+  const ids = Array.from(new Set(matches.filter(m => m.tmdbId).map(m => m.tmdbId)));
+  const info = new Map();
+  await pool(ids, 8, async id => { info.set(id, await details(id)); });
+
+  const wanted = new Set(Array.from(info.values()).map(d => d.external_ids && d.external_ids.imdb_id).filter(Boolean));
+  console.error('IMDb ratings for ' + wanted.size + ' films…');
+  const ratings = await loadRatings(wanted);
+
+  const withPosters = Array.from(info.values()).filter(d => d.poster_path);
+  await pool(withPosters, 8, d => poster(d.id, d.poster_path, posterDir));
+
+  const checkedAt = new Date().toISOString();
+  const enriched = {};
+  const review = [];
+  films.forEach((film, i) => {
+    const m = matches[i];
+    if (!m.tmdbId) {
+      enriched[film.id] = { status: 'none', checkedAt };
+      review.push('- **' + film.title + '** (' + film.date + ', ' + film.id + '): no match found');
+      return;
+    }
+    const d = info.get(m.tmdbId);
+    const tt = (d.external_ids && d.external_ids.imdb_id) || '';
+    const r = ratings.get(tt);
+    const crew = (d.credits && d.credits.crew) || [];
+    enriched[film.id] = {
+      status: m.status,
+      tmdbId: d.id,
+      imdbId: tt,
+      matchedTitle: d.title,
+      year: d.release_date ? Number(d.release_date.slice(0, 4)) : null,
+      runtime: d.runtime || null,
+      genres: (d.genres || []).map(g => g.name),
+      director: crew.filter(c => c.job === 'Director').map(c => c.name).join(', '),
+      cast: ((d.credits && d.credits.cast) || []).slice(0, 5).map(c => c.name),
+      overview: d.overview || '',
+      poster: d.poster_path || '',
+      posterFile: d.poster_path ? 'posters/t' + d.id + '.jpg' : '',
+      imdbRating: r ? r.rating : null,
+      imdbVotes: r ? r.votes : null,
+      checkedAt
+    };
+    if (m.status === 'review') {
+      review.push('- **' + film.title + '** (' + film.date + ', ' + film.id + '): ' +
+        m.candidates.map((c, k) => (k ? 'or ' : '→ ') + describe(c.result)).join(' '));
+    }
+  });
+
+  fs.writeFileSync(path.join(outDir, 'enriched.json'), JSON.stringify(enriched, null, 1) + '\n');
+  if (detailsFile) {
+    films.forEach(f => { known[f.id] = Object.assign({ forTitle: M.key0(f.title), forImdb: imdbId(f.imdb) }, enriched[f.id]); });
+    const sorted = {};
+    Object.keys(known).sort().forEach(k => { sorted[k] = known[k]; });
+    fs.writeFileSync(detailsFile, JSON.stringify({ version: 1, updatedAt: checkedAt, films: sorted }, null, 1) + '\n');
+  }
+  fs.writeFileSync(path.join(outDir, 'review.md'), '# Matches to check\n\n' + (review.join('\n') || 'None.') + '\n');
+  const counts = Object.values(enriched).reduce((c, e) => (c[e.status] = (c[e.status] || 0) + 1, c), {});
+  console.error('done: ' + JSON.stringify(counts) + ', ' + withPosters.length + ' posters');
+}
+
+main().catch(e => { console.error(e.message || e); process.exit(1); });

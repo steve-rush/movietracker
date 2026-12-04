@@ -26,6 +26,12 @@ It runs in three places:
   - format, screen, seat and row breakdowns, and day of the week
   - records: busiest month, week and day, longest daily streak, longest gap
   - films seen more than once, and your top-rated films
+- **Film details**: a poster thumbnail for each film, and a detail panel (click a film) with the
+  plot, genres, runtime, director, cast, IMDb rating, a link to IMDb, and every time you've seen
+  it. Details come from TMDB and IMDb's datasets, looked up by Claude Code (`tools/enrich.js`)
+  because the artifact can't reach other sites: ask it to *"look up my new films"*. An optional
+  IMDb link in the Log form picks the exact film. This product uses the TMDB API but is not
+  endorsed or certified by TMDB.
 - **Data**: import CSV or `movies.json`, export CSV, publish a snapshot for GitHub Pages, and set
   the Unlimited fee and ticket prices.
 
@@ -74,6 +80,8 @@ js/stats.js       statistics (pure functions)
 js/charts.js      bar, column and heatmap builders
 js/store.js       storage: Claude artifact database, published snapshot or localStorage
 js/app.js         UI and routing
+data/details.json film details for the artifact (made by tools/enrich.js)
+tools/enrich.js   looks up film details from TMDB and IMDb (tools/match.js: matching)
 .github/workflows/pages.yml   GitHub Pages deployment
 tests/            Node tests (npm test)
 ```

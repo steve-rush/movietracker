@@ -37,6 +37,34 @@
 
   let db = null;
   let downloads = null;
+  let rawMovies = [];      // claude mode: films as stored in the database
+  let details = {};        // claude mode: data/details.json, film details looked up by Claude
+
+  /*
+   * Join looked-up details (poster, cast, IMDb rating...) to films. An entry only applies while the
+   * film's title and IMDb link are what they were when it was looked up.
+   */
+  function withDetails(list) {
+    const titleKey = root.Movies ? root.Movies.titleKey : (t => t);
+    return list.map(m => {
+      const d = details[m.id];
+      if (!d || d.forTitle !== titleKey(m.title) || (d.forImdb || '') !== (m.imdb || '')) return m;
+      const info = Object.assign({}, d);
+      delete info.forTitle; delete info.forImdb;
+      return Object.assign({}, m, { info });
+    });
+  }
+
+  async function loadDetails() {
+    try {
+      const res = await fetch('data/details.json', { cache: 'no-cache' });
+      if (!res.ok) return;
+      const data = await res.json();
+      details = (data && data.films) || {};
+      Store.movies = withDetails(rawMovies);
+      if (Store.ready) emit('movies');
+    } catch (e) { /* no details published yet */ }
+  }
 
   function emit(what) { listeners.forEach(fn => fn(what)); }
 
@@ -64,6 +92,7 @@
           Store.readOnly = canWrite === false;
         }
         subscribe();
+        loadDetails();
         return;
       }
     }
@@ -84,7 +113,8 @@
     };
     db.collection(MOVIES).onSnapshot(snap => {
       settle(snap.metadata);
-      Store.movies = snap.docs.map(d => Object.assign({}, d.data(), { id: d.id }));
+      rawMovies = snap.docs.map(d => Object.assign({}, d.data(), { id: d.id }));
+      Store.movies = withDetails(rawMovies);
       Store.ready = true;
       emit('movies');
     }, err => {
@@ -170,7 +200,7 @@
   async function saveMovie(m) {
     guard();
     m = clone(m);
-    if (Store.mode === 'claude') return withRetry(() => db.collection(MOVIES).doc(m.id).set(m));
+    if (Store.mode === 'claude') { delete m.info; return withRetry(() => db.collection(MOVIES).doc(m.id).set(m)); }
     const i = Store.movies.findIndex(x => x.id === m.id);
     if (i >= 0) Store.movies[i] = m; else Store.movies.push(m);
     saveLocal();
@@ -204,6 +234,7 @@
     }
     for (let i = 0; i < movies.length; i++) {
       const m = clone(movies[i]);
+      delete m.info; // details live in data/details.json, not the database
       await withRetry(() => db.collection(MOVIES).doc(m.id).set(m));
       if (progress) progress(i + 1, movies.length);
     }
