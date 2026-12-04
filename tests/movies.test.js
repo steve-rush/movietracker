@@ -113,3 +113,20 @@ test('month tooltips list the films, and Unlimited screenings are counted', () =
   assert.deepEqual(row.titles[0], []);
   assert.equal(s.unlimitedScreenings, 1);
 });
+
+test('titles take their capitalisation from the official title, keeping your own words', () => {
+  const p = M.properTitle;
+  assert.equal(p('bohemian rhapsody', 'Bohemian Rhapsody'), 'Bohemian Rhapsody');
+  assert.equal(p('All The Money In The World', 'All the Money in the World'), 'All the Money in the World');
+  assert.equal(p('Spider-Man: INTO THE SPIDER-VERSE', 'Spider-Man: Into the Spider-Verse'), 'Spider-Man: Into the Spider-Verse');
+  assert.equal(p('Fight club 25th anniversary', 'Fight Club'), 'Fight Club 25th Anniversary');
+  assert.equal(p('Training day 4k restoration', 'Training Day'), 'Training Day 4K Restoration');
+  assert.equal(p('PIRATES OF THE CARIBBEAN: SALAZAR\'S REVENGE', 'Pirates of the Caribbean: Dead Men Tell No Tales'),
+    'Pirates of the Caribbean: Salazar\'s Revenge');
+  assert.equal(p('Snake eyes: GI Joe origins', 'Snake Eyes: G.I. Joe Origins'), 'Snake Eyes: GI Joe Origins');
+  assert.equal(p('Ella Mccay', 'Ella McCay'), 'Ella McCay');
+  assert.equal(p('the Hitman\'s Bodyguard', 'The Hitman\'s Bodyguard'), 'The Hitman\'s Bodyguard');
+  assert.equal(p('Star trek iv: the voyage home', 'Star Trek IV: The Voyage Home'), 'Star Trek IV: The Voyage Home');
+  assert.equal(M.titleKey(p('the batman', 'The Batman')), M.titleKey('the batman')); // details stay joined
+  assert.equal(p('Dune', ''), 'Dune');
+});

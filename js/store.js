@@ -47,6 +47,14 @@
    * Join looked-up details (poster, cast, IMDb rating...) to films. An entry only applies while the
    * film's title and IMDb link are what they were when it was looked up.
    */
+  /* A film's title with the capitalisation of its official title, once Claude has matched it. */
+  function properlyCased(m) {
+    const i = m.info;
+    if (!root.Movies || !i || !i.matchedTitle || (i.status !== 'matched' && i.status !== 'chosen')) return m;
+    const title = root.Movies.properTitle(m.title, i.matchedTitle);
+    return title === m.title ? m : Object.assign({}, m, { title });
+  }
+
   function withDetails(list) {
     const titleKey = root.Movies ? root.Movies.titleKey : (t => t);
     return list.map(m => {
@@ -55,11 +63,11 @@
       if ((d.forImdb || '') !== (m.imdb || '') && !(m.imdb && m.imdb === d.imdbId)) {
         // You picked one of the films Claude suggested: show it until Claude looks it up properly.
         const c = m.imdb && (d.candidates || []).find(x => x.imdbId === m.imdb);
-        return c ? Object.assign({}, m, { info: Object.assign({}, c, { status: 'chosen' }) }) : m;
+        return c ? properlyCased(Object.assign({}, m, { info: Object.assign({}, c, { status: 'chosen' }) })) : m;
       }
       const info = Object.assign({}, d);
       delete info.forTitle; delete info.forImdb;
-      return Object.assign({}, m, { info });
+      return properlyCased(Object.assign({}, m, { info }));
     });
   }
 
@@ -151,7 +159,7 @@
       if (!data || !Array.isArray(data.movies)) return false;
       Store.mode = 'published';
       Store.readOnly = true;
-      Store.movies = data.movies;
+      Store.movies = data.movies.map(properlyCased);
       Store.settings = withDefaults(data.settings);
       Store.publishedAt = data.exportedAt || '';
       Store.ready = true;
@@ -166,7 +174,7 @@
     Store.mode = 'local';
     try {
       const raw = JSON.parse(localStorage.getItem(LOCAL_KEY) || '{}');
-      Store.movies = Array.isArray(raw.movies) ? raw.movies : [];
+      Store.movies = Array.isArray(raw.movies) ? raw.movies.map(properlyCased) : [];
       Store.settings = withDefaults(raw.settings);
     } catch (e) { /* storage unavailable: start empty */ }
     Store.ready = true;
